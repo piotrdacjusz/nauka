@@ -8,7 +8,7 @@
     "jednej pary X–Y, indeksy nic nie zmieniają"
    ],
    "ok": 2,
-   "why": "Typ wiązania dotyczy pary połączonych atomów. Małe „2” mówi tylko, ile jest takich wiązań."
+   "why": "Δχ liczysz dla pary połączonych atomów X–Y. Indeks 2 mówi, ile jest atomów X, a nie mnoży Δχ."
   },
   {
    "q": "Dwa różne atomy, Δχ(H–S) = 0,38. Co wpisujesz?",
@@ -80,7 +80,7 @@
     "metaliczne, bo potas to metal"
    ],
    "ok": 0,
-   "why": "3,16 − 0,82 = 2,34, więcej niż 1,7, więc jonowe. Metaliczne jest tylko w czystym metalu."
+   "why": "3,16 − 0,82 = 2,34, więcej niż 1,7, więc jonowe. Metaliczne łączy metal z metalem (także w stopach), a chlor to niemetal."
   },
   {
    "q": "HCl (χ: H 2,20, Cl 3,16). Jakie wiązanie?",
@@ -280,11 +280,11 @@
    "q": "CH₄: wiązania C–H mają Δχ = 0,35. Cząsteczka jest:",
    "a": [
     "polarna, bo są dwa różne pierwiastki",
-    "niepolarna, bo wiązania są niespolaryzowane",
+    "niepolarna, bo jest symetryczna (tetraedr)",
     "polarna, bo węgiel ma wolną parę"
    ],
    "ok": 1,
-   "why": "Gdy wiązania są niespolaryzowane, cząsteczka jest niepolarna i koniec. Do tego węgiel zużywa 4 elektrony na 4 wiązania, wolnej pary nie ma."
+   "why": "Słabe dipole C–H znoszą się w symetrycznym tetraedrze, więc cała cząsteczka jest niepolarna. Węgiel zużywa 4 elektrony na 4 wiązania, wolnej pary nie ma."
   }
  ],
  "r4": [
@@ -319,14 +319,14 @@
    "why": "I₂ jest niepolarny (Δχ = 0) i nie ma H, więc zostają siły Londona. Działają zawsze i rosną z wielkością cząsteczki."
   },
   {
-   "q": "Materiał pęka. Co zwykle puszcza pierwsze?",
+   "q": "Kryształ molekularny (np. lód, cukier) pęka. Co zwykle puszcza pierwsze?",
    "a": [
     "wiązania kowalencyjne w cząsteczkach",
     "zawsze wiązania jonowe",
     "oddziaływania drugiego rzędu, między cząsteczkami"
    ],
    "ok": 2,
-   "why": "Wiązania drugiego rzędu są dużo słabsze, więc to one decydują o wytrzymałości. Wyjątek to polimery, gdzie ich suma jest wielka."
+   "why": "Oddziaływania między cząsteczkami są dużo słabsze od wiązań w ich środku. Ale to reguła dla substancji molekularnych, nie dla metali czy diamentu."
   },
   {
    "q": "Gdzie dokładnie jest wiązanie wodorowe w wodzie?",
@@ -346,7 +346,7 @@
     "sól kuchenna (związek jonowy)"
    ],
    "ok": 2,
-   "why": "Podobne rozpuszcza podobne: woda jest polarna, więc bierze jonowe i polarne. Olej i piasek zostają."
+   "why": "Woda otacza jony Na⁺ i Cl⁻ (hydratacja), więc sól się rozpuszcza. Olej i piasek zostają; nie każda sól jest rozpuszczalna, np. AgCl."
   },
   {
    "q": "Siły dyspersyjne Londona rosną, gdy:",
@@ -537,14 +537,14 @@
    "why": "W prawo i w górę rośnie: Al 1,61 < P 2,19 < O 3,44. Tlen jest w prawym górnym rogu, blisko fluoru."
   },
   {
-   "q": "Energia jonizacji w okresie, od lewej do prawej:",
+   "q": "Energia jonizacji w okresie, od lewej do prawej, ogólnie:",
    "a": [
     "maleje",
     "rośnie",
     "nie zmienia się"
    ],
    "ok": 1,
-   "why": "Rośnie razem z elektroujemnością: mocniej trzymanego elektronu trudniej się pozbyć. Dlatego metale z lewej łatwo tworzą kationy."
+   "why": "Na ogół rośnie razem z elektroujemnością, choć z drobnymi wyjątkami (Be → B, N → O). Dlatego metale z lewej łatwo tworzą kationy."
   }
  ],
  "r8": [

@@ -136,7 +136,7 @@
    "q": "[(p ∨ q) ∧ ¬p] ⇒ q: zakładasz 0. Gdzie jest sprzeczność?",
    "a": [
     "Nie ma, to nie jest tautologia",
-    "¬p = 0, a miało być 1",
+    "p = 0 i q = 0 są ze sobą sprzeczne",
     "p ∨ q = 0, a miało być 1"
    ],
    "ok": 2,

@@ -96,11 +96,11 @@
    "q": "Co znaczy ruch „na dwójkach”?",
    "a": [
     "Dwie rzeczy ruszają się naraz",
-    "12 rysunków na sekundę zamiast 30",
+    "Każdy rysunek trwa dwie klatki",
     "Każde ujęcie trwa dwa razy dłużej"
    ],
    "ok": 1,
-   "why": "Tak ruszają się kreskówki. Lekki skok wygląda jak ręka, idealna gładkość jak komputer."
+   "why": "Przy 24 kl./s daje to 12 rysunków na sekundę. Lekki skok wygląda jak ręka, idealna gładkość jak komputer."
   },
   {
    "q": "Linia, która „wrze”, to linia, która:",
@@ -195,14 +195,14 @@
    "why": "Logo na końcu i rozrywka przed produktem to zasady organiku, nie reklamy."
   },
   {
-   "q": "Format organiku na IG:",
+   "q": "Format pełnoekranowej rolki na IG:",
    "a": [
     "Pion 9:16",
     "Kwadrat 1:1",
     "Poziom 16:9"
    ],
    "ok": 0,
-   "why": "Organik idzie w pionie. Kwadrat albo 4:5 to formaty reklamy."
+   "why": "Pion 9:16 pasuje do ekranu telefonu, i w organiku, i w reklamie Reels. Kwadrat i 4:5 to formaty do feedu."
   },
   {
    "q": "Co robisz kodem (Remotion), a nie generatorem?",

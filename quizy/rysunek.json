@@ -108,7 +108,7 @@
    "why": "Mur to zwykłe ukośne linie ciągłe. Kropki to piasek, tynk, zaprawa; gruba przerywana to hydroizolacja."
   },
   {
-   "q": "Wzór ANSI33 w AutoCAD-zie oznacza:",
+   "q": "Na zajęciach wzór ANSI33 w AutoCAD-zie oznacza:",
    "a": [
     "piasek",
     "ziemię",
@@ -116,7 +116,7 @@
     "żelbet"
    ],
    "ok": 3,
-   "why": "ANSI33 to żelbet. Piaski, ziemia i żwir to osobne wzory."
+   "why": "Tak umówiła prowadząca: u nas ANSI33 to żelbet (w bibliotece AutoCAD-a opisany jako brąz/mosiądz). Piasek, ziemia i żwir mają osobne wzory."
   },
   {
    "q": "Jak oznaczysz izolację przeciwwilgociową na przekroju?",
@@ -563,12 +563,12 @@
   {
    "q": "Ile modeli i arkuszy może mieć jeden plik?",
    "a": [
-    "jeden model, dowolnie wiele arkuszy",
+    "jeden model, do 255 arkuszy",
     "jeden model i jeden arkusz",
     "wiele modeli, jeden arkusz"
    ],
    "ok": 0,
-   "why": "Model jest jeden i nieskończony. Arkuszy (Layoutów) do wydruku możesz mieć ile chcesz."
+   "why": "Model jest jeden i nieskończony. Arkuszy (Layoutów) do wydruku możesz mieć sporo, maksymalnie 255."
   },
   {
    "q": "Separator dziesiętny w AutoCAD-zie to:",
@@ -635,7 +635,7 @@
    "why": "Szerokość polilinii jest w jednostkach rysunku, więc rośnie i maleje ze skalą. Stałe mm na papierze daje lineweight."
   },
   {
-   "q": "Od jakiej grubości lineweight widać na modelu (z LWDISPLAY)?",
+   "q": "Od jakiej grubości lineweight widać na modelu (LWDISPLAY, domyślny podgląd)?",
    "a": [
     "0,13 mm",
     "0,25 mm",
@@ -643,7 +643,7 @@
     "0,30 mm"
    ],
    "ok": 3,
-   "why": "Grubość linii widać na modelu od 0,30 mm i po włączeniu podglądu LWDISPLAY."
+   "why": "Przy domyślnej skali podglądu cieńsze linie rysują się jednym pikselem, różnicę widać od 0,30 mm. Suwak skali podglądu to zmienia."
   },
   {
    "q": "Zaleta polilinii nad osobnymi liniami:",
@@ -796,14 +796,14 @@
    "why": "Rzuty w cm, szczegóły w mm, rzędne w m."
   },
   {
-   "q": "Ściana ukośna 45° ma wymiar liniowy 300. Co on pokazuje?",
+   "q": "Ściana ukośna 45° ma wymiar poziomy (DIMLINEAR) 300. Co on pokazuje?",
    "a": [
     "długość ściany",
     "rzut ściany na oś X lub Y",
     "połowę długości ściany"
    ],
    "ok": 1,
-   "why": "Liniowy mierzy tylko po X albo Y. Długość ściany pokaże wymiar równoległy (tu ok. 424)."
+   "why": "Poziomy wymiar liniowy mierzy rzut na oś X. Długość ściany to 300/cos 45° ≈ 424 i pokaże ją wymiar równoległy."
   },
   {
    "q": "Po co w AutoCAD-zie polecenie Kontynuuj?",

@@ -130,7 +130,7 @@ function ekranKurs(kid) {
 function dymek(kid, lid) {
   const ile = pytania(kid, lid).length;
   const d = document.createElement("div"); d.className = "dymek";
-  d.innerHTML = `<p><b>Zrobione.</b> ${ile ? `${ile} pytań wróci jutro.` : "Ta lekcja nie ma jeszcze pytań."}</p>${ile ? `<a class="btn" href="#/quiz/${kid}/${lid}">Sprawdź się teraz</a>` : ""}<button class="zamknij" aria-label="Zamknij">×</button>`;
+  d.innerHTML = `<p><b>Zrobione.</b> ${ile ? "Pytania z tej lekcji wrócą do powtórki." : "Ta lekcja nie ma jeszcze pytań."}</p>${ile ? `<a class="btn" href="#/quiz/${kid}/${lid}">Sprawdź się teraz</a>` : ""}<button class="zamknij" aria-label="Zamknij">×</button>`;
   document.body.appendChild(d);
   const zdejmij = () => d.remove();
   d.querySelector(".zamknij").onclick = zdejmij;
@@ -177,7 +177,7 @@ function krokQuizu() {
     const d = app().querySelector(".dalej"); d.hidden = false; d.focus({ preventScroll: true });
     d.scrollIntoView({ block: "nearest", behavior: "smooth" });
   });
-  app().querySelector(".dalej").onclick = () => { Q.zablok = false; Q.i++; Q.i < Q.pula.length ? krokQuizu() : koniecQuizu(); };
+  app().querySelector(".dalej").onclick = () => { if (!Q || !Q.zablok) return; Q.zablok = false; Q.i++; Q.i < Q.pula.length ? krokQuizu() : koniecQuizu(); };
   window.scrollTo(0, 0);
 }
 function koniecQuizu() {
@@ -187,7 +187,7 @@ function koniecQuizu() {
   <header class="glowa mala"><a class="wstecz" href="${kid ? `#/k/${kid}` : "#/"}" aria-label="Wróć">${ikona("wstecz")}</a><p class="ile">${tryb === "powtorka" ? "powtórka" : "quiz"} skończony</p></header>
   <main class="wynik">
     <p class="wielki">${dobrze} z ${pula.length}</p>
-    <p>${dobrze === pula.length ? "Czysto. Te pytania odsuwają się w czasie." : `Pomyłki wracają jutro, reszta odsuwa się w czasie.`}</p>
+    <p>${tryb === "powtorka" ? (dobrze === pula.length ? "Czysto. Te pytania odsuwają się w czasie." : "Pomyłki wracają jutro, reszta odsuwa się w czasie.") : (dobrze === pula.length ? "Czysto. Terminy powtórek bez zmian." : "Pomyłki wracają jutro, terminy reszty bez zmian.")}</p>
     ${bledy.length ? `<h3>Do zapamiętania</h3><ul class="bledy">${bledy.map(x => `<li><b>${esc(x.p.q)}</b><span>${esc(x.p.a[x.p.ok])}</span></li>`).join("")}</ul>` : ""}
     <p class="drobny">${zostalo ? `Na dziś zostało jeszcze ${zostalo}.` : przyszle.length ? `Następna powtórka ${kiedy(dniDo(przyszle[0]))}.` : ""}</p>
     ${zostalo && tryb === "powtorka" ? `<a class="btn pelny" href="#/powtorka?${Date.now()}">Powtórz kolejne</a>` : ""}
@@ -225,7 +225,7 @@ function ekranKopia() {
 
 // --- router ---
 function trasa() {
-  if (!Q) S = wczytaj();
+  Q = null; S = wczytaj();
   const h = location.hash.replace(/\?.*$/, "");
   let m;
   if ((m = h.match(/^#\/k\/(\w+)$/))) ekranKurs(m[1]);
@@ -236,11 +236,12 @@ function trasa() {
 }
 
 async function start() {
-  KURSY = await (await fetch("kursy.json")).json();
+  try { KURSY = await (await fetch("kursy.json")).json();
   await Promise.all(KURSY.map(async k => { try { const r = await fetch(`quizy/${k.id}.json`); if (r.ok) QUIZY[k.id] = await r.json(); } catch (e) {} }));
   addEventListener("hashchange", trasa);
   addEventListener("visibilitychange", () => { if (!document.hidden && !Q) trasa(); });
   trasa();
+  } catch (e) { app().innerHTML = `<main><p>Nie udało się uruchomić aplikacji. Sprawdź połączenie.</p><button class="btn pelny" onclick="location.reload()">Spróbuj ponownie</button></main>`; }
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 }
 start();

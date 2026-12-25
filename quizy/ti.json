@@ -69,7 +69,7 @@
  ],
  "t2": [
   {
-   "q": "Którą wadę PowerPointa wymienił prowadzący?",
+   "q": "Którą wadę komputerowego PowerPointa wymienił prowadzący?",
    "a": [
     "Wymaga stałego internetu",
     "Wymaga licencji pakietu Office",
@@ -77,7 +77,7 @@
     "Nie ma szablonów"
    ],
    "ok": 1,
-   "why": "PowerPoint wymaga licencji (Office) i kusi przeładowaniem tekstem. Internetu wymagają Prezi i Canva."
+   "why": "Wersja na komputer wymaga licencji (Office) i kusi przeładowaniem tekstem. PowerPoint w przeglądarce jest za darmo."
   },
   {
    "q": "Jaki warunek ma darmowa wersja Prezi?",
@@ -121,7 +121,7 @@
     "Dowolne, byle ładne"
    ],
    "ok": 2,
-   "why": "Prezi i Canva wymagają internetu, a sytuacja jest biznesowa — plik lokalny w PowerPoincie."
+   "why": "Bez pewnego internetu bierzesz sprawdzony plik lokalny. Prezi offline istnieje, ale w płatnych planach i aplikacji."
   },
   {
    "q": "Do czego prowadzący polecał Canvę?",
@@ -220,7 +220,7 @@
    "a": [
     "W tym samym mailu",
     "W drugim mailu chwilę później",
-    "Na Messengerze",
+    "W nazwie załącznika",
     "Innym kanałem — SMS-em lub telefonicznie"
    ],
    "ok": 3,
@@ -314,7 +314,7 @@
     "Podpisać się jako autor"
    ],
    "ok": 2,
-   "why": "Niekomercyjna = tylko prywatnie; na stronie firmy już nie."
+   "why": "Niekomercyjna = bez celu zarobkowego; prywatnie wolno, publicznie niekomercyjnie też. Na stronie firmy już nie."
   },
   {
    "q": "Czego nie wolno robić ze zdjęciami z Unsplash?",
@@ -322,10 +322,10 @@
     "Używać ich komercyjnie",
     "Pobierać ich za darmo",
     "Używać na stronie firmy",
-    "Sprzedawać ich ani wrzucać na podobny portal"
+    "Sprzedawać ich bez przeróbek ani wrzucać na podobny portal"
    ],
    "ok": 3,
-   "why": "Unsplash pozwala na darmowe użycie, także komercyjne — zakazana jest sprzedaż zdjęć i wrzucanie ich do podobnego serwisu."
+   "why": "Unsplash pozwala na darmowe użycie, także komercyjne. Zakazana jest sprzedaż zdjęć bez istotnej przeróbki i budowanie z nich konkurencyjnego serwisu."
   },
   {
    "q": "Wklejasz do pracy akapit z cudzego artykułu bez podania źródła. To:",
@@ -466,13 +466,13 @@
   {
    "q": "Grooming to:",
    "a": [
-    "Dorosły podszywający się pod rówieśnika dziecka",
+    "Zdobywanie zaufania dziecka w celu wykorzystania seksualnego",
     "Mail „dopłać do paczki”",
     "Hejt w komentarzach",
     "Fałszywy mandat z kodem QR"
    ],
    "ok": 0,
-   "why": "Grooming — dorosły udaje rówieśnika, żeby zdobyć zaufanie dziecka."
+   "why": "Sprawca bywa „rówieśnikiem”, ale może też występować jako dorosły. Istotą jest przygotowanie dziecka do wykorzystania, często przez internet."
   }
  ],
  "t8": [
@@ -567,7 +567,7 @@
    "why": "Minimalizacja: tylko to, co potrzebne do celu. PESEL w formularzu do wyceny remontu jest zbędny."
   },
   {
-   "q": "Które prawo z RODO pozwala przenieść pliki z Google Drive do Dropboxa?",
+   "q": "Które prawo RODO pozwala zabrać swoje dane osobowe do innego dostawcy?",
    "a": [
     "Prawo dostępu",
     "Prawo do usunięcia",
@@ -575,7 +575,7 @@
     "Prawo do sprostowania"
    ],
    "ok": 2,
-   "why": "Prawo do przenoszenia danych — eksport od jednego dostawcy do drugiego."
+   "why": "Prawo do przenoszenia danych (art. 20). Dotyczy danych osobowych, nie gwarantuje przeniesienia całego dysku."
   },
   {
    "q": "Co robi tryb incognito?",
@@ -628,11 +628,11 @@
    "a": [
     "Publiczny ChatGPT",
     "Pierwszy program szachowy",
-    "Mechanizm uwagi",
+    "Architekturę opartą wyłącznie na mechanizmie uwagi",
     "Rozpoznawanie kotów bez treningu"
    ],
    "ok": 2,
-   "why": "Transformer (2017) z mechanizmem uwagi — model ocenia, które fragmenty wejścia są ważne. ChatGPT publicznie: 2022."
+   "why": "Transformer (2017) zbudował wszystko na uwadze, bez rekurencji; samą uwagę znano od 2014 r. ChatGPT publicznie: 2022."
   },
   {
    "q": "Dlaczego odpowiedzi modelu językowego brzmią przekonująco, nawet gdy są błędne?",
@@ -660,12 +660,12 @@
    "q": "Do czego służy NotebookLM?",
    "a": [
     "Do pytań o własne źródła, np. PDF podręcznika",
-    "Do wyszukiwania newsów w sieci",
+    "Do sterowania systemem operacyjnym",
     "Do generowania muzyki",
     "Do edycji zdjęć"
    ],
    "ok": 0,
-   "why": "Wrzucasz własne źródła i pytasz o nie; dostajesz odpowiedzi z odnośnikami, fiszki, mapy myśli i podsumowania."
+   "why": "Wrzucasz własne źródła i pytasz o nie; dostajesz odpowiedzi z odnośnikami, fiszki i podsumowania. Umie też dociągnąć źródła z sieci."
   },
   {
    "q": "Filtr spamu nauczył się, że „wygrać” to podejrzane słowo. Co może się stać?",

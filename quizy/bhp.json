@@ -27,11 +27,11 @@
    "a": [
     "dla każdego użytkownika",
     "dla inspektora pracy",
-    "dla producentów maszyn i urządzeń",
+    "dla nikogo, stosowanie norm jest dobrowolne",
     "dla kierownika budowy"
    ],
    "ok": 2,
-   "why": "Użytkownikowi norma co do zasady tylko się zaleca. Obowiązkowa jest dla producentów maszyn i urządzeń."
+   "why": "Polskie Normy stosuje się dobrowolnie, chyba że przepis każe inaczej. Producent musi spełnić wymagania prawa, a norma zharmonizowana to najwygodniejszy dowód."
   },
   {
    "q": "Od którego roku w Polsce mówimy o ryzyku zawodowym?",
@@ -96,10 +96,10 @@
     "jednodniowego wynagrodzenia",
     "1/4 wynagrodzenia",
     "połowy wynagrodzenia",
-    "1/10 wynagrodzenia"
+    "1/10 wynagrodzenia do wypłaty"
    ],
    "ok": 3,
-   "why": "Za jedno przekroczenie limitem jest jednodniowe wynagrodzenie, a wszystkie kary razem nie mogą przekroczyć 1/10 wynagrodzenia."
+   "why": "Za jedno przekroczenie limitem jest jednodniowe wynagrodzenie, a wszystkie kary razem nie mogą przekroczyć 1/10 wynagrodzenia do wypłaty po potrąceniach z art. 87."
   },
   {
    "q": "Środkiem ochrony indywidualnej (ŚOI) jest:",
@@ -137,15 +137,15 @@
  ],
  "b3": [
   {
-   "q": "Bez wypadków ocenę ryzyka zawodowego aktualizuje się co:",
+   "q": "Kiedy aktualizuje się ocenę ryzyka zawodowego?",
    "a": [
-    "rok",
-    "2 lata",
-    "3 lata",
-    "5 lat"
+    "Wyłącznie co 5 lat",
+    "Gdy zmieniają się zagrożenia lub warunki pracy",
+    "Wyłącznie po wypadku",
+    "Tylko na żądanie PIP"
    ],
-   "ok": 3,
-   "why": "Bez zdarzeń co 5 lat, a po wypadku przy pracy od razu."
+   "ok": 1,
+   "why": "Przepisy nie dają sztywnego terminu, ocena ma być po prostu aktualna. Brak wypadków nie zwalnia ze sprawdzania zmian."
   },
   {
    "q": "Który artykuł KP dotyczy badań lekarskich (prowadzący „pisze za to mandaty”)?",
@@ -159,7 +159,7 @@
    "why": "Badania to art. 229; § 4 zakazuje dopuszczenia do pracy bez aktualnego orzeczenia. Art. 226 to ocena ryzyka."
   },
   {
-   "q": "Przy przeniesieniu pracownika na inne stanowisko wykonuje się badania:",
+   "q": "Dorosłego pracownika przenosisz na stanowisko z czynnikami szkodliwymi. Jakie badania?",
    "a": [
     "wstępne",
     "okresowe",
@@ -167,29 +167,28 @@
     "nie trzeba badań"
    ],
    "ok": 0,
-   "why": "Wstępne robi kandydat, młodociany i pracownik przenoszony na inne stanowisko. Kontrolne są po L4 dłuższym niż 30 dni."
+   "why": "Wstępne robi kandydat, młodociany przy każdym przeniesieniu i dorosły przenoszony na stanowisko szkodliwe lub uciążliwe. Kontrolne są po L4 dłuższym niż 30 dni."
   },
   {
-   "q": "Od jakiej wysokości dopuszczenie do pracy na wysokości musi być w orzeczeniu?",
+   "q": "Czy pracę na wysokości poniżej 3 m można pominąć w skierowaniu na badania?",
    "a": [
-    "powyżej 1 m",
-    "powyżej 2 m",
-    "powyżej 3 m",
-    "powyżej 5 m"
-   ],
-   "ok": 2,
-   "why": "Przy pracy powyżej 3 m lekarz musi wprost dopuścić do pracy na wysokości. Sama „praca na wysokości” zaczyna się już od 1 m."
-  },
-  {
-   "q": "Od jakiego zwrotu zagrożenia substancja jest niebezpieczna (wg zajęć)?",
-   "a": [
-    "od H100 wzwyż",
-    "od H300 wzwyż",
-    "od H200 wzwyż",
-    "od H400 wzwyż"
+    "Tak, badania dotyczą tylko pracy powyżej 3 m",
+    "Nie, skierowanie opisuje rzeczywiste warunki pracy",
+    "Tak, jeżeli pracownik ma szelki"
    ],
    "ok": 1,
-   "why": "Prowadzący kazał zapisać: od H300 wzwyż substancja niebezpieczna. Każda ma też kartę charakterystyki z 16 punktami."
+   "why": "Lekarz ocenia zdolność do pracy w warunkach ze skierowania. Podział na do 3 m i powyżej 3 m usunięto w 2020 r."
+  },
+  {
+   "q": "Która seria zwrotów H opisuje zagrożenia fizyczne?",
+   "a": [
+    "H1xx",
+    "H3xx",
+    "H2xx",
+    "H4xx"
+   ],
+   "ok": 2,
+   "why": "H2xx to zagrożenia fizyczne (wybuch, pożar), H3xx dla zdrowia, H4xx dla środowiska. Numery nie są skalą groźności."
   },
   {
    "q": "Instruktaż ogólny trwa:",
@@ -257,7 +256,7 @@
     "20 °C"
    ],
    "ok": 2,
-   "why": "18 °C przy pracy biurowej, 14 °C przy pracy fizycznej."
+   "why": "18 °C w biurze i przy lekkiej pracy fizycznej, 14 °C przy pozostałych pracach."
   },
   {
    "q": "Akumulatorownię lokuje się na najwyższej kondygnacji, bo wydziela się:",
@@ -306,15 +305,15 @@
    "why": "Hak z zajęć: CE na blasze, WE na papierze. Deklaracja zgodności to dokument WE."
   },
   {
-   "q": "Jak długo przechowuje się DTR maszyny?",
+   "q": "Jak długo użytkownik trzyma instrukcję obsługi (DTR) maszyny?",
    "a": [
     "5 lat",
     "10 lat",
     "do kasacji maszyny",
     "2 lata"
    ],
-   "ok": 1,
-   "why": "Dokumentację techniczno-ruchową trzymasz 10 lat."
+   "ok": 2,
+   "why": "Instrukcja jest potrzebna przez cały okres użytkowania. 10 lat to osobny wymóg dla dokumentacji technicznej u producenta."
   },
   {
    "q": "Ile wypadków przy pracy dotyczy maszyn (wg zajęć)?",
@@ -328,37 +327,36 @@
    "why": "Około 40% wypadków przy pracy dotyczy maszyn, stąd tyle wymagań przy ich odbiorze."
   },
   {
-   "q": "Kolor przycisku „stop” i jego status to:",
+   "q": "Jednocześnie podano polecenia START i STOP. Co wygrywa?",
    "a": [
-    "czerwony, ma pierwszeństwo przed start",
-    "zielony, ma pierwszeństwo przed start",
-    "czerwony, równorzędny ze start",
-    "żółty, działa tylko w trybie awaryjnym"
+    "STOP",
+    "START",
+    "Są równorzędne",
+    "Decyduje kolor przycisku"
    ],
    "ok": 0,
-   "why": "Zielony to start, czerwony to stop, a stop zawsze wygrywa. Do tego wyłącznik awaryjny, czyli „grzybek”."
+   "why": "Stop zawsze ma pierwszeństwo przed startem. Czerwony to przede wszystkim wyłącznik awaryjny, czyli „grzybek”."
   },
   {
    "q": "Konserwację i czyszczenie maszyny wykonuje się:",
    "a": [
     "w ruchu, na niskich obrotach",
-    "tylko na postoju",
+    "po zatrzymaniu, odłączeniu energii i zabezpieczeniu przed rozruchem",
     "w ruchu, z osłoną",
     "w dowolnym stanie, w rękawicach"
    ],
    "ok": 1,
-   "why": "Tylko na postoju, po zatrzymaniu się elementów. Uważaj na ruch bezwładnościowy, który trwa po wyłączeniu."
+   "why": "Sam postój nie wystarczy: odcinasz energię, także zgromadzoną, i blokujesz ponowne uruchomienie. Uważaj na ruch bezwładnościowy po wyłączeniu."
   },
   {
-   "q": "Maszyny szczególnie niebezpieczne (np. obrabiarki do drewna) przechodzą przez:",
+   "q": "Czy każda maszyna szczególnie niebezpieczna musi przejść przez jednostkę notyfikowaną?",
    "a": [
-    "Państwową Inspekcję Pracy",
-    "kierownika budowy",
-    "jednostkę notyfikowaną",
-    "powiatowego inspektora sanitarnego"
+    "Tak, zawsze",
+    "Nie, zależy m.in. od zastosowania norm zharmonizowanych",
+    "Nie, nigdy"
    ],
-   "ok": 2,
-   "why": "Ocenę zgodności maszyn szczególnie niebezpiecznych robi jednostka notyfikowana. Przy nowej maszynie niezgodnej działa nadzór rynku wobec producenta."
+   "ok": 1,
+   "why": "Gdy producent w pełni zastosował normy zharmonizowane, wystarczy kontrola wewnętrzna. Bez nich wchodzi jednostka notyfikowana."
   },
   {
    "q": "Urządzenie oburęczne stosuje się typowo przy:",
@@ -494,7 +492,7 @@
     "przekazuje się do ćwiczeń"
    ],
    "ok": 2,
-   "why": "Po zadziałaniu przy upadku szelki idą do wycofania od razu, nawet jeśli wyglądają jak nowe. Nieużywane wycofuje się po 5 latach."
+   "why": "Po zadziałaniu przy upadku szelki idą do wycofania od razu, nawet jeśli wyglądają jak nowe. Okres użytkowania nieużywanych podaje producent konkretnego modelu."
   },
   {
    "q": "Metalowe rusztowanie musi mieć m.in.:",
@@ -519,15 +517,14 @@
    "why": "Tabliczka podaje wykonawcę i dopuszczalne obciążenie."
   },
   {
-   "q": "Rusztowanie „warszawskie”:",
+   "q": "Co sprawdzasz przed użyciem rusztowania „warszawskiego”?",
    "a": [
-    "ma certyfikat po montażu",
-    "jest zalecane do dociepleń",
-    "nie ma certyfikatu",
-    "wymaga tylko wpisu inwestora"
+    "Tylko nazwę handlową",
+    "Dokumentację producenta lub projekt i odbiór po montażu",
+    "Wyłącznie zgodę inwestora"
    ],
-   "ok": 2,
-   "why": "Rusztowanie warszawskie nie ma certyfikatu. Rusztowanie stawia się według dokumentacji producenta albo projektu indywidualnego."
+   "ok": 1,
+   "why": "O dopuszczeniu nie decyduje potoczna nazwa. Liczy się dokumentacja, prawidłowy montaż i odbiór; prowadzący ostrzegał, że „warszawskie” zwykle ich nie mają."
   }
  ],
  "b8": [
@@ -595,7 +592,7 @@
     "3 dni"
    ],
    "ok": 0,
-   "why": "7 dni od zatrudnienia. Bez zgłoszenia nie ma świadczeń z ZUS."
+   "why": "7 dni od zatrudnienia. Ubezpieczenie powstaje z mocy prawa, więc spóźnienie pracodawcy nie odbiera pracownikowi świadczeń."
   },
   {
    "q": "Wypadek zrównany z wypadkiem przy pracy to np. wypadek:",
@@ -606,7 +603,7 @@
     "podczas zakupów prywatnych"
    ],
    "ok": 0,
-   "why": "Podróż służbowa, staż z urzędu pracy czy zlecenie to przykłady z zajęć. Świadczenia są, ale nie obciążają składki pracodawcy."
+   "why": "Podróż służbowa to wypadek zrównany z wypadkiem przy pracy (art. 3 ust. 2 ustawy wypadkowej). Zlecenie i staż to osobna grupa z ust. 3."
   }
  ],
  "b9": [
@@ -644,26 +641,26 @@
    "why": "Wyjątek dotyczy tylko ratowania ludzi lub mienia. Maszyn nie ruszasz, rusztowania nie rozbierasz."
   },
   {
-   "q": "Kogo zespół powypadkowy wysłuchuje na końcu?",
+   "q": "Kiedy zespół powypadkowy wysłuchuje poszkodowanego?",
    "a": [
-    "naocznych świadków",
-    "kierownika budowy",
-    "poszkodowanego",
-    "służbę BHP"
+    "Wyłącznie po wszystkich świadkach",
+    "Jeżeli pozwala na to jego stan zdrowia",
+    "Dopiero po zatwierdzeniu protokołu",
+    "Wyłącznie przy prokuratorze"
    ],
-   "ok": 2,
-   "why": "Najpierw naoczni świadkowie, poszkodowany na końcu, bez sugerowania odpowiedzi."
+   "ok": 1,
+   "why": "Przepis uzależnia to od stanu zdrowia, kolejności nie narzuca. Pytaj bez sugerowania odpowiedzi."
   },
   {
-   "q": "Zespół u pracodawcy zatrudniającego mniej niż 20 osób to:",
+   "q": "Mała firma nie może powołać zwykłego zespołu powypadkowego. Kto ustala przyczyny?",
    "a": [
     "pracodawca i lekarz",
-    "specjalista spoza zakładu i przeszkolony pracownik",
+    "pracodawca i specjalista spoza zakładu",
     "inspektor PIP i świadek",
     "dwóch kierowników"
    ],
    "ok": 1,
-   "why": "Przy mniej niż 20 pracownikach zamiast służby BHP i SIP siada specjalista z zewnątrz i przeszkolony pracownik."
+   "why": "Tak mówi § 6 rozporządzenia: przy zbyt małej liczbie pracowników pracodawca bierze specjalistę z zewnątrz. Progu 20 osób tam nie ma."
   },
   {
    "q": "Dane o wypadkach w formularzu ZUS IWA przekazuje się do:",
@@ -712,7 +709,7 @@
    "why": "Kolejność: percepcja (odbiór sygnału), decyzja (przetworzenie), sterowanie (ruch na urządzeniu)."
   },
   {
-   "q": "Oparcie krzesła przy komputerze powinno się odchylać do tyłu w zakresie:",
+   "q": "Wg zajęć (dawne przepisy): oparcie krzesła przy komputerze powinno się odchylać do tyłu w zakresie:",
    "a": [
     "0–15°",
     "5–30°",
@@ -720,10 +717,10 @@
     "30–60°"
    ],
    "ok": 1,
-   "why": "Oparcie 5–30°, a 0–15° to regulacja pochylenia klawiatury."
+   "why": "Wg zajęć oparcie 5–30°, a 0–15° to klawiatura. Uwaga: rozporządzenie z 2023 r. nie podaje już stopni, tylko wymaga regulacji."
   },
   {
-   "q": "Zakres regulacji pochylenia klawiatury to:",
+   "q": "Wg zajęć (dawne przepisy): zakres regulacji pochylenia klawiatury to:",
    "a": [
     "5–30°",
     "15–45°",
@@ -731,10 +728,10 @@
     "nie wymaga regulacji"
    ],
    "ok": 2,
-   "why": "Klawiatura 0–15°; ramię z przedramieniem mają tworzyć kąt prosty."
+   "why": "Wg zajęć klawiatura 0–15°, ramię z przedramieniem pod kątem prostym. Rozporządzenie z 2023 r. nie podaje już stopni."
   },
   {
-   "q": "Minimalna odległość od tyłu sąsiedniego monitora to:",
+   "q": "Wg zajęć (dawne przepisy): minimalna odległość od tyłu sąsiedniego monitora to:",
    "a": [
     "0,4 m",
     "0,6 m",
@@ -742,7 +739,7 @@
     "0,8 m"
    ],
    "ok": 3,
-   "why": "0,8 m od tyłu sąsiedniego monitora. 0,6 m to odstęp między monitorami obok siebie."
+   "why": "Wg zajęć 0,8 m od tyłu sąsiedniego monitora, 0,6 m między monitorami obok siebie. Rozporządzenie z 2023 r. tych liczb już nie podaje."
   },
   {
    "q": "Kąt między ramieniem a przedramieniem przy klawiaturze powinien być:",

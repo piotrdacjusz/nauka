@@ -1,5 +1,5 @@
 // Offline: najpierw pamięć podręczna, w tle dociąga nowszą wersję
-const WERSJA = "nauka-1";
+const WERSJA = "nauka-2";
 const PLIKI = ["./", "index.html", "app.js", "ikony.js", "kursy.json", "manifest.webmanifest",
   "quizy/gw.json", "quizy/chemia.json", "quizy/matematyka.json", "quizy/rysunek.json", "quizy/bhp.json", "quizy/ti.json", "quizy/owi.json", "quizy/animacje.json",
   "fonty/lato-latin-400-normal.woff2", "fonty/lato-latin-ext-400-normal.woff2", "fonty/lato-latin-900-normal.woff2", "fonty/lato-latin-ext-900-normal.woff2",

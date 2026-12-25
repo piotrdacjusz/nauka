@@ -133,10 +133,10 @@
    "a": [
     "Tak, wystarczy odnieść go w górę na l″",
     "Tak, przecięcie na primie zawsze jest przebiciem",
-    "Nie: w przestrzeni prosta i bok zwykle się mijają"
+    "Nie wiadomo z jednego rzutu: zwykle to tylko pozór"
    ],
    "ok": 2,
-   "why": "Przecięcie na jednym rzucie to pozór. Uczciwe przecięcie dostajesz dopiero w jednej płaszczyźnie, dlatego prowadzisz α przez l."
+   "why": "Na drugim rzucie te punkty zwykle się nie pokrywają, czyli prosta i bok się mijają. Dlatego prowadzisz α przez l i szukasz przebicia uczciwie."
   },
   {
    "q": "Masz α″ = l″. Co robisz w następnym kroku?",
@@ -166,7 +166,7 @@
     "Prostą prostopadłą do l w punkcie P"
    ],
    "ok": 0,
-   "why": "m leży i w figurze, i w α. Prosta l też leży w α, więc m i l naprawdę się przecinają, w punkcie P."
+   "why": "m leży i w figurze, i w α, tak jak l. Dwie proste w jednej płaszczyźnie przecinają się (o ile nie są równoległe), w punkcie P."
   },
   {
    "q": "P′ = m′ ∩ l′ wypadł poza figurą. Co robisz?",
@@ -294,14 +294,14 @@
    "why": "Prosta PQ to przecięcie płaszczyzn. Trójkąty mają wspólny tylko jej kawałek, który leży w obu naraz."
   },
   {
-   "q": "Punkt Q wypadł poza trójkątem ABC. Co dalej?",
+   "q": "P leży w obu trójkątach, a Q już poza ABC. Co dalej?",
    "a": [
     "Q i tak jest końcem odcinka przenikania",
     "Trójkąty w ogóle się nie przenikają",
     "Część wspólna kończy się na boku ABC, w punkcie R"
    ],
    "ok": 2,
-   "why": "Q leży na prostej k, ale już poza ABC. Odcinek wspólny urywa się tam, gdzie k wychodzi z ABC przez bok."
+   "why": "Idąc od P w stronę Q, wychodzisz z ABC przez bok w punkcie R. Część wspólna to PR."
   },
   {
    "q": "Co robisz z m, n i płaszczyznami pomocniczymi po skończeniu?",
@@ -425,7 +425,7 @@
     "Nigdy: wystarczą krawędzie ostrosłupa"
    ],
    "ok": 1,
-   "why": "Pionowa krawędź z góry jest punktem. Jeśli ten punkt leży w rzucie ostrosłupa, krawędź przebija jego ścianę."
+   "why": "Pionowa krawędź z góry jest punktem. Jeśli leży w rzucie ostrosłupa, krawędź może przebić ścianę; na π₂ sprawdzasz, czy przebicie mieści się na jej wysokości."
   },
   {
    "q": "Pionowa krawędź przebija ścianę ostrosłupa. Jak znaleźć wysokość punktu?",
@@ -438,14 +438,14 @@
    "why": "Ściana ostrosłupa jest skośna, więc wysokości nie odczytasz od razu. Prosta w ścianie przez W i ten punkt ją daje."
   },
   {
-   "q": "Po czym poznasz na π₁ tylną ścianę graniastosłupa?",
+   "q": "Odnosząca przecina obrys podstawy na π₁ w dwóch punktach. Który jest z tyłu?",
    "a": [
-    "Jej bok podstawy leży bliżej osi x₁₂",
-    "Jej bok podstawy leży dalej od osi x₁₂",
-    "Jest najdłuższym bokiem podstawy"
+    "Bliższy osi x₁₂",
+    "Dalszy od osi x₁₂",
+    "Ten na dłuższym boku podstawy"
    ],
    "ok": 0,
-   "why": "Bliżej osi na primie to dalej od ciebie, czyli z tyłu. Odcinki na tylnej ścianie są na π₂ przerywane."
+   "why": "Porównujesz punkty na tej samej linii patrzenia: bliżej osi na primie to dalej od ciebie. Tylne odcinki są na π₂ przerywane."
   },
   {
    "q": "Linia przenikania leży na tylnej ścianie graniastosłupa. Jak na π₂?",
@@ -458,14 +458,14 @@
    "why": "Odcinek widać tylko wtedy, gdy leży na ścianie widocznej w obu bryłach. Tylna ściana graniastosłupa odpada."
   },
   {
-   "q": "Jak wygląda linia przenikania na π₁?",
+   "q": "Graniastosłup prosty stoi na π₁. Jak na π₁ wygląda przenikanie po jego ścianach bocznych?",
    "a": [
     "Jest osobnym trójkątem w środku podstawy",
     "Pokrywa się z bokami podstawy graniastosłupa",
     "Nie ma jej na π₁"
    ],
    "ok": 1,
-   "why": "Wszystkie punkty leżą na pionowych ścianach, a te z góry są bokami podstawy. Na π₁ nic nie konstruujesz."
+   "why": "Ściany boczne są pionowe, więc z góry są bokami podstawy. Na π₁ nic nie konstruujesz (to nie dotyczy odcinków na podstawach)."
   }
  ],
  "r8": [

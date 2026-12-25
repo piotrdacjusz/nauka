@@ -1,13 +1,13 @@
 {
  "o1": [
   {
-   "q": "Ratyfikowana umowa międzynarodowa stoi w hierarchii poniżej ustawy.",
+   "q": "Umowa ratyfikowana za zgodą wyrażoną w ustawie ma pierwszeństwo przed sprzeczną ustawą.",
    "a": [
     "Prawda",
     "Fałsz"
    ],
-   "ok": 1,
-   "why": "Umowa ratyfikowana za zgodą wyrażoną w ustawie ma pierwszeństwo przed ustawą (art. 91 Konstytucji) — stoi zaraz pod Konstytucją."
+   "ok": 0,
+   "why": "Tak stanowi art. 91 ust. 2 Konstytucji. Umowa ratyfikowana bez takiej zgody tego pierwszeństwa nie ma."
   },
   {
    "q": "Który akt UE obowiązuje w Polsce wprost, bez wdrażania?",
@@ -155,7 +155,7 @@
     "Fałsz"
    ],
    "ok": 0,
-   "why": "Tak (art. 46); wypłacone wynagrodzenie nie podlega zwrotowi, a umowa może to zmienić."
+   "why": "Tak (art. 2 ust. 3); wypłacone wynagrodzenie nie podlega zwrotowi, a umowa może to zmienić."
   },
   {
    "q": "Kupno autorskich praw majątkowych do książki automatycznie daje prawo do jej adaptacji filmowej.",
@@ -222,8 +222,8 @@
     "Prawda",
     "Fałsz"
    ],
-   "ok": 0,
-   "why": "Art. 15a; prowadzący: „dlatego zawsze mówię studentom, żeby uważali”. Uczelnia udostępnia też pracę do JSA."
+   "ok": 1,
+   "why": "Materiał naukowy bez wynagrodzenia dotyczy utworów pracowników (art. 14). Przy pracy dyplomowej uczelnia ma pierwszeństwo publikacji (art. 15a) i sprawdza ją w JSA."
   },
   {
    "q": "Kiedy autor może sam opublikować pracę dyplomową?",
@@ -273,7 +273,7 @@
     "Licencja to zgoda na korzystanie, zbycie jest definitywne"
    ],
    "ok": 2,
-   "why": "Licencję da się „dziś dać, jutro zabrać”; zbycie przenosi prawa definitywnie."
+   "why": "Licencja to zgoda na korzystanie, którą często da się wypowiedzieć (np. zawartą na czas nieoznaczony). Zbycie przenosi prawa definitywnie."
   },
   {
    "q": "Masz prawa majątkowe do logo i zmieniasz mu proporcje bez zgody grafika. Co naruszasz?",
@@ -286,24 +286,24 @@
    "why": "Nienaruszenie praw majątkowych nie znaczy, że nie naruszysz osobistych. Chroni cię klauzula o niewykonywaniu praw osobistych + kara umowna."
   },
   {
-   "q": "Nadzór autorski autorzy wykonują najczęściej, bo jest dobrze płatny.",
+   "q": "Nadzór autorski zawsze jest nieodpłatny.",
    "a": [
     "Prawda",
     "Fałsz"
    ],
    "ok": 1,
-   "why": "Odwrotnie: nadzór jest nieodpłatny, więc autorzy wykonują go najrzadziej."
+   "why": "Nie zawsze: zależy od ustawy i umowy, a art. 60 przewiduje wynagrodzenie np. przy utworach plastycznych. Prowadzący mówił o nim jako o prawie wykonywanym najrzadziej."
   }
  ],
  "o6": [
   {
-   "q": "Dozwolony użytek obejmuje także utwory jeszcze nierozpowszechnione.",
+   "q": "Dozwolony użytek osobisty (art. 23) obejmuje także utwory nierozpowszechnione.",
    "a": [
     "Prawda",
     "Fałsz"
    ],
    "ok": 1,
-   "why": "Dotyczy tylko utworów już rozpowszechnionych; nieudostępniony utwór, jak mówił prowadzący, „po prostu kradniemy”."
+   "why": "Art. 23 dotyczy tylko utworów rozpowszechnionych; nieudostępniony utwór, jak mówił prowadzący, „po prostu kradniemy”."
   },
   {
    "q": "Kto mieści się w kręgu dozwolonego użytku osobistego?",
@@ -322,7 +322,7 @@
     "Fałsz"
    ],
    "ok": 1,
-   "why": "Art. 25: prawo przedruku mają tylko środki masowego przekazu, a autorowi należy się wynagrodzenie."
+   "why": "Art. 25: prawo przedruku mają środki masowego przekazu, nie każdy. Wynagrodzenie należy się w części przypadków (art. 25 ust. 1 pkt 1 lit. b i c)."
   },
   {
    "q": "Firmowa rolka z popularną piosenką jako podkładem. Jak to ocenić?",
@@ -335,13 +335,13 @@
    "why": "Piosenki nie komentujesz ani nie parodiujesz, a profil jest publiczny i reklamowy — tylko licencja, np. z biblioteki platformy."
   },
   {
-   "q": "Wolno rozpowszechniać zdjęcie rzeźby stojącej w parku.",
+   "q": "Wolno rozpowszechniać zdjęcie rzeźby wystawionej na stałe w parku.",
    "a": [
     "Prawda",
     "Fałsz"
    ],
    "ok": 0,
-   "why": "Art. 33 pkt 1: utwory w miejscach publicznych wolno rozpowszechniać, ale nie do tego samego użytku — kopii rzeźby nie postawisz."
+   "why": "Art. 33 pkt 1 (prawo panoramy) wymaga stałego wystawienia w ogólnie dostępnym miejscu. Nie do tego samego użytku: kopii rzeźby nie postawisz."
   },
   {
    "q": "Które wydarzenie wymaga opłaty dla ZAiKS?",
@@ -410,7 +410,7 @@
     "Fałsz"
    ],
    "ok": 0,
-   "why": "Wg wykładu wygasają po 50 latach od końca roku wykonania (art. 89), a autorskie — 70 lat od śmierci twórcy."
+   "why": "Zasadą jest 50 lat od wykonania (art. 89), przy wykonaniu wydanym na fonogramie bywa 70. Autorskie: 70 lat od śmierci twórcy."
   }
  ],
  "o8": [
@@ -484,13 +484,13 @@
    "why": "Gdy w umowie brak terminu — „niezwłocznie po ukończeniu”."
   },
   {
-   "q": "Przy obniżeniu wynagrodzenia za usterki twórca może dostać 0 zł.",
+   "q": "Przy usterkach utworu twórca zawsze ma zagwarantowane co najmniej 25% wynagrodzenia.",
    "a": [
     "Prawda",
     "Fałsz"
    ],
    "ok": 1,
-   "why": "Twórca zawsze zachowuje co najmniej 25% wynagrodzenia umownego."
+   "why": "Art. 55 ust. 1 chroni otrzymaną część wynagrodzenia do 25%, nie gwarantuje wypłaty 25%."
   },
   {
    "q": "Plagiat to wada prawna utworu.",
@@ -509,7 +509,7 @@
     "Po 6 miesiącach"
    ],
    "ok": 2,
-   "why": "6 miesięcy bez zawiadomienia o przyjęciu, odmowie lub zmianach = przyjęcie; wygasają też roszczenia z wad."
+   "why": "6 miesięcy bez zawiadomienia o przyjęciu, odmowie lub zmianach = przyjęcie, chyba że umówiono inny termin. Wygasają też roszczenia z usterek z art. 55 ust. 1."
   },
   {
    "q": "Architekt może odstąpić od umowy z uwagi na istotne interesy twórcze także po wybudowaniu domu.",
