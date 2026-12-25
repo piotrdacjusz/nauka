@@ -1,0 +1,426 @@
+[
+ {
+  "id": "gw",
+  "nazwa": "Geometria wykreślna",
+  "podtytul": "kolokwium oddane 20.12 · H. Zubrowicz",
+  "ikona": "rzut",
+  "lekcje": [
+   {
+    "id": "r1",
+    "t": "Rzuty Monge'a, czyli podłoga i ściana",
+    "url": "https://piotrdacjusz.github.io/gw-nauka/#r1"
+   },
+   {
+    "id": "r2",
+    "t": "Kreska jest płaszczyzną",
+    "url": "https://piotrdacjusz.github.io/gw-nauka/#r2"
+   },
+   {
+    "id": "r3",
+    "t": "Przebicie prostej z płaską figurą",
+    "url": "https://piotrdacjusz.github.io/gw-nauka/#r3"
+   },
+   {
+    "id": "r4",
+    "t": "Przebicie prostej z bryłą",
+    "url": "https://piotrdacjusz.github.io/gw-nauka/#r4"
+   },
+   {
+    "id": "r5",
+    "t": "Przenikanie dwóch trójkątów",
+    "url": "https://piotrdacjusz.github.io/gw-nauka/#r5"
+   },
+   {
+    "id": "r6",
+    "t": "Widoczność",
+    "url": "https://piotrdacjusz.github.io/gw-nauka/#r6"
+   },
+   {
+    "id": "r7",
+    "t": "Przenikanie z graniastosłupem stojącym na π₁",
+    "url": "https://piotrdacjusz.github.io/gw-nauka/#r7"
+   },
+   {
+    "id": "r8",
+    "t": "Obroty i rzeczywista długość odcinka",
+    "url": "https://piotrdacjusz.github.io/gw-nauka/#r8"
+   },
+   {
+    "id": "r9",
+    "t": "Kolokwium 20.12 — wariant 2",
+    "url": "https://piotrdacjusz.github.io/gw-nauka/#r9"
+   }
+  ]
+ },
+ {
+  "id": "chemia",
+  "nazwa": "Chemia",
+  "podtytul": "egzamin · dr Jaworska",
+  "ikona": "kolba",
+  "lekcje": [
+   {
+    "id": "pd2",
+    "t": "Praca domowa 2: jak się do niej zabrać",
+    "url": "https://piotrdacjusz.github.io/chemia-nauka/pd2.html"
+   },
+   {
+    "id": "r1",
+    "t": "Typ wiązania z różnicy elektroujemności",
+    "url": "https://piotrdacjusz.github.io/chemia-nauka/#r1"
+   },
+   {
+    "id": "r2",
+    "t": "Jony z układu okresowego i wzór związku",
+    "url": "https://piotrdacjusz.github.io/chemia-nauka/#r2"
+   },
+   {
+    "id": "r3",
+    "t": "Polarność cząsteczki: wiązania i geometria",
+    "url": "https://piotrdacjusz.github.io/chemia-nauka/#r3"
+   },
+   {
+    "id": "r4",
+    "t": "Oddziaływania między cząsteczkami",
+    "url": "https://piotrdacjusz.github.io/chemia-nauka/#r4"
+   },
+   {
+    "id": "r5",
+    "t": "Budowa atomu: protony, neutrony, elektrony",
+    "url": "https://piotrdacjusz.github.io/chemia-nauka/#r5"
+   },
+   {
+    "id": "r6",
+    "t": "Konfiguracja elektronowa",
+    "url": "https://piotrdacjusz.github.io/chemia-nauka/#r6"
+   },
+   {
+    "id": "r7",
+    "t": "Układ okresowy i trendy",
+    "url": "https://piotrdacjusz.github.io/chemia-nauka/#r7"
+   },
+   {
+    "id": "r8",
+    "t": "Reakcje i bilansowanie równań",
+    "url": "https://piotrdacjusz.github.io/chemia-nauka/#r8"
+   },
+   {
+    "id": "r9",
+    "t": "Mol, masa molowa, objętość molowa",
+    "url": "https://piotrdacjusz.github.io/chemia-nauka/#r9"
+   }
+  ]
+ },
+ {
+  "id": "matematyka",
+  "nazwa": "Matematyka I",
+  "podtytul": "semestr 1, dr Krasińska · egzamin stacjonarny",
+  "ikona": "matma",
+  "lekcje": [
+   {
+    "id": "m1",
+    "t": "Tautologia — metoda zero-jedynkowa",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m1.html"
+   },
+   {
+    "id": "m2",
+    "t": "Skrócona metoda zero-jedynkowa",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m2.html"
+   },
+   {
+    "id": "m3",
+    "t": "Działania na zbiorach i przedziałach",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m3.html"
+   },
+   {
+    "id": "m4",
+    "t": "Własności relacji",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m4.html"
+   },
+   {
+    "id": "m5",
+    "t": "Funkcja: iniekcja, suriekcja, bijekcja",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m5.html"
+   },
+   {
+    "id": "m6",
+    "t": "Granica ciągu",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m6.html"
+   },
+   {
+    "id": "m7",
+    "t": "Szeregi: warunek konieczny, d'Alembert, Cauchy",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m7.html"
+   },
+   {
+    "id": "m8",
+    "t": "Pochodna: definicja, styczna, wzory",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m8.html"
+   },
+   {
+    "id": "m9",
+    "t": "Pochodna iloczynu, ilorazu i funkcji złożonej",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m9.html"
+   }
+  ]
+ },
+ {
+  "id": "rysunek",
+  "nazwa": "Rysunek techniczny",
+  "podtytul": "semestr 1, mgr inż. H. Zubrowicz, gr. I · test zdalny 23.01",
+  "ikona": "cyrkiel",
+  "lekcje": [
+   {
+    "id": "r1",
+    "t": "Rodzaje rysunków, przekrój i rzut",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r1.html"
+   },
+   {
+    "id": "r2",
+    "t": "Oznaczenia materiałów (szrafury) i dokładność oznaczeń",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r2.html"
+   },
+   {
+    "id": "r3",
+    "t": "Otwory, drzwi i okna na rzucie",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r3.html"
+   },
+   {
+    "id": "r4",
+    "t": "Schody, spadki, kondygnacje i poziomy",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r4.html"
+   },
+   {
+    "id": "r5",
+    "t": "Odnośniki, osie, numeracja i pismo techniczne",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r5.html"
+   },
+   {
+    "id": "r6",
+    "t": "Arkusz: formaty, ramka, tabliczka, składanie",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r6.html"
+   },
+   {
+    "id": "r7",
+    "t": "Linie: rodzaje i grubości",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r7.html"
+   },
+   {
+    "id": "r8",
+    "t": "AutoCAD: start, mysz, snapy, jednostki",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r8.html"
+   },
+   {
+    "id": "r9",
+    "t": "AutoCAD: polilinia, kreskowanie, modyfikacje",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r9.html"
+   },
+   {
+    "id": "r10",
+    "t": "AutoCAD: warstwy, typy linii, style tekstu",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r10.html"
+   },
+   {
+    "id": "r11",
+    "t": "Wymiarowanie",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r11.html"
+   }
+  ]
+ },
+ {
+  "id": "bhp",
+  "nazwa": "BHP i ergonomia",
+  "podtytul": "semestr 1, inspektor pracy · test 30 pytań ABCD, 30 min",
+  "ikona": "kask",
+  "lekcje": [
+   {
+    "id": "b1",
+    "t": "Przepis, zasada, norma i najsłabsze ogniwo",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b1.html"
+   },
+   {
+    "id": "b2",
+    "t": "Obowiązki pracownika i kierownika",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b2.html"
+   },
+   {
+    "id": "b3",
+    "t": "Ryzyko zawodowe, badania lekarskie, szkolenia i chemia",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b3.html"
+   },
+   {
+    "id": "b4",
+    "t": "Pomieszczenia pracy w liczbach i ochrona ppoż.",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b4.html"
+   },
+   {
+    "id": "b5",
+    "t": "Maszyny: CE na blasze, WE na papierze, osłony",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b5.html"
+   },
+   {
+    "id": "b6",
+    "t": "Plac budowy: zawiadomienie, strefa, wykopy, prąd",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b6.html"
+   },
+   {
+    "id": "b7",
+    "t": "Praca na wysokości, poręcze, szelki, rusztowania",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b7.html"
+   },
+   {
+    "id": "b8",
+    "t": "Wypadek przy pracy: cztery elementy i rodzaje",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b8.html"
+   },
+   {
+    "id": "b9",
+    "t": "Postępowanie powypadkowe krok po kroku",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b9.html"
+   },
+   {
+    "id": "b10",
+    "t": "Ergonomia i stanowisko przy komputerze",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b10.html"
+   }
+  ]
+ },
+ {
+  "id": "ti",
+  "nazwa": "Technologie informacyjne",
+  "podtytul": "semestr 1 · zaliczenie: test 25–30 pytań na Teamsie",
+  "ikona": "laptop",
+  "lekcje": [
+   {
+    "id": "t1",
+    "t": "Slajd, który działa — zasady projektowania",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t1.html"
+   },
+   {
+    "id": "t2",
+    "t": "PowerPoint, Prezi, Canva — co do czego",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t2.html"
+   },
+   {
+    "id": "t3",
+    "t": "Wystąpienie: przygotowanie, głos, publiczność",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t3.html"
+   },
+   {
+    "id": "t4",
+    "t": "Netykieta, fake newsy, weryfikacja informacji",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t4.html"
+   },
+   {
+    "id": "t5",
+    "t": "Prawo autorskie i licencje",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t5.html"
+   },
+   {
+    "id": "t6",
+    "t": "Hasła, menedżer haseł i 2FA",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t6.html"
+   },
+   {
+    "id": "t7",
+    "t": "Phishing i socjotechnika",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t7.html"
+   },
+   {
+    "id": "t8",
+    "t": "Malware, kopie zapasowe, reagowanie na incydent",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t8.html"
+   },
+   {
+    "id": "t9",
+    "t": "RODO i prywatność",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t9.html"
+   },
+   {
+    "id": "t10",
+    "t": "Sztuczna inteligencja: jak działa i jakie narzędzia",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t10.html"
+   }
+  ]
+ },
+ {
+  "id": "owi",
+  "nazwa": "Własność intelektualna",
+  "podtytul": "semestr 1, r.pr. B. Machul · test prawda/fałsz na Moodle",
+  "ikona": "paragraf",
+  "lekcje": [
+   {
+    "id": "o1",
+    "t": "Źródła prawa i ustawa o prawie autorskim",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o1.html"
+   },
+   {
+    "id": "o2",
+    "t": "Utwór: co jest chronione, a co nie",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o2.html"
+   },
+   {
+    "id": "o3",
+    "t": "Opracowanie i inspiracja",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o3.html"
+   },
+   {
+    "id": "o4",
+    "t": "Kto jest twórcą: współtwórcy, pracownicy, studenci",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o4.html"
+   },
+   {
+    "id": "o5",
+    "t": "Prawa osobiste i prawa majątkowe",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o5.html"
+   },
+   {
+    "id": "o6",
+    "t": "Dozwolony użytek",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o6.html"
+   },
+   {
+    "id": "o7",
+    "t": "Czas trwania praw i domena publiczna",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o7.html"
+   },
+   {
+    "id": "o8",
+    "t": "Umowy: przeniesienie praw, licencja, projekt domu",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o8.html"
+   },
+   {
+    "id": "o9",
+    "t": "Umowa o utwór: termin, wady, odstąpienie",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o9.html"
+   },
+   {
+    "id": "o10",
+    "t": "Naruszenia: roszczenia, kary, wizerunek",
+    "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o10.html"
+   }
+  ]
+ },
+ {
+  "id": "animacje",
+  "nazwa": "Animacje z Claude",
+  "podtytul": "filmy do marek · 3 lekcje",
+  "ikona": "klaps",
+  "lekcje": [
+   {
+    "id": "l1",
+    "t": "Brief ruchu",
+    "url": "https://piotrdacjusz.github.io/animacje-nauka/#l1"
+   },
+   {
+    "id": "l2",
+    "t": "Styl i rytm",
+    "url": "https://piotrdacjusz.github.io/animacje-nauka/#l2"
+   },
+   {
+    "id": "l3",
+    "t": "Ocena i narzędzia",
+    "url": "https://piotrdacjusz.github.io/animacje-nauka/#l3"
+   }
+  ]
+ }
+]

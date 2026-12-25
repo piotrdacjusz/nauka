@@ -1,0 +1,17 @@
+// Offline: najpierw pamięć podręczna, w tle dociąga nowszą wersję
+const WERSJA = "nauka-1";
+const PLIKI = ["./", "index.html", "app.js", "ikony.js", "kursy.json", "manifest.webmanifest",
+  "quizy/gw.json", "quizy/chemia.json", "quizy/matematyka.json", "quizy/rysunek.json", "quizy/bhp.json", "quizy/ti.json", "quizy/owi.json", "quizy/animacje.json",
+  "fonty/lato-latin-400-normal.woff2", "fonty/lato-latin-ext-400-normal.woff2", "fonty/lato-latin-900-normal.woff2", "fonty/lato-latin-ext-900-normal.woff2",
+  "fonty/caveat-latin-700-normal.woff2", "fonty/caveat-latin-ext-700-normal.woff2", "ikony/apple-touch-icon.png", "ikony/ikona-192.png"];
+self.addEventListener("install", e => e.waitUntil(caches.open(WERSJA).then(c => Promise.all(PLIKI.map(p => c.add(p).catch(() => {})))).then(() => self.skipWaiting())));
+self.addEventListener("activate", e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n !== WERSJA).map(n => caches.delete(n)))).then(() => self.clients.claim())));
+self.addEventListener("fetch", e => {
+  const u = new URL(e.request.url);
+  if (e.request.method !== "GET" || u.origin !== location.origin || !u.pathname.startsWith(new URL(self.registration.scope).pathname)) return;
+  e.respondWith(caches.open(WERSJA).then(async c => {
+    const z = await c.match(e.request, { ignoreSearch: true });
+    const siec = fetch(e.request).then(r => { if (r.ok) c.put(e.request, r.clone()); return r; }).catch(() => z);
+    return z || siec;
+  }));
+});

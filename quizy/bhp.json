@@ -1,0 +1,770 @@
+{
+ "b1": [
+  {
+   "q": "Na bezpieczeństwo pracy zawsze składają się:",
+   "a": [
+    "technika, organizacja i ludzie",
+    "przepisy, normy i zasady",
+    "maszyny, nadzór i kary",
+    "szkolenia, badania i ŚOI"
+   ],
+   "ok": 0,
+   "why": "Prowadzący rozkłada każdy wypadek na trzy elementy: technikę, organizację i ludzi. Człowiek jest w nich najsłabszym ogniwem."
+  },
+  {
+   "q": "Przepis to reguła, która:",
+   "a": [
+    "nie musi być nigdzie zapisana",
+    "wynika z ustawy albo rozporządzenia",
+    "obowiązuje tylko producentów maszyn",
+    "jest zaleceniem dla użytkownika"
+   ],
+   "ok": 1,
+   "why": "Przepis ma sankcję prawną, bo stoi za nim ustawa lub rozporządzenie. Zasada to tylko przyjęty sposób działania."
+  },
+  {
+   "q": "Dla kogo norma (np. maszynowa) jest obowiązkowa?",
+   "a": [
+    "dla każdego użytkownika",
+    "dla inspektora pracy",
+    "dla producentów maszyn i urządzeń",
+    "dla kierownika budowy"
+   ],
+   "ok": 2,
+   "why": "Użytkownikowi norma co do zasady tylko się zaleca. Obowiązkowa jest dla producentów maszyn i urządzeń."
+  },
+  {
+   "q": "Od którego roku w Polsce mówimy o ryzyku zawodowym?",
+   "a": [
+    "1974",
+    "1989",
+    "2003",
+    "1996"
+   ],
+   "ok": 3,
+   "why": "Ryzyko zawodowe weszło do Polski w 1996 r. Od tego czasu pracodawca musi je oceniać i dokumentować."
+  },
+  {
+   "q": "Co pracownik robi z oceną ryzyka zawodowego?",
+   "a": [
+    "zapoznaje się z nią i ją podpisuje",
+    "sam ją sporządza",
+    "dostaje ją dopiero po wypadku",
+    "nic, to dokument tylko dla PIP"
+   ],
+   "ok": 0,
+   "why": "Ocena ma być rzetelnym dokumentem, który pracownicy znają i podpisują. Ocena bez podpisów w szufladzie po wypadku działa przeciw firmie."
+  },
+  {
+   "q": "Kto nadzoruje samą budowę i jej konstrukcję?",
+   "a": [
+    "Państwowa Inspekcja Sanitarna",
+    "powiatowy inspektor nadzoru budowlanego",
+    "Państwowa Inspekcja Pracy",
+    "Centralny Instytut Ochrony Pracy"
+   ],
+   "ok": 1,
+   "why": "Warunki pracy kontroluje PIP, higienę PIS, a budowę i jej konstrukcję powiatowy inspektor nadzoru budowlanego. CIOP to instytut badawczy, nie organ kontroli."
+  }
+ ],
+ "b2": [
+  {
+   "q": "Który punkt art. 212 KP mówi o egzekwowaniu przepisów BHP?",
+   "a": [
+    "pkt 1",
+    "pkt 3",
+    "pkt 5",
+    "pkt 7"
+   ],
+   "ok": 2,
+   "why": "Prowadzący najmocniej podkreślał punkt 5: kierujący egzekwuje przestrzeganie BHP od podwładnych."
+  },
+  {
+   "q": "Łańcuch egzekwowania BHP według prowadzącego to:",
+   "a": [
+    "pracodawca → kierownik → pracownik",
+    "inspektor → pracodawca → pracownik",
+    "pracownik → kierownik → pracodawca",
+    "kierownik → inspektor → pracownik"
+   ],
+   "ok": 0,
+   "why": "Pracodawca egzekwuje od kierownika, a kierownik od pracownika. Kierownik, który przymyka oko, sam odpowiada."
+  },
+  {
+   "q": "Łączna kara pieniężna z art. 108 KP nie może przekroczyć:",
+   "a": [
+    "jednodniowego wynagrodzenia",
+    "1/4 wynagrodzenia",
+    "połowy wynagrodzenia",
+    "1/10 wynagrodzenia"
+   ],
+   "ok": 3,
+   "why": "Za jedno przekroczenie limitem jest jednodniowe wynagrodzenie, a wszystkie kary razem nie mogą przekroczyć 1/10 wynagrodzenia."
+  },
+  {
+   "q": "Środkiem ochrony indywidualnej (ŚOI) jest:",
+   "a": [
+    "balustrada",
+    "szelki bezpieczeństwa",
+    "siatka bezpieczeństwa",
+    "daszek ochronny"
+   ],
+   "ok": 1,
+   "why": "ŚOI chroni jedną osobę: kask, okulary, szelki. Balustrady, siatki i daszki chronią całą grupę, więc to ochrona zbiorowa."
+  },
+  {
+   "q": "Gdy pracownikowi grozi bezpośrednie niebezpieczeństwo, może:",
+   "a": [
+    "powstrzymać się od pracy",
+    "tylko zgłosić to po zmianie",
+    "pracować dalej na własne ryzyko",
+    "żądać kary dla kierownika"
+   ],
+   "ok": 0,
+   "why": "Pracownik ma prawo powstrzymać się od pracy przy bezpośrednim zagrożeniu. Musi też niezwłocznie zgłaszać zagrożenia i wypadki."
+  },
+  {
+   "q": "Wydanie pracownikowi kasku i odzieży roboczej musi być:",
+   "a": [
+    "ustne, przy świadku",
+    "wpisane do dziennika budowy",
+    "potwierdzone podpisem pracownika",
+    "zgłoszone do PIP"
+   ],
+   "ok": 2,
+   "why": "„Kwit na stół”: bez podpisu w postępowaniu powypadkowym sprzętu po prostu „nie było”."
+  }
+ ],
+ "b3": [
+  {
+   "q": "Bez wypadków ocenę ryzyka zawodowego aktualizuje się co:",
+   "a": [
+    "rok",
+    "2 lata",
+    "3 lata",
+    "5 lat"
+   ],
+   "ok": 3,
+   "why": "Bez zdarzeń co 5 lat, a po wypadku przy pracy od razu."
+  },
+  {
+   "q": "Który artykuł KP dotyczy badań lekarskich (prowadzący „pisze za to mandaty”)?",
+   "a": [
+    "art. 226",
+    "art. 229",
+    "art. 212",
+    "art. 108"
+   ],
+   "ok": 1,
+   "why": "Badania to art. 229; § 4 zakazuje dopuszczenia do pracy bez aktualnego orzeczenia. Art. 226 to ocena ryzyka."
+  },
+  {
+   "q": "Przy przeniesieniu pracownika na inne stanowisko wykonuje się badania:",
+   "a": [
+    "wstępne",
+    "okresowe",
+    "kontrolne",
+    "nie trzeba badań"
+   ],
+   "ok": 0,
+   "why": "Wstępne robi kandydat, młodociany i pracownik przenoszony na inne stanowisko. Kontrolne są po L4 dłuższym niż 30 dni."
+  },
+  {
+   "q": "Od jakiej wysokości dopuszczenie do pracy na wysokości musi być w orzeczeniu?",
+   "a": [
+    "powyżej 1 m",
+    "powyżej 2 m",
+    "powyżej 3 m",
+    "powyżej 5 m"
+   ],
+   "ok": 2,
+   "why": "Przy pracy powyżej 3 m lekarz musi wprost dopuścić do pracy na wysokości. Sama „praca na wysokości” zaczyna się już od 1 m."
+  },
+  {
+   "q": "Od jakiego zwrotu zagrożenia substancja jest niebezpieczna (wg zajęć)?",
+   "a": [
+    "od H100 wzwyż",
+    "od H300 wzwyż",
+    "od H200 wzwyż",
+    "od H400 wzwyż"
+   ],
+   "ok": 1,
+   "why": "Prowadzący kazał zapisać: od H300 wzwyż substancja niebezpieczna. Każda ma też kartę charakterystyki z 16 punktami."
+  },
+  {
+   "q": "Instruktaż ogólny trwa:",
+   "a": [
+    "8 h",
+    "1 h",
+    "5 h",
+    "3 h"
+   ],
+   "ok": 3,
+   "why": "Instruktaż ogólny 3 h, stanowiskowy 8 h. Potem są szkolenia okresowe, przy pracach szczególnie niebezpiecznych raz w roku."
+  },
+  {
+   "q": "Decyzję o stwierdzeniu choroby zawodowej wydaje:",
+   "a": [
+    "powiatowy inspektor sanitarny",
+    "lekarz medycyny pracy",
+    "okręgowy inspektor pracy",
+    "ZUS"
+   ],
+   "ok": 0,
+   "why": "Lekarze wydają opinię, a decyzję wydaje powiatowy inspektor sanitarny. Choroba musi być wywołana czynnikami pracy i być w wykazie."
+  }
+ ],
+ "b4": [
+  {
+   "q": "Pomieszczenie czasowej pracy to pobyt na jednej zmianie:",
+   "a": [
+    "poniżej 2 h",
+    "od 2 do 4 h",
+    "od 4 do 6 h",
+    "powyżej 4 h"
+   ],
+   "ok": 1,
+   "why": "Czasowa praca to 2–4 h, stała to łącznie powyżej 4 h na dobę. Poniżej 2 h to w ogóle nie jest pomieszczenie pracy."
+  },
+  {
+   "q": "Ile wolnej powierzchni podłogi przypada na pracownika?",
+   "a": [
+    "1 m²",
+    "2 m²",
+    "4 m²",
+    "13 m²"
+   ],
+   "ok": 1,
+   "why": "2 m² wolnej podłogi i 13 m³ wolnej objętości powietrza na osobę. 13 to metry sześcienne, nie kwadratowe."
+  },
+  {
+   "q": "Wysokość pomieszczenia stałej pracy bez czynników szkodliwych to:",
+   "a": [
+    "2,5 m",
+    "2,2 m",
+    "3,3 m",
+    "3 m"
+   ],
+   "ok": 3,
+   "why": "3 m, a przy czynnikach szkodliwych 3,3 m."
+  },
+  {
+   "q": "Minimalna temperatura w pomieszczeniu pracy biurowej to:",
+   "a": [
+    "14 °C",
+    "16 °C",
+    "18 °C",
+    "20 °C"
+   ],
+   "ok": 2,
+   "why": "18 °C przy pracy biurowej, 14 °C przy pracy fizycznej."
+  },
+  {
+   "q": "Akumulatorownię lokuje się na najwyższej kondygnacji, bo wydziela się:",
+   "a": [
+    "wodór",
+    "tlenek węgla",
+    "chlor",
+    "dwutlenek węgla"
+   ],
+   "ok": 0,
+   "why": "Wodór jest lekki i wybuchowy. Przy wybuchu ma pójść lekki dach, a nie cały budynek."
+  },
+  {
+   "q": "Kategoria ZL budynków w ochronie ppoż. dotyczy budynków:",
+   "a": [
+    "produkcyjno-magazynowych",
+    "inwentarskich",
+    "zagrożenia ludzi",
+    "zakładów chemicznych"
+   ],
+   "ok": 2,
+   "why": "ZL to ludzie, PM produkcja i magazyny, IN budynki inwentarskie."
+  },
+  {
+   "q": "Ustęp może być oddalony od stanowiska w budynku najwyżej o:",
+   "a": [
+    "50 m",
+    "75 m",
+    "100 m",
+    "125 m"
+   ],
+   "ok": 1,
+   "why": "Do 75 m od stanowiska; 125 m dopuszcza się przy pracy na otwartej przestrzeni."
+  }
+ ],
+ "b5": [
+  {
+   "q": "Znak CE na nowej maszynie umieszcza się:",
+   "a": [
+    "w deklaracji zgodności",
+    "w instrukcji obsługi",
+    "na tabliczce znamionowej",
+    "w DTR"
+   ],
+   "ok": 2,
+   "why": "Hak z zajęć: CE na blasze, WE na papierze. Deklaracja zgodności to dokument WE."
+  },
+  {
+   "q": "Jak długo przechowuje się DTR maszyny?",
+   "a": [
+    "5 lat",
+    "10 lat",
+    "do kasacji maszyny",
+    "2 lata"
+   ],
+   "ok": 1,
+   "why": "Dokumentację techniczno-ruchową trzymasz 10 lat."
+  },
+  {
+   "q": "Ile wypadków przy pracy dotyczy maszyn (wg zajęć)?",
+   "a": [
+    "ok. 10%",
+    "ok. 25%",
+    "ok. 60%",
+    "ok. 40%"
+   ],
+   "ok": 3,
+   "why": "Około 40% wypadków przy pracy dotyczy maszyn, stąd tyle wymagań przy ich odbiorze."
+  },
+  {
+   "q": "Kolor przycisku „stop” i jego status to:",
+   "a": [
+    "czerwony, ma pierwszeństwo przed start",
+    "zielony, ma pierwszeństwo przed start",
+    "czerwony, równorzędny ze start",
+    "żółty, działa tylko w trybie awaryjnym"
+   ],
+   "ok": 0,
+   "why": "Zielony to start, czerwony to stop, a stop zawsze wygrywa. Do tego wyłącznik awaryjny, czyli „grzybek”."
+  },
+  {
+   "q": "Konserwację i czyszczenie maszyny wykonuje się:",
+   "a": [
+    "w ruchu, na niskich obrotach",
+    "tylko na postoju",
+    "w ruchu, z osłoną",
+    "w dowolnym stanie, w rękawicach"
+   ],
+   "ok": 1,
+   "why": "Tylko na postoju, po zatrzymaniu się elementów. Uważaj na ruch bezwładnościowy, który trwa po wyłączeniu."
+  },
+  {
+   "q": "Maszyny szczególnie niebezpieczne (np. obrabiarki do drewna) przechodzą przez:",
+   "a": [
+    "Państwową Inspekcję Pracy",
+    "kierownika budowy",
+    "jednostkę notyfikowaną",
+    "powiatowego inspektora sanitarnego"
+   ],
+   "ok": 2,
+   "why": "Ocenę zgodności maszyn szczególnie niebezpiecznych robi jednostka notyfikowana. Przy nowej maszynie niezgodnej działa nadzór rynku wobec producenta."
+  },
+  {
+   "q": "Urządzenie oburęczne stosuje się typowo przy:",
+   "a": [
+    "prasach",
+    "drabinach",
+    "rusztowaniach",
+    "rozdzielnicach"
+   ],
+   "ok": 0,
+   "why": "Sterowanie oburęczne zmusza do trzymania obu rąk na przyciskach, więc żadna nie trafi pod prasę."
+  }
+ ],
+ "b6": [
+  {
+   "q": "Strefa niebezpieczna wynosi co najmniej 1/10 wysokości, ale nie mniej niż:",
+   "a": [
+    "3 m",
+    "4 m",
+    "6 m",
+    "10 m"
+   ],
+   "ok": 2,
+   "why": "Przy 15 m elewacji 1/10 daje 1,5 m, ale przepis każe dać minimum 6 m."
+  },
+  {
+   "q": "Strefę niebezpieczną grodzi się balustradą o wysokości:",
+   "a": [
+    "1,1 m",
+    "1,5 m",
+    "0,9 m",
+    "2,0 m"
+   ],
+   "ok": 0,
+   "why": "Balustrada strefy ma 1,1 m; 1,5 m to ogrodzenie całego placu budowy."
+  },
+  {
+   "q": "Szerokość dwukierunkowego przejścia dla pieszych na budowie to:",
+   "a": [
+    "0,75 m",
+    "1,0 m",
+    "1,5 m",
+    "1,2 m"
+   ],
+   "ok": 3,
+   "why": "Jednokierunkowe 0,75 m, dwukierunkowe 1,2 m."
+  },
+  {
+   "q": "Zawiadomienie PIP jest wymagane m.in., gdy zakres robót przekracza:",
+   "a": [
+    "100 osobodni",
+    "500 osobodni",
+    "300 osobodni",
+    "1000 osobodni"
+   ],
+   "ok": 1,
+   "why": "Próg: ponad 30 dni roboczych przy co najmniej 20 osobach naraz albo ponad 500 osobodni."
+  },
+  {
+   "q": "Za całość budowy według zajęć zawsze odpowiada:",
+   "a": [
+    "inspektor nadzoru",
+    "koordynator BHP",
+    "podwykonawca",
+    "kierownik budowy"
+   ],
+   "ok": 3,
+   "why": "Za całość zawsze kierownik budowy. Koordynator (art. 208) potrzebny jest, gdy na terenie pracuje kilku pracodawców."
+  },
+  {
+   "q": "Otwór w stropie zabezpieczasz:",
+   "a": [
+    "taśmą ostrzegawczą",
+    "tabliczką „uwaga otwór”",
+    "przykryciem albo balustradą",
+    "pachołkami drogowymi"
+   ],
+   "ok": 2,
+   "why": "Taśma ostrzegawcza tylko ostrzega, nie jest zabezpieczeniem. Otwór się przykrywa albo grodzi balustradą."
+  },
+  {
+   "q": "Gdzie składa się urobek z wykopu?",
+   "a": [
+    "poza klinem odłamu gruntu",
+    "tuż przy krawędzi wykopu",
+    "na dnie wykopu",
+    "na rozparciu ścian"
+   ],
+   "ok": 0,
+   "why": "Urobek przy krawędzi dociąża klin odłamu i ściana wykopu może się osunąć."
+  }
+ ],
+ "b7": [
+  {
+   "q": "Wysokość krawężnika (bortnicy) poręczy ochronnej to:",
+   "a": [
+    "0,10 m",
+    "0,15 m",
+    "0,30 m",
+    "0,50 m"
+   ],
+   "ok": 1,
+   "why": "Poręcz 1,1 m, krawężnik 0,15 m i poprzeczka w połowie wysokości."
+  },
+  {
+   "q": "Poprzeczkę poręczy ochronnej montuje się:",
+   "a": [
+    "tuż nad krawężnikiem",
+    "na wysokości 0,9 m",
+    "w połowie wysokości",
+    "tylko przy wietrze"
+   ],
+   "ok": 2,
+   "why": "Poprzeczka idzie w połowie wysokości poręczy. W omawianym wypadku zamiast poręczy 1,1 m była tylko poprzeczka na 0,9 m."
+  },
+  {
+   "q": "Maksymalna długość linki szelek bezpieczeństwa to:",
+   "a": [
+    "1,5 m",
+    "1,0 m",
+    "2,0 m",
+    "3,0 m"
+   ],
+   "ok": 0,
+   "why": "Linka nie dłuższa niż 1,5 m, a szelki muszą mieć znak CE."
+  },
+  {
+   "q": "Szelki, które zadziałały przy upadku:",
+   "a": [
+    "wracają do użytku po przeglądzie",
+    "służą do końca 5 lat",
+    "wycofuje się od razu",
+    "przekazuje się do ćwiczeń"
+   ],
+   "ok": 2,
+   "why": "Po zadziałaniu przy upadku szelki idą do wycofania od razu, nawet jeśli wyglądają jak nowe. Nieużywane wycofuje się po 5 latach."
+  },
+  {
+   "q": "Metalowe rusztowanie musi mieć m.in.:",
+   "a": [
+    "piorunochron",
+    "znak PN-EN 131",
+    "oświetlenie 500 lx",
+    "osłony do 2,5 m"
+   ],
+   "ok": 0,
+   "why": "Rusztowanie ma tabliczkę, kotwienie, a metalowe także piorunochron. PN-EN 131 to drabiny."
+  },
+  {
+   "q": "Na tabliczce rusztowania musi być:",
+   "a": [
+    "data następnego przeglądu UDT",
+    "wykonawca i dopuszczalne obciążenie",
+    "nazwisko inwestora",
+    "numer pozwolenia na budowę"
+   ],
+   "ok": 1,
+   "why": "Tabliczka podaje wykonawcę i dopuszczalne obciążenie."
+  },
+  {
+   "q": "Rusztowanie „warszawskie”:",
+   "a": [
+    "ma certyfikat po montażu",
+    "jest zalecane do dociepleń",
+    "nie ma certyfikatu",
+    "wymaga tylko wpisu inwestora"
+   ],
+   "ok": 2,
+   "why": "Rusztowanie warszawskie nie ma certyfikatu. Rusztowanie stawia się według dokumentacji producenta albo projektu indywidualnego."
+  }
+ ],
+ "b8": [
+  {
+   "q": "Definicja wypadku przy pracy wymaga, by zdarzenie było:",
+   "a": [
+    "nagłe",
+    "zawinione przez pracodawcę",
+    "zgłoszone w 7 dni",
+    "udokumentowane L4"
+   ],
+   "ok": 0,
+   "why": "Elementy to nagłość, przyczyna zewnętrzna, uraz lub śmierć i związek z pracą. Wina pracodawcy nie należy do definicji."
+  },
+  {
+   "q": "Nagłość zdarzenia to czas nie dłuższy niż:",
+   "a": [
+    "1 godzina",
+    "1 tydzień",
+    "1 zmiana robocza",
+    "1 doba kalendarzowa"
+   ],
+   "ok": 2,
+   "why": "Nagłe zdarzenie mieści się w jednej zmianie roboczej."
+  },
+  {
+   "q": "Wypadek zbiorowy to zdarzenie, w którym poszkodowane są co najmniej:",
+   "a": [
+    "3 osoby",
+    "2 osoby",
+    "5 osób",
+    "10 osób"
+   ],
+   "ok": 1,
+   "why": "Wystarczą dwie osoby poszkodowane w jednym zdarzeniu."
+  },
+  {
+   "q": "Którego zdarzenia nie uznano na zajęciach za wypadek przy pracy?",
+   "a": [
+    "upadek z dachu bez polecenia",
+    "porażenie prądem przy maszynie",
+    "zasłabnięcie z powodu tętniaka",
+    "uraz psychiczny po zdarzeniu"
+   ],
+   "ok": 2,
+   "why": "Tętniak to przyczyna wewnętrzna, więc brakuje przyczyny zewnętrznej. Działanie w interesie zakładu bez polecenia i uraz psychiczny się liczą."
+  },
+  {
+   "q": "Kartę wypadku (zamiast protokołu) sporządza się przy:",
+   "a": [
+    "umowie o pracę na czas nieokreślony",
+    "wypadku zbiorowym etatowców",
+    "wypadku śmiertelnym na etacie",
+    "umowie zlecenia lub wypadku w drodze"
+   ],
+   "ok": 3,
+   "why": "Protokół jest przy umowie o pracę, karta przy umowach cywilnoprawnych i wypadkach w drodze do lub z pracy."
+  },
+  {
+   "q": "W jakim terminie od zatrudnienia trzeba zgłosić pracownika do ubezpieczenia?",
+   "a": [
+    "7 dni",
+    "14 dni",
+    "30 dni",
+    "3 dni"
+   ],
+   "ok": 0,
+   "why": "7 dni od zatrudnienia. Bez zgłoszenia nie ma świadczeń z ZUS."
+  },
+  {
+   "q": "Wypadek zrównany z wypadkiem przy pracy to np. wypadek:",
+   "a": [
+    "w podróży służbowej",
+    "w czasie urlopu wypoczynkowego",
+    "w trakcie bójki osobistej",
+    "podczas zakupów prywatnych"
+   ],
+   "ok": 0,
+   "why": "Podróż służbowa, staż z urzędu pracy czy zlecenie to przykłady z zajęć. Świadczenia są, ale nie obciążają składki pracodawcy."
+  }
+ ],
+ "b9": [
+  {
+   "q": "Kto decyduje o zgłoszeniu wypadku do PIP i prokuratora?",
+   "a": [
+    "policja",
+    "pracodawca",
+    "lekarz pogotowia",
+    "poszkodowany"
+   ],
+   "ok": 1,
+   "why": "Kodeks pracy nakłada to wyłącznie na pracodawcę. Rada prowadzącego: w razie wątpliwości lepiej zgłosić."
+  },
+  {
+   "q": "Przy wypadku lekkim zgodę na zmiany w miejscu wypadku daje:",
+   "a": [
+    "inspektor pracy",
+    "prokurator",
+    "pracodawca z SIP",
+    "ZUS"
+   ],
+   "ok": 2,
+   "why": "Przy wypadku lekkim pracodawca razem ze społecznym inspektorem pracy. Przy ciężkim, śmiertelnym i zbiorowym zgodę dają inspektor i prokurator."
+  },
+  {
+   "q": "Miejsce wypadku ciężkiego można zmienić przed zgodą organów tylko, by:",
+   "a": [
+    "ratować ludzi lub mienie",
+    "wznowić produkcję",
+    "posprzątać przed oględzinami",
+    "zrobić miejsce dla mediów"
+   ],
+   "ok": 0,
+   "why": "Wyjątek dotyczy tylko ratowania ludzi lub mienia. Maszyn nie ruszasz, rusztowania nie rozbierasz."
+  },
+  {
+   "q": "Kogo zespół powypadkowy wysłuchuje na końcu?",
+   "a": [
+    "naocznych świadków",
+    "kierownika budowy",
+    "poszkodowanego",
+    "służbę BHP"
+   ],
+   "ok": 2,
+   "why": "Najpierw naoczni świadkowie, poszkodowany na końcu, bez sugerowania odpowiedzi."
+  },
+  {
+   "q": "Zespół u pracodawcy zatrudniającego mniej niż 20 osób to:",
+   "a": [
+    "pracodawca i lekarz",
+    "specjalista spoza zakładu i przeszkolony pracownik",
+    "inspektor PIP i świadek",
+    "dwóch kierowników"
+   ],
+   "ok": 1,
+   "why": "Przy mniej niż 20 pracownikach zamiast służby BHP i SIP siada specjalista z zewnątrz i przeszkolony pracownik."
+  },
+  {
+   "q": "Dane o wypadkach w formularzu ZUS IWA przekazuje się do:",
+   "a": [
+    "końca stycznia",
+    "końca marca",
+    "30 czerwca",
+    "końca roku"
+   ],
+   "ok": 0,
+   "why": "ZUS IWA składa się do końca stycznia. Do tego rejestr wypadków i karta statystyczna do GUS."
+  },
+  {
+   "q": "Wnioski profilaktyczne w protokole muszą:",
+   "a": [
+    "obejmować szkolenie wszystkich",
+    "odpowiadać przyczynom wypadku",
+    "przewidywać karę dla winnego",
+    "być zatwierdzone przez PIP"
+   ],
+   "ok": 1,
+   "why": "Gdy przyczyną była brakująca poręcz, „przeszkolić wszystkich” to zły wniosek. Po wypadku aktualizuje się też ocenę ryzyka."
+  }
+ ],
+ "b10": [
+  {
+   "q": "Ergonomia korekcyjna:",
+   "a": [
+    "poprawia istniejące stanowiska",
+    "uwzględnia człowieka już w projekcie",
+    "dotyczy tylko maszyn budowlanych",
+    "to inna nazwa medycyny pracy"
+   ],
+   "ok": 0,
+   "why": "Korekcyjna poprawia to, co już stoi, a koncepcyjna działa na etapie projektu."
+  },
+  {
+   "q": "Trzecia, ostatnia faza obsługi maszyny to:",
+   "a": [
+    "percepcja",
+    "decyzja",
+    "konserwacja",
+    "sterowanie"
+   ],
+   "ok": 3,
+   "why": "Kolejność: percepcja (odbiór sygnału), decyzja (przetworzenie), sterowanie (ruch na urządzeniu)."
+  },
+  {
+   "q": "Oparcie krzesła przy komputerze powinno się odchylać do tyłu w zakresie:",
+   "a": [
+    "0–15°",
+    "5–30°",
+    "10–45°",
+    "30–60°"
+   ],
+   "ok": 1,
+   "why": "Oparcie 5–30°, a 0–15° to regulacja pochylenia klawiatury."
+  },
+  {
+   "q": "Zakres regulacji pochylenia klawiatury to:",
+   "a": [
+    "5–30°",
+    "15–45°",
+    "0–15°",
+    "nie wymaga regulacji"
+   ],
+   "ok": 2,
+   "why": "Klawiatura 0–15°; ramię z przedramieniem mają tworzyć kąt prosty."
+  },
+  {
+   "q": "Minimalna odległość od tyłu sąsiedniego monitora to:",
+   "a": [
+    "0,4 m",
+    "0,6 m",
+    "1,2 m",
+    "0,8 m"
+   ],
+   "ok": 3,
+   "why": "0,8 m od tyłu sąsiedniego monitora. 0,6 m to odstęp między monitorami obok siebie."
+  },
+  {
+   "q": "Kąt między ramieniem a przedramieniem przy klawiaturze powinien być:",
+   "a": [
+    "prosty",
+    "ostry, ok. 45°",
+    "rozwarty, ok. 150°",
+    "dowolny, byle wygodny"
+   ],
+   "ok": 0,
+   "why": "Kąt prosty, czyli około 90°."
+  },
+  {
+   "q": "Jeśli lekarz zaleci okulary do pracy przy monitorze, pracodawca:",
+   "a": [
+    "nie ma obowiązków",
+    "dofinansowuje okulary",
+    "kupuje je tylko kierownikom",
+    "odlicza ich koszt z pensji"
+   ],
+   "ok": 1,
+   "why": "Pracodawca kieruje na badania i dofinansowuje okulary, gdy lekarz je zaleci."
+  }
+ ]
+}

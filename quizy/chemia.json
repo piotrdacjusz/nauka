@@ -1,0 +1,695 @@
+{
+ "pd2": [
+  {
+   "q": "W związku typu X₂Y liczysz Δχ dla:",
+   "a": [
+    "pary X–Y pomnożonej przez 2",
+    "sumy χ wszystkich trzech atomów",
+    "jednej pary X–Y, indeksy nic nie zmieniają"
+   ],
+   "ok": 2,
+   "why": "Typ wiązania dotyczy pary połączonych atomów. Małe „2” mówi tylko, ile jest takich wiązań."
+  },
+  {
+   "q": "Dwa różne atomy, Δχ(H–S) = 0,38. Co wpisujesz?",
+   "a": [
+    "kowalencyjne niespolaryzowane, bo 0,38 < 0,4",
+    "kowalencyjne spolaryzowane, bo atomy są różne",
+    "jonowe, bo siarka to niemetal"
+   ],
+   "ok": 0,
+   "why": "Decyduje liczba, nie to, że atomy są różne. Poniżej progu 0,4 wiązanie jest niespolaryzowane."
+  },
+  {
+   "q": "W zestawie jest sam metal, np. Fe. Jak to rozwiązujesz?",
+   "a": [
+    "liczysz Δχ = 0 → kowalencyjne niespolaryzowane",
+    "piszesz: wiązanie metaliczne, bez liczenia",
+    "odejmujesz χ żelaza od χ tlenu"
+   ],
+   "ok": 1,
+   "why": "Czysty metal to osobny przypadek: rdzenie atomów w chmurze wspólnych elektronów. Tu nic się nie odejmuje."
+  },
+  {
+   "q": "Skąd bierzesz ładunek jonu w zadaniu 2?",
+   "a": [
+    "z numeru okresu (np. okres 3 → −3)",
+    "z liczby atomowej Z",
+    "z numeru grupy (np. grupa 16 → −2)"
+   ],
+   "ok": 2,
+   "why": "Ładunek wynika z kolumny: metale oddają elektrony walencyjne, niemetale dobierają do oktetu. Wiersz (okres) to liczba powłok."
+  },
+  {
+   "q": "Mg i Cl: który zapis bilansu jest poprawny?",
+   "a": [
+    "Mg²⁺ + Cl⁻: (+2) + (−1) = 0 → MgCl",
+    "Mg²⁺ + 2 · Cl⁻: (+2) + 2·(−1) = 0 → MgCl₂",
+    "Mg²⁺ + Cl⁻ → Mg₂Cl (ładunek jako indeks Mg)"
+   ],
+   "ok": 1,
+   "why": "Mg z grupy 2 daje +2, Cl z grupy 17 daje −1, więc potrzeba dwóch chlorów. Na krzyż: ładunek magnezu idzie do chloru."
+  },
+  {
+   "q": "Wiązania wyszły spolaryzowane. Co rozstrzyga, czy cała cząsteczka jest polarna?",
+   "a": [
+    "kształt: czy dipole wiązań się znoszą",
+    "sama wartość Δχ: powyżej 0,4 zawsze polarna",
+    "liczba atomów wodoru w cząsteczce"
+   ],
+   "ok": 0,
+   "why": "Spolaryzowane wiązania nie przesądzają o cząsteczce. CO₂ ma je spolaryzowane, a jest liniowa i niepolarna."
+  },
+  {
+   "q": "Atom centralny z grupy 15 tworzy 3 wiązania. Ile ma wolnych par?",
+   "a": [
+    "0",
+    "2",
+    "1"
+   ],
+   "ok": 2,
+   "why": "Grupa 15 → 5 elektronów walencyjnych; 3 idą na wiązania, zostają 2, czyli jedna wolna para. Ona robi piramidę."
+  }
+ ],
+ "r1": [
+  {
+   "q": "KCl (χ: K 0,82, Cl 3,16). Jakie wiązanie?",
+   "a": [
+    "jonowe, Δχ = 2,34",
+    "kowalencyjne spolaryzowane, Δχ = 1,34",
+    "metaliczne, bo potas to metal"
+   ],
+   "ok": 0,
+   "why": "3,16 − 0,82 = 2,34, więcej niż 1,7, więc jonowe. Metaliczne jest tylko w czystym metalu."
+  },
+  {
+   "q": "HCl (χ: H 2,20, Cl 3,16). Jakie wiązanie?",
+   "a": [
+    "jonowe, bo chlor to halogen",
+    "kowalencyjne spolaryzowane, Δχ = 0,96",
+    "kowalencyjne niespolaryzowane, Δχ = 0,96"
+   ],
+   "ok": 1,
+   "why": "3,16 − 2,20 = 0,96 mieści się między 0,4 a 1,7. δ⁻ na chlorze, δ⁺ na wodorze."
+  },
+  {
+   "q": "Wiązanie P–H (χ: P 2,19, H 2,20). Typ?",
+   "a": [
+    "kowalencyjne spolaryzowane, bo atomy są różne",
+    "jonowe, Δχ = 4,39",
+    "kowalencyjne niespolaryzowane, Δχ = 0,01"
+   ],
+   "ok": 2,
+   "why": "2,20 − 2,19 = 0,01, daleko poniżej 0,4. Różne atomy nie znaczą automatycznie „spolaryzowane”."
+  },
+  {
+   "q": "MgO (χ: Mg 1,31, O 3,44). Który zapis prowadząca uzna?",
+   "a": [
+    "Δχ = 1,31 − 3,44 = −2,13 → jonowe",
+    "Δχ = 3,44 − 1,31 = 2,13 → jonowe",
+    "Δχ = 3,44 − 1,31 = 2,13 → kowalencyjne spolaryzowane"
+   ],
+   "ok": 1,
+   "why": "Zawsze większa minus mniejsza, więc Δχ nie bywa ujemne. 2,13 > 1,7, więc jonowe."
+  },
+  {
+   "q": "Wyszło dokładnie Δχ = 1,7. Jakie to wiązanie wg progów z zajęć?",
+   "a": [
+    "jonowe",
+    "nie da się określić",
+    "kowalencyjne spolaryzowane"
+   ],
+   "ok": 2,
+   "why": "Próg to 0,4 ≤ Δχ ≤ 1,7 dla spolaryzowanego. Jonowe zaczyna się dopiero powyżej 1,7."
+  },
+  {
+   "q": "SO₂ (χ: S 2,58, O 3,44). Dla jakiej pary liczysz Δχ?",
+   "a": [
+    "S–O: 3,44 − 2,58 = 0,86",
+    "O–O: 0, bo są dwa tleny",
+    "S–O razy dwa: 1,72"
+   ],
+   "ok": 0,
+   "why": "Liczysz dla pary atomów naprawdę połączonych: S–O. 0,86 → kowalencyjne spolaryzowane; indeks niczego nie mnoży."
+  },
+  {
+   "q": "Wiązanie Al–Cl (χ: Al 1,61, Cl 3,16). Typ?",
+   "a": [
+    "jonowe, bo to metal z niemetalem",
+    "kowalencyjne niespolaryzowane, Δχ = 0,55",
+    "kowalencyjne spolaryzowane, Δχ = 1,55"
+   ],
+   "ok": 2,
+   "why": "3,16 − 1,61 = 1,55, czyli jeszcze nie powyżej 1,7. Metal z niemetalem to nie automatycznie jonowe, decyduje liczba."
+  }
+ ],
+ "r2": [
+  {
+   "q": "Bar (grupa 2) i chlor (grupa 17). Wzór związku?",
+   "a": [
+    "BaCl",
+    "Ba₂Cl",
+    "BaCl₂"
+   ],
+   "ok": 2,
+   "why": "Ba²⁺ i Cl⁻: (+2) + 2·(−1) = 0. Ładunek baru idzie jako indeks do chloru."
+  },
+  {
+   "q": "Glin (grupa 13) i tlen (grupa 16). Wzór związku?",
+   "a": [
+    "Al₃O₂",
+    "Al₂O₃",
+    "AlO"
+   ],
+   "ok": 1,
+   "why": "Al³⁺ i O²⁻: na krzyż 3 idzie do tlenu, 2 do glinu. Sprawdzenie: 2·(+3) + 3·(−2) = 0."
+  },
+  {
+   "q": "Magnez (grupa 2) i azot (grupa 15). Wzór związku?",
+   "a": [
+    "Mg₂N₃",
+    "MgN",
+    "Mg₃N₂"
+   ],
+   "ok": 2,
+   "why": "Mg²⁺ i N³⁻: 3·(+2) = +6 i 2·(−3) = −6. Na krzyż ładunek azotu staje się indeksem magnezu."
+  },
+  {
+   "q": "Wapń (grupa 2) i siarka (grupa 16). Wzór związku?",
+   "a": [
+    "CaS",
+    "Ca₂S₂",
+    "CaS₂"
+   ],
+   "ok": 0,
+   "why": "Ca²⁺ i S²⁻ znoszą się 1:1. Na krzyż wychodzi Ca₂S₂, ale trzeba skrócić do najmniejszych liczb."
+  },
+  {
+   "q": "Siarka leży w grupie 16 i okresie 3. Jaki jon tworzy?",
+   "a": [
+    "S³⁻",
+    "S²⁺",
+    "S²⁻"
+   ],
+   "ok": 2,
+   "why": "Ładunek bierzesz z grupy: 6 elektronów walencyjnych, brakuje 2 do oktetu → S²⁻. Okres nie ma tu nic do rzeczy."
+  },
+  {
+   "q": "Mg²⁺ i OH⁻. Jak zapisać wzór?",
+   "a": [
+    "Mg(OH)₂",
+    "MgOH₂",
+    "MgO₂H₂"
+   ],
+   "ok": 0,
+   "why": "Potrzeba dwóch OH⁻ na jeden Mg²⁺. Indeksów w jonie wieloatomowym się nie rusza, więc bierzesz nawias."
+  },
+  {
+   "q": "Co się zmienia, gdy atom staje się jonem?",
+   "a": [
+    "liczba protonów",
+    "tylko liczba elektronów",
+    "liczba protonów i elektronów"
+   ],
+   "ok": 1,
+   "why": "Jądro zostaje takie samo. Kation oddał elektrony, anion je przyjął."
+  }
+ ],
+ "r3": [
+  {
+   "q": "CO₂: wiązania C–O są spolaryzowane. Cała cząsteczka jest:",
+   "a": [
+    "niepolarna, bo liniowa i dipole się znoszą",
+    "polarna, bo wiązania są spolaryzowane",
+    "polarna, bo tlen ma wolne pary"
+   ],
+   "ok": 0,
+   "why": "O=C=O w linii: dwa jednakowe dipole ciągną w przeciwne strony i dają zero. Spolaryzowane wiązania to nie polarna cząsteczka."
+  },
+  {
+   "q": "Ile wolnych par ma tlen w H₂O?",
+   "a": [
+    "1",
+    "2",
+    "0"
+   ],
+   "ok": 1,
+   "why": "Tlen z grupy 16 ma 6 elektronów walencyjnych, 2 idą na wiązania O–H, zostają 4, czyli 2 pary."
+  },
+  {
+   "q": "Jaki kształt ma cząsteczka wody?",
+   "a": [
+    "liniowa, 180°",
+    "piramida trygonalna",
+    "kątowa, 104,5°"
+   ],
+   "ok": 2,
+   "why": "Dwie wolne pary tlenu odpychają wiązania i zginają cząsteczkę. Dlatego woda jest polarna."
+  },
+  {
+   "q": "BCl₃ ma wiązania B–Cl o Δχ = 1,12. Cząsteczka jest:",
+   "a": [
+    "niepolarna: płaski trójkąt, bor bez wolnej pary",
+    "polarna, bo Δχ B–Cl > 0,4",
+    "polarna, bo to piramida jak PCl₃"
+   ],
+   "ok": 0,
+   "why": "Bor ma 3 elektrony walencyjne i wszystkie idą na wiązania. Trzy jednakowe dipole pod kątem 120° się znoszą."
+  },
+  {
+   "q": "CHCl₃: C–Cl 0,61, C–H 0,35. Cząsteczka jest:",
+   "a": [
+    "niepolarna, bo tetraedr jest symetryczny",
+    "polarna: tetraedr z jednym innym rogiem",
+    "niepolarna, bo C–H jest niespolaryzowane"
+   ],
+   "ok": 1,
+   "why": "Tetraedr zeruje dipole tylko przy czterech jednakowych atomach, jak w CCl₄. Tu jeden róg jest inny, więc suma nie wychodzi zero."
+  },
+  {
+   "q": "Jak rysujesz strzałkę dipola wiązania H–Cl?",
+   "a": [
+    "grot przy Cl (δ⁻), kreska przy H (δ⁺)",
+    "grot przy H, bo wodór oddaje elektrony",
+    "bez strzałki, cząsteczka dwuatomowa nie ma dipola"
+   ],
+   "ok": 0,
+   "why": "Grot wskazuje atom bardziej elektroujemny, do którego przesunięta jest para. Chlor 3,16 > wodór 2,20."
+  },
+  {
+   "q": "CH₄: wiązania C–H mają Δχ = 0,35. Cząsteczka jest:",
+   "a": [
+    "polarna, bo są dwa różne pierwiastki",
+    "niepolarna, bo wiązania są niespolaryzowane",
+    "polarna, bo węgiel ma wolną parę"
+   ],
+   "ok": 1,
+   "why": "Gdy wiązania są niespolaryzowane, cząsteczka jest niepolarna i koniec. Do tego węgiel zużywa 4 elektrony na 4 wiązania, wolnej pary nie ma."
+  }
+ ],
+ "r4": [
+  {
+   "q": "Między którymi cząsteczkami tworzą się wiązania wodorowe?",
+   "a": [
+    "NH₃ i NH₃",
+    "CH₄ i CH₄",
+    "H₂S i H₂S"
+   ],
+   "ok": 0,
+   "why": "Wodorowe wymaga H przy F, O albo N. W CH₄ wodór siedzi na węglu, w H₂S na siarce o za małej elektroujemności."
+  },
+  {
+   "q": "Dlaczego H₂O wrze w 100 °C, a H₂S jest gazem?",
+   "a": [
+    "wiązania O–H wewnątrz wody są mocniejsze",
+    "H₂S w ogóle nie ma sił międzycząsteczkowych",
+    "między cząsteczkami wody są wiązania wodorowe"
+   ],
+   "ok": 2,
+   "why": "Wrzenie rozdziela cząsteczki, więc liczą się siły między nimi, nie w środku. H₂S też się przyciąga, choćby siłami Londona, ale słabiej."
+  },
+  {
+   "q": "Co trzyma przy sobie cząsteczki I₂ w krysztale jodu?",
+   "a": [
+    "siły dyspersyjne Londona",
+    "wiązania wodorowe",
+    "oddziaływanie dipol–dipol"
+   ],
+   "ok": 0,
+   "why": "I₂ jest niepolarny (Δχ = 0) i nie ma H, więc zostają siły Londona. Działają zawsze i rosną z wielkością cząsteczki."
+  },
+  {
+   "q": "Materiał pęka. Co zwykle puszcza pierwsze?",
+   "a": [
+    "wiązania kowalencyjne w cząsteczkach",
+    "zawsze wiązania jonowe",
+    "oddziaływania drugiego rzędu, między cząsteczkami"
+   ],
+   "ok": 2,
+   "why": "Wiązania drugiego rzędu są dużo słabsze, więc to one decydują o wytrzymałości. Wyjątek to polimery, gdzie ich suma jest wielka."
+  },
+  {
+   "q": "Gdzie dokładnie jest wiązanie wodorowe w wodzie?",
+   "a": [
+    "wewnątrz cząsteczki, między O a H",
+    "H jednej cząsteczki ↔ wolna para O drugiej",
+    "między dwoma wodorami sąsiednich cząsteczek"
+   ],
+   "ok": 1,
+   "why": "Wewnątrz wody są kowalencyjne O–H. Wodorowe łączy δ⁺ wodoru z wolną parą tlenu sąsiada."
+  },
+  {
+   "q": "Co rozpuści się w wodzie?",
+   "a": [
+    "olej (niepolarny)",
+    "piasek SiO₂ (kryształ kowalencyjny)",
+    "sól kuchenna (związek jonowy)"
+   ],
+   "ok": 2,
+   "why": "Podobne rozpuszcza podobne: woda jest polarna, więc bierze jonowe i polarne. Olej i piasek zostają."
+  },
+  {
+   "q": "Siły dyspersyjne Londona rosną, gdy:",
+   "a": [
+    "cząsteczka jest bardziej polarna",
+    "cząsteczka jest większa",
+    "pojawia się H przy O lub N"
+   ],
+   "ok": 1,
+   "why": "Większa chmura elektronowa łatwiej tworzy chwilowe dipole. Polarność to dipol–dipol, H przy O/N to wodorowe."
+  }
+ ],
+ "r5": [
+  {
+   "q": "Jon Na⁺ (A = 23, Z = 11). Ile p, n, e?",
+   "a": [
+    "11 p, 12 n, 10 e",
+    "11 p, 12 n, 11 e",
+    "11 p, 23 n, 10 e",
+    "12 p, 11 n, 10 e"
+   ],
+   "ok": 0,
+   "why": "p = Z = 11, n = A − Z = 12. Ładunek 1+ to jeden oddany elektron: 11 − 1 = 10."
+  },
+  {
+   "q": "Jon O²⁻ (A = 16, Z = 8). Ile ma elektronów?",
+   "a": [
+    "6",
+    "8",
+    "10"
+   ],
+   "ok": 2,
+   "why": "Anion przyjął elektrony: e = Z − ładunek = 8 − (−2) = 10. Przy minusie elektronów jest więcej niż protonów."
+  },
+  {
+   "q": "Ile neutronów ma chlor-37 (Z = 17)?",
+   "a": [
+    "37",
+    "20",
+    "17"
+   ],
+   "ok": 1,
+   "why": "n = A − Z = 37 − 17 = 20. Liczba masowa to protony razem z neutronami."
+  },
+  {
+   "q": "Izotopy jednego pierwiastka różnią się liczbą:",
+   "a": [
+    "neutronów",
+    "protonów",
+    "elektronów w atomie obojętnym"
+   ],
+   "ok": 0,
+   "why": "To samo Z, więc te same protony i (w atomie obojętnym) elektrony. Inne A wynika z innej liczby neutronów."
+  },
+  {
+   "q": "Jon S²⁻ (A = 32, Z = 16). Ile ma elektronów?",
+   "a": [
+    "14",
+    "16",
+    "18"
+   ],
+   "ok": 2,
+   "why": "Dla 2− dodajesz 2: 16 + 2 = 18. Wynik 14 to typowy błąd odwrotnego znaku."
+  },
+  {
+   "q": "Jon Fe³⁺ (A = 56, Z = 26). Ile p, n, e?",
+   "a": [
+    "26 p, 30 n, 23 e",
+    "26 p, 30 n, 29 e",
+    "26 p, 56 n, 23 e"
+   ],
+   "ok": 0,
+   "why": "p = 26, n = 56 − 26 = 30, e = 26 − 3 = 23. Kation oddał 3 elektrony, a neutrony to nie A."
+  }
+ ],
+ "r6": [
+  {
+   "q": "Konfiguracja sodu (Z = 11):",
+   "a": [
+    "1s² 2s² 2p⁶ 3s¹",
+    "1s² 2s² 2p⁷",
+    "1s² 2s² 2p⁵ 3s²"
+   ],
+   "ok": 0,
+   "why": "p mieści maksymalnie 6, więc 11. elektron idzie na 3s. Suma: 2 + 2 + 6 + 1 = 11."
+  },
+  {
+   "q": "Potas (Z = 19) na powłoki K, L, M, N:",
+   "a": [
+    "2, 8, 9",
+    "2, 9, 8",
+    "2, 8, 8, 1"
+   ],
+   "ok": 2,
+   "why": "Dla Z ≤ 20 na M jest 8, a reszta idzie na N. L mieści 8, nie 9."
+  },
+  {
+   "q": "Chlor (Z = 17): walencyjne, okres, grupa?",
+   "a": [
+    "5 walencyjnych (tylko 3p⁵), okres 3, grupa 15",
+    "7 walencyjnych, okres 3, grupa 17",
+    "7 walencyjnych, okres 7, grupa 17"
+   ],
+   "ok": 1,
+   "why": "K2 L8 M7: trzy powłoki = okres 3. Walencyjne to cała ostatnia powłoka (3s² 3p⁵ = 7), grupa = 7 + 10 = 17."
+  },
+  {
+   "q": "Azot (Z = 7) ma 2p³. Jak w kratkach 2p?",
+   "a": [
+    "↑ | ↑ | ↑ (po jednym w każdej)",
+    "↑↓ | ↑ | pusta",
+    "↑↓↑ | pusta | pusta"
+   ],
+   "ok": 0,
+   "why": "Reguła Hunda: najpierw po jednym w każdej kratce, dopiero potem pary. Trzy elektrony w jednej kratce łamią zakaz Pauliego."
+  },
+  {
+   "q": "Konfiguracja magnezu (Z = 12):",
+   "a": [
+    "1s² 2s² 2p⁶ 3s² 3p²",
+    "1s² 2s² 2p⁸",
+    "1s² 2s² 2p⁶ 3s²"
+   ],
+   "ok": 2,
+   "why": "Suma wykładników ma dać 12: 2 + 2 + 6 + 2. Pierwszy dystraktor ma 14, drugi łamie pojemność p (6)."
+  },
+  {
+   "q": "Atom ma powłoki K2 L8 M5. Co to za pierwiastek?",
+   "a": [
+    "Z = 15, okres 3, grupa 15",
+    "Z = 15, okres 5, grupa 3",
+    "Z = 13, okres 3, grupa 15"
+   ],
+   "ok": 0,
+   "why": "2 + 8 + 5 = 15 elektronów, więc Z = 15 (fosfor). Trzy powłoki = okres 3, 5 walencyjnych → grupa 5 + 10 = 15."
+  }
+ ],
+ "r7": [
+  {
+   "q": "Który pierwiastek ma najwyższą elektroujemność?",
+   "a": [
+    "Ne, bo leży najdalej w prawo",
+    "Cl",
+    "F",
+    "O"
+   ],
+   "ok": 2,
+   "why": "Maksimum skali Paulinga to fluor (3,98). Gazy szlachetne zwykle nie są w niej ujęte."
+  },
+  {
+   "q": "Który atom ma największy promień: Li, Na czy K?",
+   "a": [
+    "Li",
+    "K",
+    "Na"
+   ],
+   "ok": 1,
+   "why": "Wszystkie w grupie 1; w dół grupy dochodzą powłoki i atom rośnie. K jest najniżej."
+  },
+  {
+   "q": "Od Na do Cl (okres 3) promień atomu:",
+   "a": [
+    "rośnie, bo rośnie Z",
+    "nie zmienia się, bo powłok jest tyle samo",
+    "maleje, bo rośnie ładunek jądra"
+   ],
+   "ok": 2,
+   "why": "Ta sama liczba powłok, ale jądro coraz mocniej ściąga elektrony. Większe Z w okresie to mniejszy atom."
+  },
+  {
+   "q": "Który jest bardziej metaliczny: Mg czy Ca?",
+   "a": [
+    "Mg",
+    "Ca",
+    "tak samo, bo to ta sama grupa"
+   ],
+   "ok": 1,
+   "why": "Metaliczność rośnie w dół grupy: Ca ma więcej powłok i łatwiej oddaje elektrony walencyjne."
+  },
+  {
+   "q": "Ułóż rosnąco wg elektroujemności: O, Al, P.",
+   "a": [
+    "Al < P < O",
+    "O < P < Al",
+    "P < Al < O"
+   ],
+   "ok": 0,
+   "why": "W prawo i w górę rośnie: Al 1,61 < P 2,19 < O 3,44. Tlen jest w prawym górnym rogu, blisko fluoru."
+  },
+  {
+   "q": "Energia jonizacji w okresie, od lewej do prawej:",
+   "a": [
+    "maleje",
+    "rośnie",
+    "nie zmienia się"
+   ],
+   "ok": 1,
+   "why": "Rośnie razem z elektroujemnością: mocniej trzymanego elektronu trudniej się pozbyć. Dlatego metale z lewej łatwo tworzą kationy."
+  }
+ ],
+ "r8": [
+  {
+   "q": "Co wolno zmieniać przy uzgadnianiu równania?",
+   "a": [
+    "indeksy we wzorach",
+    "współczynniki i indeksy, co wygodniej",
+    "tylko współczynniki przed wzorami"
+   ],
+   "ok": 2,
+   "why": "Zmiana indeksu to inna substancja: H₂O₂ to nie woda. Atomy tylko się przestawiają, więc dobierasz liczby przed wzorami."
+  },
+  {
+   "q": "Uzgodnij: CH₄ + O₂ → CO₂ + H₂O",
+   "a": [
+    "CH₄ + 2O₂ → CO₂ + 2H₂O",
+    "CH₄ + O₂ → CO₂ + 2H₂O",
+    "CH₄ + 3O₂ → CO₂ + 2H₂O"
+   ],
+   "ok": 0,
+   "why": "C: 1, H: 4 → 2H₂O. Tlen po prawej: 2 + 2 = 4, więc 2O₂. Pierwszy dystraktor gubi tlen z wody."
+  },
+  {
+   "q": "Uzgodnij całkowitymi: C₂H₆ + O₂ → CO₂ + H₂O",
+   "a": [
+    "C₂H₆ + 3O₂ → 2CO₂ + 3H₂O",
+    "2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O",
+    "2C₂H₆ + 7O₂ → 4CO₂ + 3H₂O"
+   ],
+   "ok": 1,
+   "why": "Dla jednego C₂H₆ wychodzi 3,5O₂, więc mnożysz wszystko przez 2. Tlen: 4·2 + 6 = 14 = 7·2."
+  },
+  {
+   "q": "Uzgodnij: Al + O₂ → Al₂O₃",
+   "a": [
+    "4Al + 3O₂ → 2Al₂O₃",
+    "2Al + 3O₂ → Al₂O₃",
+    "2Al + O₂ → Al₂O₂"
+   ],
+   "ok": 0,
+   "why": "Tlen: 3O₂ = 6 = 2·3, więc 2Al₂O₃, a to 4 atomy Al. Al₂O₂ to zmiana indeksu, czyli nie ta substancja."
+  },
+  {
+   "q": "CaCO₃ → CaO + CO₂ (prażenie wapienia) to:",
+   "a": [
+    "synteza",
+    "analiza (rozkład)",
+    "wymiana pojedyncza"
+   ],
+   "ok": 1,
+   "why": "Z jednej substancji powstają dwie prostsze. Odwrotnością byłaby synteza, np. CaO + H₂O → Ca(OH)₂."
+  },
+  {
+   "q": "Karbonatyzacja Ca(OH)₂ + CO₂ → CaCO₃ + H₂O w betonie:",
+   "a": [
+    "podnosi pH i wzmacnia ochronę zbrojenia",
+    "wytrąca AgCl, test na chlorki",
+    "obniża pH, otulina przestaje chronić zbrojenie"
+   ],
+   "ok": 2,
+   "why": "Zasadowy Ca(OH)₂ zużywa się na CaCO₃, więc pH spada. AgCl to inna reakcja: wytrącanie w wodzie zarobowej."
+  },
+  {
+   "q": "Reakcja ma ΔH < 0. Jaka jest?",
+   "a": [
+    "egzotermiczna, oddaje ciepło",
+    "endotermiczna, pobiera ciepło",
+    "egzotermiczna, pobiera ciepło"
+   ],
+   "ok": 0,
+   "why": "Ujemne ΔH: układ traci energię na zewnątrz. Endotermiczna ma ΔH > 0."
+  }
+ ],
+ "r9": [
+  {
+   "q": "Masa molowa CO₂ (C 12, O 16):",
+   "a": [
+    "28 g/mol",
+    "32 g/mol",
+    "44 g/mol"
+   ],
+   "ok": 2,
+   "why": "12 + 2 · 16 = 44. 28 wychodzi, gdy zapomnisz o indeksie 2 przy tlenie."
+  },
+  {
+   "q": "Masa molowa Ca(OH)₂ (Ca 40, O 16, H 1):",
+   "a": [
+    "74 g/mol",
+    "57 g/mol",
+    "58 g/mol"
+   ],
+   "ok": 0,
+   "why": "Nawias razy 2: 40 + 2 · (16 + 1) = 74. 57 to zignorowany nawias, 58 to podwojony sam wodór."
+  },
+  {
+   "q": "Ile moli to 36 g wody (M = 18 g/mol)?",
+   "a": [
+    "0,5 mol",
+    "2 mol",
+    "36 mol"
+   ],
+   "ok": 1,
+   "why": "n = m / M = 36 / 18 = 2. Odwrócony iloraz daje 0,5."
+  },
+  {
+   "q": "Ile gramów waży 11,2 dm³ CO₂ (w. n.)?",
+   "a": [
+    "44 g",
+    "11,2 g",
+    "22 g"
+   ],
+   "ok": 2,
+   "why": "n = 11,2 / 22,4 = 0,5 mol, m = 0,5 · 44 = 22 g. Objętość i masa to nie to samo."
+  },
+  {
+   "q": "CaO + H₂O → Ca(OH)₂. Ile g Ca(OH)₂ z 28 g CaO?",
+   "a": [
+    "28 g",
+    "46 g",
+    "74 g",
+    "37 g"
+   ],
+   "ok": 3,
+   "why": "n(CaO) = 28 / 56 = 0,5 mol, tyle samo Ca(OH)₂: 0,5 · 74 = 37 g. Proporcja na gramach albo dodanie mas daje błąd."
+  },
+  {
+   "q": "Zn + 2HCl → ZnCl₂ + H₂. Ile moli HCl na 0,5 mol Zn?",
+   "a": [
+    "0,5 mol",
+    "1 mol",
+    "2 mol"
+   ],
+   "ok": 1,
+   "why": "Współczynniki to stosunek moli: na 1 Zn idą 2 HCl, więc 0,5 · 2 = 1 mol."
+  },
+  {
+   "q": "Do czego wolno użyć 22,4 dm³/mol?",
+   "a": [
+    "woda w 0 °C i 1013,25 hPa",
+    "CaCO₃ w warunkach normalnych",
+    "CO₂ w 0 °C i 1013,25 hPa"
+   ],
+   "ok": 2,
+   "why": "Objętość molowa dotyczy tylko gazów w warunkach normalnych. Woda w 0 °C to ciecz albo lód, CaCO₃ to ciało stałe."
+  }
+ ]
+}

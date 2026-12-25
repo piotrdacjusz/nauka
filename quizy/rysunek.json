@@ -1,0 +1,829 @@
+{
+ "r1": [
+  {
+   "q": "Na jakiej wysokości tnie się budynek, żeby zrobić rzut kondygnacji?",
+   "a": [
+    "ok. 0,3 m nad podłogą",
+    "tuż pod stropem",
+    "ok. 1 m nad podłogą",
+    "ok. 2 m nad podłogą"
+   ],
+   "ok": 2,
+   "why": "Rzut to przekrój płaszczyzną poziomą ok. 1 m nad podłogą. Tak łapiesz okna i drzwi w ścianach."
+  },
+  {
+   "q": "W budowlance pojęcie „przekrój” odnosi się raczej do cięcia płaszczyzną:",
+   "a": [
+    "pionową",
+    "poziomą ok. 1 m nad podłogą",
+    "ukośną pod 45°"
+   ],
+   "ok": 0,
+   "why": "Prowadząca rozróżnia: przekrój = cięcie pionowe, rzut = cięcie poziome. Ma to być zapamiętane na test."
+  },
+  {
+   "q": "Projekt budowlany wg Prawa budowlanego to:",
+   "a": [
+    "projekt arch.-bud. + konstrukcja + instalacje",
+    "PZT + projekt wykonawczy + kosztorys",
+    "PZT + projekt arch.-bud. + projekt techniczny"
+   ],
+   "ok": 2,
+   "why": "Trzy części: zagospodarowanie działki/terenu, architektoniczno-budowlany i techniczny. Wykonawcze robi każda branża osobno."
+  },
+  {
+   "q": "Czym jest przekrój złożony?",
+   "a": [
+    "przekrojem w poprzek głównej osi",
+    "przekrojem z kilku płaszczyzn (łamana linia cięcia)",
+    "przekrojem wzdłuż głównej osi",
+    "przekrojem jedną płaszczyzną"
+   ],
+   "ok": 1,
+   "why": "Prosty to jedna płaszczyzna, złożony to kilka. Poprzeczny i podłużny mówią o kierunku, nie o liczbie płaszczyzn."
+  },
+  {
+   "q": "Jak rysujesz element przecięty płaszczyzną przekroju?",
+   "a": [
+    "grubo i kreskujesz materiałem",
+    "cienko, bez kreskowania",
+    "linią kreskową",
+    "cienko i kreskujesz"
+   ],
+   "ok": 0,
+   "why": "Przecięte = gruba linia + szrafura. To, co widać w głębi za płaszczyzną, rysujesz cienko."
+  },
+  {
+   "q": "Dwa stykające się elementy na przekroju kreskujesz:",
+   "a": [
+    "w tym samym kierunku, tą samą podziałką",
+    "w różnych kierunkach, tą samą podziałką",
+    "jeden kreskujesz, drugi zostawiasz pusty"
+   ],
+   "ok": 1,
+   "why": "Różny kierunek (np. 45° i 135°) pokazuje, gdzie kończy się jeden element. Podziałka zostaje ta sama."
+  },
+  {
+   "q": "Jak oznacza się przekrój na rzucie (np. A–A)?",
+   "a": [
+    "małymi literami pismem opisów",
+    "cyframi rzymskimi w kółku",
+    "wielkimi literami, wyższymi niż zwykłe pismo"
+   ],
+   "ok": 2,
+   "why": "Wielkie litery przy strzałkach, wyższe od zwykłego opisu. Strzałki pokazują kierunek patrzenia."
+  }
+ ],
+ "r2": [
+  {
+   "q": "Jak wygląda szrafura żelbetu?",
+   "a": [
+    "ukośne linie przerywane",
+    "ukośne 45°: ciągła i przerywana na przemian",
+    "ukośne linie ciągłe",
+    "kropki"
+   ],
+   "ok": 1,
+   "why": "Żelbet to na przemian ciągła i przerywana pod 45° (w AutoCAD-zie ANSI33). Same przerywane to beton niezbrojony."
+  },
+  {
+   "q": "Jak wygląda kreskowanie betonu niezbrojonego?",
+   "a": [
+    "ukośne linie ciągłe",
+    "zygzak",
+    "ukośne linie przerywane",
+    "ukośne: ciągła i przerywana na przemian"
+   ],
+   "ok": 2,
+   "why": "Beton niezbrojony (i kamień) ma same ukośne przerywane. Dołóż linie ciągłe i masz żelbet."
+  },
+  {
+   "q": "Mur z cegły lub pustaków na przekroju oznaczasz:",
+   "a": [
+    "ukośnymi liniami ciągłymi",
+    "kropkami",
+    "grubą linią przerywaną"
+   ],
+   "ok": 0,
+   "why": "Mur to zwykłe ukośne linie ciągłe. Kropki to piasek, tynk, zaprawa; gruba przerywana to hydroizolacja."
+  },
+  {
+   "q": "Wzór ANSI33 w AutoCAD-zie oznacza:",
+   "a": [
+    "piasek",
+    "ziemię",
+    "żwir",
+    "żelbet"
+   ],
+   "ok": 3,
+   "why": "ANSI33 to żelbet. Piaski, ziemia i żwir to osobne wzory."
+  },
+  {
+   "q": "Jak oznaczysz izolację przeciwwilgociową na przekroju?",
+   "a": [
+    "zygzakiem",
+    "grubą linią przerywaną",
+    "kropkami",
+    "bardzo grubą linią ciągłą"
+   ],
+   "ok": 1,
+   "why": "Hydroizolacja to gruba przerywana. Zygzak to izolacja termiczna, bardzo gruba ciągła to teren."
+  },
+  {
+   "q": "W jakich skalach stosuje się oznaczenia uproszczone?",
+   "a": [
+    "1:500 i mniejszych",
+    "tylko 1:1",
+    "większych niż 1:50",
+    "od 1:50 do 1:200"
+   ],
+   "ok": 3,
+   "why": "Uproszczone to 1:50–1:200, czyli większość rysunków projektu. Umowne w 1:200 i mniejszych, dokładne powyżej 1:50."
+  },
+  {
+   "q": "Szczegół okapu w skali 1:10 — jakie oznaczenia materiałów?",
+   "a": [
+    "dokładne, każda warstwa osobno",
+    "uproszczone",
+    "umowne, sam symbol"
+   ],
+   "ok": 0,
+   "why": "1:10 to skala większa niż 1:50, więc oznaczenia dokładne. Szczegóły rysuje się warstwa po warstwie."
+  }
+ ],
+ "r3": [
+  {
+   "q": "Otwór powyżej płaszczyzny cięcia (np. nadproże) na rzucie rysujesz linią:",
+   "a": [
+    "kreskową",
+    "kreska–kropka",
+    "grubą ciągłą",
+    "kropkową"
+   ],
+   "ok": 1,
+   "why": "Powyżej płaszczyzny: kreska–kropka. Kreskowa jest dla otworu poniżej płaszczyzny cięcia."
+  },
+  {
+   "q": "Otwór poniżej płaszczyzny cięcia na rzucie rysujesz linią:",
+   "a": [
+    "kreska–kropka",
+    "cienką ciągłą",
+    "kreskową"
+   ],
+   "ok": 2,
+   "why": "Poniżej płaszczyzny: kreskowa. Łatwo pomylić z kreska–kropka, która jest dla tego, co nad płaszczyzną."
+  },
+  {
+   "q": "Jak na rzucie wygląda wyłaz na strych w stropie?",
+   "a": [
+    "prostokąt z przekątnymi",
+    "prostokąt zakreskowany",
+    "koło ze strzałką",
+    "prostokąt linią kreskową"
+   ],
+   "ok": 0,
+   "why": "Otwór w stropie to prostokąt z przekątnymi. Zakryty ma co najmniej jedną linię grubszą."
+  },
+  {
+   "q": "Co znaczy przy oknie zapis „O3” w kółku i obok „120 × 150”?",
+   "a": [
+    "okno nr 3, wysokość 120, szerokość 150 cm",
+    "3 okna o wymiarach 120 × 150 cm",
+    "okno nr 3, szerokość 120, wysokość 150 cm",
+    "drzwi nr 3, szerokość 120, wysokość 150 cm"
+   ],
+   "ok": 2,
+   "why": "Symbol w kółku to numer z zestawienia stolarki, potem szerokość × wysokość. Liczbę sztuk pisze się osobno, np. „O7 — 4 szt.”."
+  },
+  {
+   "q": "Jak rysujesz zasięg otwarcia drzwi na rzucie?",
+   "a": [
+    "zawsze zgodnie z rzeczywistością",
+    "umownie, krótszym łukiem",
+    "tylko przy drzwiach dwuskrzydłowych"
+   ],
+   "ok": 0,
+   "why": "Prawdziwy zasięg wyłapuje kolizje, np. drzwi w wąskim korytarzu. Prowadząca: „zawsze zgodnie z rzeczywistością”."
+  },
+  {
+   "q": "Okno na rzucie w skali 1:200 rysujesz jako:",
+   "a": [
+    "ramę i szkło",
+    "sam otwór",
+    "ramę, szkło i parapet"
+   ],
+   "ok": 1,
+   "why": "W 1:200 i mniejszych wystarczy otwór. Ramę i szkło pokazujesz w skalach roboczych."
+  },
+  {
+   "q": "Wejście do budynku na poziomie terenu oznaczasz strzałką:",
+   "a": [
+    "niezaczernioną",
+    "kreskową",
+    "zaczernioną",
+    "dwustronną"
+   ],
+   "ok": 2,
+   "why": "Na poziomie terenu strzałka zaczerniona, poniżej poziomu 0 niezaczerniona."
+  }
+ ],
+ "r4": [
+  {
+   "q": "W jakim zakresie musi być 2h + s?",
+   "a": [
+    "0,50–0,55 m",
+    "0,55–0,60 m",
+    "0,65–0,70 m",
+    "0,60–0,65 m"
+   ],
+   "ok": 3,
+   "why": "2h + s = 0,60–0,65 m, wszystkie stopnie jednakowe. Prowadząca kazała to zapamiętać."
+  },
+  {
+   "q": "Opis schodów „11 / 160 / 300” to kolejno:",
+   "a": [
+    "liczba stopni / wysokość h / szerokość s (mm)",
+    "liczba stopni / szerokość s / wysokość h (mm)",
+    "szerokość biegu / wysokość h / szerokość s (mm)"
+   ],
+   "ok": 0,
+   "why": "11 stopni, h = 160 mm, s = 300 mm. Szerokość stopnia to miejsce na stopę, nie szerokość biegu."
+  },
+  {
+   "q": "Parter w numeracji z zajęć to:",
+   "a": [
+    "piętro 1 i kondygnacja 1",
+    "piętro 0 i kondygnacja 1",
+    "piętro 0 i kondygnacja 0"
+   ],
+   "ok": 1,
+   "why": "Kondygnacja ≠ piętro: parter to piętro 0, ale kondygnacja 1. Piwnica to kondygnacja −1."
+  },
+  {
+   "q": "Strzałkę spadku chodnika albo dachu rysujesz:",
+   "a": [
+    "w kierunku spływu wody (w dół)",
+    "w górę spadku",
+    "w stronę budynku"
+   ],
+   "ok": 0,
+   "why": "Element odprowadzający wodę: strzałka w kierunku spływu. W górę idą strzałki elementów komunikacyjnych, jak schody i pochylnia."
+  },
+  {
+   "q": "Maks. wysokość stopnia w domu jednorodzinnym podana na zajęciach:",
+   "a": [
+    "15 cm",
+    "17 cm",
+    "19 cm",
+    "21 cm"
+   ],
+   "ok": 2,
+   "why": "Dom jednorodzinny 19 cm, przedszkole 15 cm (z warunków technicznych, wg zajęć)."
+  },
+  {
+   "q": "Schody h = 20 cm, s = 25 cm — dobre do domu jednorodzinnego?",
+   "a": [
+    "tak, bo 2h + s = 65 cm",
+    "nie, bo 2h + s wychodzi poza zakres",
+    "nie, bo h = 20 cm przekracza 19 cm"
+   ],
+   "ok": 2,
+   "why": "2 · 20 + 25 = 65 cm mieści się na granicy, ale wysokość stopnia 20 cm jest ponad 19 cm. Odpada."
+  },
+  {
+   "q": "Rysunek ma tylko „±0,00”. Czego brakuje?",
+   "a": [
+    "rzędnej n.p.m. i układu wysokości",
+    "wysokości kondygnacji w cm",
+    "strzałki spadku terenu"
+   ],
+   "ok": 0,
+   "why": "±0,00 podajesz zawsze z rzędną n.p.m., np. ±0,00 = 200,00, i z układem wysokości. Brak to „duży błąd”."
+  }
+ ],
+ "r5": [
+  {
+   "q": "Linia odniesienia zakończona kropką wewnątrz elementu wskazuje:",
+   "a": [
+    "krawędź elementu",
+    "oś elementu",
+    "cały element",
+    "poziom elementu"
+   ],
+   "ok": 2,
+   "why": "Kropka wewnątrz = cały element. Grot (strzałka) wskazuje krawędź."
+  },
+  {
+   "q": "W odnośniku stropu warstwy poziome opisujesz:",
+   "a": [
+    "od najniższej (od tynku)",
+    "od najwyższej",
+    "od najgrubszej"
+   ],
+   "ok": 1,
+   "why": "Kolejność opisu = rzeczywista kolejność warstw, warstwy poziome od najwyższej. Opis od tynku to typowy błąd."
+  },
+  {
+   "q": "W odnośniku ściany (warstwy pionowe) na górze opisu piszesz warstwę:",
+   "a": [
+    "z prawej strony przekroju",
+    "najgrubszą",
+    "konstrukcyjną",
+    "z lewej strony przekroju"
+   ],
+   "ok": 3,
+   "why": "Warstwy pionowe: na górze opisu ta z lewej strony przekroju, dalej w prawo, tak jak leżą."
+  },
+  {
+   "q": "Jak najczęściej oznacza się osie modularne pionowe?",
+   "a": [
+    "cyframi w kółku",
+    "literami w kółku",
+    "cyframi rzymskimi"
+   ],
+   "ok": 0,
+   "why": "Zwykle osie pionowe cyframi, poziome literami (nie zawsze). Symbol w kółku na końcu linii kreska–kropka."
+  },
+  {
+   "q": "Jakie wysokości pisma technicznego podała prowadząca?",
+   "a": [
+    "2 / 3 / 4 / 6 / 8 mm",
+    "2,5 / 3,5 / 5 / 7 / 10 mm",
+    "3 / 4 / 6 / 8 / 12 mm"
+   ],
+   "ok": 1,
+   "why": "2,5 / 3,5 / 5 / 7 / 10 mm, najczęściej 5 i 2,5. Tytuły wyższe, opisy odnośników niższe."
+  },
+  {
+   "q": "Pod jakim kątem pochylone jest pismo techniczne pochyłe?",
+   "a": [
+    "45°",
+    "60°",
+    "75°",
+    "85°"
+   ],
+   "ok": 2,
+   "why": "Odmiana pochyła ma 75°. Druga odmiana to pismo proste."
+  },
+  {
+   "q": "Numeracja pomieszczeń wg PN-B-01025:2004 biegnie:",
+   "a": [
+    "od klatki schodowej, przeciwnie do zegara",
+    "od pokoju największego do najmniejszego",
+    "od wejścia głównego, zgodnie z ruchem zegara"
+   ],
+   "ok": 2,
+   "why": "Od wejścia głównego zgodnie z ruchem wskazówek zegara. W praktyce rzadko przestrzegane, ale na teście tak."
+  }
+ ],
+ "r6": [
+  {
+   "q": "Wymiary arkusza A3 to:",
+   "a": [
+    "210 × 297 mm",
+    "297 × 420 mm",
+    "420 × 594 mm",
+    "594 × 841 mm"
+   ],
+   "ok": 1,
+   "why": "A3 = 297 × 420 mm. Każdy kolejny format to połowa poprzedniego."
+  },
+  {
+   "q": "Wymiary arkusza A1 to:",
+   "a": [
+    "420 × 594 mm",
+    "841 × 1189 mm",
+    "594 × 841 mm",
+    "594 × 1189 mm"
+   ],
+   "ok": 2,
+   "why": "A1 = 594 × 841 mm. Krótszy bok A1 jest dłuższym bokiem A2 (420 × 594)."
+  },
+  {
+   "q": "Gdzie najczęściej umieszcza się tabliczkę rysunkową?",
+   "a": [
+    "w prawym dolnym rogu",
+    "w lewym górnym rogu",
+    "na środku dolnej krawędzi"
+   ],
+   "ok": 0,
+   "why": "Prawy dolny róg. Część tekstowa z uwagami jest zwykle nad tabliczką."
+  },
+  {
+   "q": "Po złożeniu arkusza do A4 tabliczka musi być:",
+   "a": [
+    "w środku paczki, chroniona",
+    "na wierzchu, licem do góry",
+    "na odwrocie ostatniej warstwy"
+   ],
+   "ok": 1,
+   "why": "Na wierzchu, licem do góry, żeby dało się znaleźć rysunek w teczce bez rozkładania."
+  },
+  {
+   "q": "Który bok arkusza niestandardowego musi być z szeregu A?",
+   "a": [
+    "dłuższy",
+    "oba boki",
+    "żaden, wymiar jest dowolny",
+    "krótszy, równy szerokości rolki plotera"
+   ],
+   "ok": 3,
+   "why": "Krótszy wymiar = szerokość rolki plotera (297, 420, 594…). Długość dowolna, najlepiej co 10 cm."
+  },
+  {
+   "q": "Którą część tabliczki prowadząca nazwała najważniejszą?",
+   "a": [
+    "logo firmy",
+    "podpisy wykonującego i sprawdzającego",
+    "datę wykonania",
+    "skalę rysunku"
+   ],
+   "ok": 1,
+   "why": "Podpisy osób, które wykonały i sprawdziły rysunek, prowadząca nazwała „najważniejsze”. Bez nich tabliczka jest niekompletna."
+  },
+  {
+   "q": "Rzut 20 × 14 m w skali 1:50 z wymiarami i tabliczką — minimum:",
+   "a": [
+    "A4",
+    "A3",
+    "A2"
+   ],
+   "ok": 2,
+   "why": "Na papierze 400 × 280 mm, a dochodzą wymiary i tabliczka. A3 (297 × 420) to za ciasno, więc co najmniej A2."
+  }
+ ],
+ "r7": [
+  {
+   "q": "Do czego służy linia ciągła cienka?",
+   "a": [
+    "zarysy ścian przeciętych",
+    "linie wymiarowe i odniesienia",
+    "osie modularne",
+    "krawędzie niewidoczne"
+   ],
+   "ok": 1,
+   "why": "Cienka ciągła to wymiary, linie pomocnicze i odniesienia, kreskowanie, krawędzie w widoku. Przecięte idą grubą."
+  },
+  {
+   "q": "Jaką linią rysuje się osie i linie symetrii?",
+   "a": [
+    "kreskową cienką",
+    "punktową grubą",
+    "punktową cienką (kreska–kropka)"
+   ],
+   "ok": 2,
+   "why": "Osie: punktowa cienka. Punktowa gruba to ślad płaszczyzny przekroju."
+  },
+  {
+   "q": "Krawędzie niewidoczne rysujesz linią:",
+   "a": [
+    "kreskową",
+    "kropkową",
+    "dwupunktową",
+    "cienką ciągłą"
+   ],
+   "ok": 0,
+   "why": "Niewidoczne i leżące poniżej płaszczyzny cięcia: kreskowa. Kropkowa to inna linia."
+  },
+  {
+   "q": "Stosunek grubości linii cienka : gruba : bardzo gruba to:",
+   "a": [
+    "1 : 1,5 : 2",
+    "1 : 2 : 3",
+    "1 : 2 : 4",
+    "1 : 3 : 6"
+   ],
+   "ok": 2,
+   "why": "Trzy grubości w stosunku 1 : 2 : 4. Bardzo gruba bywa zwykle tylko ciągła."
+  },
+  {
+   "q": "Ślad płaszczyzny przekroju rysujesz linią:",
+   "a": [
+    "punktową grubą",
+    "dwupunktową cienką",
+    "kreskową grubą"
+   ],
+   "ok": 0,
+   "why": "Punktowa gruba = ślad płaszczyzny przekroju. Gruba kreskowa to izolacja przeciwwilgociowa."
+  },
+  {
+   "q": "Grubości w AutoCAD-zie prowadzącej: przekrój / widok / wymiary:",
+   "a": [
+    "0,7 / 0,35 / 0,18 mm",
+    "0,5 / 0,35 / 0,25 mm",
+    "0,5 / 0,25 / 0,13 mm"
+   ],
+   "ok": 2,
+   "why": "Przekrój 0,5, widok i przerywana 0,25, wymiary 0,13 (opisy 0,18)."
+  },
+  {
+   "q": "Gdzie mają się przecinać dwie osie albo linie przerywane?",
+   "a": [
+    "w przerwie między kreskami",
+    "na kreskach",
+    "w kropkach"
+   ],
+   "ok": 1,
+   "why": "Przecięcie na kreskach, nie w przerwie ani w kropce. Inaczej nie widać, gdzie jest punkt."
+  }
+ ],
+ "r8": [
+  {
+   "q": "Który klawisz włącza tryb orto (tylko kierunki X i Y)?",
+   "a": [
+    "F3",
+    "F9",
+    "F8",
+    "F12"
+   ],
+   "ok": 2,
+   "why": "F8 Orto. Prowadząca kazała je zapamiętać."
+  },
+  {
+   "q": "Który klawisz włącza Object Snap (przyciąganie do punktów)?",
+   "a": [
+    "F3",
+    "F8",
+    "F9",
+    "F12"
+   ],
+   "ok": 0,
+   "why": "F3 to snapy (koniec, środek, przecięcie…). F9 to przyciąganie do siatki, F12 dynamiczne wprowadzanie."
+  },
+  {
+   "q": "Ramka przeciągnięta od prawej do lewej (zielona) zaznacza:",
+   "a": [
+    "tylko obiekty w całości w ramce",
+    "całą aktywną warstwę",
+    "wszystko, co przetnie"
+   ],
+   "ok": 2,
+   "why": "Zielona (P→L) łapie wszystko, co przetnie. Niebieska (L→P) tylko to, co w całości w środku."
+  },
+  {
+   "q": "Ile modeli i arkuszy może mieć jeden plik?",
+   "a": [
+    "jeden model, dowolnie wiele arkuszy",
+    "jeden model i jeden arkusz",
+    "wiele modeli, jeden arkusz"
+   ],
+   "ok": 0,
+   "why": "Model jest jeden i nieskończony. Arkuszy (Layoutów) do wydruku możesz mieć ile chcesz."
+  },
+  {
+   "q": "Separator dziesiętny w AutoCAD-zie to:",
+   "a": [
+    "przecinek",
+    "kropka",
+    "średnik"
+   ],
+   "ok": 1,
+   "why": "Kropka, np. 4.2. Przecinek rozdziela współrzędne x,y."
+  },
+  {
+   "q": "Linia 1 m w rysunku, w którym 1 jednostka = 1 mm. Co wpiszesz?",
+   "a": [
+    "1",
+    "100",
+    "1000",
+    "0.001"
+   ],
+   "ok": 2,
+   "why": "1 m = 1000 mm. Model ten sam, zmienia się tylko umowa jednostek."
+  },
+  {
+   "q": "W jakiej skali rysujesz w modelu?",
+   "a": [
+    "zawsze 1:1",
+    "1:100",
+    "w skali wydruku"
+   ],
+   "ok": 0,
+   "why": "W modelu zawsze 1:1, skalę ustawiasz przy wydruku. Rysowanie w 1:100 w modelu to typowy błąd."
+  }
+ ],
+ "r9": [
+  {
+   "q": "Dlaczego kreskowanie może wyglądać na jednolicie białe/pełne?",
+   "a": [
+    "wybrano gradient",
+    "za duży kąt kreskowania",
+    "zbyt mała skala kreskowania",
+    "warstwa jest wyłączona"
+   ],
+   "ok": 2,
+   "why": "Przy za małej skali kreski się zlewają. Wpisz np. 10 albo 100 i sprawdź."
+  },
+  {
+   "q": "Co robi FILLET z promieniem 0?",
+   "a": [
+    "zaokrągla narożnik łukiem",
+    "łączy dwie linie w ostry narożnik",
+    "fazuje narożnik o dwie odległości"
+   ],
+   "ok": 1,
+   "why": "R = 0 przycina lub wydłuża obie linie do ostrego narożnika. Fazę robi CHAMFER."
+  },
+  {
+   "q": "Szerokość polilinii 10 po zmianie skali wydruku na papierze:",
+   "a": [
+    "zmienia się razem ze skalą",
+    "zostaje stała w mm",
+    "znika poniżej 0,30 mm"
+   ],
+   "ok": 0,
+   "why": "Szerokość polilinii jest w jednostkach rysunku, więc rośnie i maleje ze skalą. Stałe mm na papierze daje lineweight."
+  },
+  {
+   "q": "Od jakiej grubości lineweight widać na modelu (z LWDISPLAY)?",
+   "a": [
+    "0,13 mm",
+    "0,25 mm",
+    "0,50 mm",
+    "0,30 mm"
+   ],
+   "ok": 3,
+   "why": "Grubość linii widać na modelu od 0,30 mm i po włączeniu podglądu LWDISPLAY."
+  },
+  {
+   "q": "Zaleta polilinii nad osobnymi liniami:",
+   "a": [
+    "sama nadaje grubość wydruku",
+    "we Właściwościach widać łączną długość i pole",
+    "nie da się jej rozbić na linie"
+   ],
+   "ok": 1,
+   "why": "Polilinia to jeden obiekt z łączną długością i polem, przydatne do przedmiarów. EXPLODE rozbija ją na linie."
+  },
+  {
+   "q": "STRETCH zieloną ramką: obiekt w całości w ramce zostanie:",
+   "a": [
+    "rozciągnięty",
+    "przesunięty",
+    "usunięty",
+    "bez zmian"
+   ],
+   "ok": 1,
+   "why": "STRETCH rozciąga to, co ramka przetnie, a to, co jest w niej w całości, przesuwa."
+  },
+  {
+   "q": "Jak ustawiasz grubości i kolory linii w AutoCAD-zie?",
+   "a": [
+    "przez warstwy",
+    "każdemu obiektowi osobno",
+    "szerokością polilinii"
+   ],
+   "ok": 0,
+   "why": "„Warstw trzeba pilnować”: grubości idą przez warstwy, nie obiekt po obiekcie."
+  }
+ ],
+ "r10": [
+  {
+   "q": "Których warstw nie da się usunąć?",
+   "a": [
+    "wszystkich pustych",
+    "0 i Defpoints",
+    "_help",
+    "aktywnej i zamrożonej"
+   ],
+   "ok": 1,
+   "why": "0 i Defpoints zostają zawsze. I nie rysuje się na nich."
+  },
+  {
+   "q": "Jakie właściwości mają mieć obiekty na warstwie?",
+   "a": [
+    "JakWarstwa (ByLayer)",
+    "ustawione ręcznie na obiekcie",
+    "takie jak warstwa 0"
+   ],
+   "ok": 0,
+   "why": "Kolor, grubość i typ linii: JakWarstwa. Potrzebujesz innych? Zrób nową warstwę."
+  },
+  {
+   "q": "Linia na warstwie „przerywana” wygląda jak ciągła. Co zmieniasz?",
+   "a": [
+    "grubość warstwy",
+    "kolor warstwy",
+    "skalę typu linii"
+   ],
+   "ok": 2,
+   "why": "Skala typu linii (globalna lub obiektu). U prowadzącej globalny współczynnik 0,1."
+  },
+  {
+   "q": "Jaki krój pisma z normy stosuje prowadząca?",
+   "a": [
+    "Arial",
+    "ISOCPEUR",
+    "Times New Roman",
+    "Calibri"
+   ],
+   "ok": 1,
+   "why": "ISOCPEUR. Style tekstu działają jak warstwy: zmienisz styl, zmienia się każdy tekst."
+  },
+  {
+   "q": "Wysokość tekstu w modelu (metry) dla 2,5 mm na wydruku 1:50:",
+   "a": [
+    "0,0125",
+    "0,25",
+    "1,25",
+    "0,125"
+   ],
+   "ok": 3,
+   "why": "2,5 mm × 50 = 125 mm = 0,125 m. Analogicznie 3,5 mm w 1:100 to 0,35."
+  },
+  {
+   "q": "Warstwę pomocniczą _help prowadząca ustawia jako:",
+   "a": [
+    "niedrukowaną",
+    "zablokowaną",
+    "zamrożoną"
+   ],
+   "ok": 0,
+   "why": "_help jest niedrukowana, więc linie pomocnicze nie wyjdą na wydruku. Podkreślenie trzyma ją na górze listy."
+  },
+  {
+   "q": "Z jakiej grupy bierzesz typy linii, żeby były zgodne z normą?",
+   "a": [
+    "ANSI",
+    "ACAD_ISO",
+    "JIS"
+   ],
+   "ok": 1,
+   "why": "ACAD_ISO, np. ACAD_ISO10W100 kreska–kropka do osi."
+  }
+ ],
+ "r11": [
+  {
+   "q": "Jaką linią rysuje się linię wymiarową?",
+   "a": [
+    "grubą ciągłą",
+    "cienką kreskową",
+    "punktową",
+    "cienką ciągłą"
+   ],
+   "ok": 3,
+   "why": "Cienka ciągła, tak jak linie pomocnicze. Gruba linia wymiarowa to błąd."
+  },
+  {
+   "q": "Zakończenia linii wymiarowej w rysunku budowlanym to zwykle:",
+   "a": [
+    "ukośne kreski pod 45°",
+    "groty jak w rysunku maszynowym",
+    "puste kółka"
+   ],
+   "ok": 0,
+   "why": "W budowlance ukośne kreski 45° (czasem kropki). Groty to raczej mechanika."
+  },
+  {
+   "q": "Gdzie i jak piszesz liczbę wymiarową?",
+   "a": [
+    "pod linią, z jednostką",
+    "nad linią, z jednostką",
+    "nad linią, bez jednostki"
+   ],
+   "ok": 2,
+   "why": "Nad linią, bez jednostki. Jednostka wynika z umowy rysunku (na rzutach cm)."
+  },
+  {
+   "q": "W jakich jednostkach podaje się zwykle wymiary na rzutach budowlanych?",
+   "a": [
+    "w mm",
+    "w cm",
+    "w m",
+    "w dm"
+   ],
+   "ok": 1,
+   "why": "Rzuty w cm, szczegóły w mm, rzędne w m."
+  },
+  {
+   "q": "Ściana ukośna 45° ma wymiar liniowy 300. Co on pokazuje?",
+   "a": [
+    "długość ściany",
+    "rzut ściany na oś X lub Y",
+    "połowę długości ściany"
+   ],
+   "ok": 1,
+   "why": "Liniowy mierzy tylko po X albo Y. Długość ściany pokaże wymiar równoległy (tu ok. 424)."
+  },
+  {
+   "q": "Po co w AutoCAD-zie polecenie Kontynuuj?",
+   "a": [
+    "dokłada wymiary w tej samej linii",
+    "wymiaruje cały obiekt naraz",
+    "powtarza ostatnie polecenie"
+   ],
+   "ok": 0,
+   "why": "Kontynuuj trzyma łańcuch w jednej linii, nic nie „skacze”. Szybkiego wymiaru prowadząca nie lubi, a polecenie powtarza spacja."
+  },
+  {
+   "q": "Łańcuch 90 · 120 · 100 · 120 · 80, wymiar całkowity 520. Co jest źle?",
+   "a": [
+    "nic, wszystko się zgadza",
+    "suma łańcucha to 510, nie 520",
+    "łańcuch nie może mieć 5 wymiarów"
+   ],
+   "ok": 1,
+   "why": "90 + 120 + 100 + 120 + 80 = 510. Suma łańcucha musi równać się wymiarowi całkowitemu."
+  }
+ ]
+}

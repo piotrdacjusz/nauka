@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#124429">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Nauka">
+<title>Nauka</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="ikony/apple-touch-icon.png">
+<link rel="icon" href="ikony/ikona-192.png">
+<style>
+@font-face{font-family:Lato;font-weight:400;font-display:swap;src:url(fonty/lato-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:Lato;font-weight:400;font-display:swap;src:url(fonty/lato-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Lato;font-weight:900;font-display:swap;src:url(fonty/lato-latin-ext-900-normal.woff2) format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:Lato;font-weight:900;font-display:swap;src:url(fonty/lato-latin-900-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Caveat;font-weight:700;font-display:swap;src:url(fonty/caveat-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:Caveat;font-weight:700;font-display:swap;src:url(fonty/caveat-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+:root{--las:#124429;--mech:#2F6B4C;--szalwia:#DCE8DC;--szalwia2:#EEF4EC;--zloto:#FEAC32;--tlo:#FBF9F3;--tlo2:#F1EFE6;--tekst:#1F2336;--szary:#5B6158;--linia:#D9DDD2;--blad:#A8372F;--blad2:#F7E4DF}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--tlo);color:var(--tekst);font:400 17px/1.45 Lato,-apple-system,sans-serif;min-height:100vh;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.ik{width:26px;height:26px;flex:none}
+b{font-weight:900}
+
+.glowa{background:var(--las);color:var(--tlo);padding:calc(env(safe-area-inset-top) + 22px) 20px 22px;position:relative}
+.glowa h1{font:700 46px/1 Caveat,cursive;letter-spacing:.5px}
+.glowa p{opacity:.82;font-size:15px;margin-top:4px}
+.glowa.mala{padding-top:calc(env(safe-area-inset-top) + 14px);padding-bottom:16px}
+.glowa.mala h1{font-size:34px;margin-top:6px}
+.glowa .pasek{margin-top:14px;background:#ffffff26}.glowa .pasek i{background:var(--zloto)}
+.glowa .ile{font-size:14px;margin-top:6px}
+.wstecz{display:inline-flex;width:40px;height:40px;margin:-6px 0 0 -10px;align-items:center;justify-content:center}
+.wstecz .ik{width:24px;height:24px}
+.quizg{display:grid;grid-template-columns:40px 1fr;align-items:center;column-gap:8px}
+.quizg .wstecz{margin:0 0 0 -10px}.quizg .ile{margin:0}.quizg .pasek{grid-column:1/-1;margin-top:10px}
+
+main{padding:18px 18px calc(env(safe-area-inset-bottom) + 40px);max-width:560px;margin:0 auto}
+
+.pasek{height:6px;border-radius:6px;background:var(--tlo2);overflow:hidden}
+.pasek i{display:block;height:100%;background:var(--mech);border-radius:6px;transition:width .4s}
+
+.powt{display:flex;align-items:center;gap:16px;background:var(--szalwia2);border-radius:16px;padding:14px 18px;margin-bottom:10px}
+.powt .licz{font:700 54px/1 Caveat,cursive;color:var(--las);min-width:44px;text-align:center;position:relative}
+.powt .licz::after{content:"";position:absolute;left:-6px;right:-6px;bottom:6px;height:13px;background:var(--zloto);opacity:.55;border-radius:3px 8px 4px 9px;z-index:-1;transform:rotate(-2deg)}
+.powt .licz{z-index:0;isolation:isolate}
+.powt .opis{display:flex;flex-direction:column}
+.powt .opis b{font-size:18px}
+.powt .opis small{color:var(--szary);font-size:14px}
+.powt:not(.pusta){box-shadow:inset 0 0 0 2px var(--mech)}
+.powt.pusta .licz::after{opacity:0}
+
+.kursy{list-style:none}
+.kursy li+li{border-top:1px solid var(--linia)}
+.kursy a{display:flex;gap:14px;align-items:center;padding:14px 2px}
+.plama{width:50px;height:50px;flex:none;border-radius:48% 52% 46% 54%/55% 45% 55% 45%;background:var(--szalwia);color:var(--las);display:flex;align-items:center;justify-content:center}
+.plama .ik{width:32px;height:32px}
+.kursy li:nth-child(2n) .plama{border-radius:55% 45% 52% 48%/46% 54% 46% 54%}
+.tr{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+.tr b{font-size:17px;line-height:1.2}
+.tr small{font-size:13.5px;color:var(--szary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stopka{display:flex;gap:8px;align-items:center;justify-content:center;color:var(--szary);font-size:14px;margin-top:26px;padding:10px}
+.stopka .ik{width:20px;height:20px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:0 18px;border-radius:13px;background:var(--las);color:var(--tlo);font-weight:900;font-size:16px}
+.btn .ik{width:20px;height:20px}
+.btn.jasny{background:var(--tlo);color:var(--las);box-shadow:inset 0 0 0 2px var(--las)}
+.btn.obrys{background:transparent;color:var(--las);box-shadow:inset 0 0 0 2px var(--linia)}
+.btn.pelny{display:flex;width:100%;margin-top:12px}
+.btn:active{transform:translateY(1px)}
+
+.nast{background:var(--szalwia2);border-radius:16px;padding:16px 18px 18px;margin-bottom:6px}
+.etyk{font:700 23px/1 Caveat,cursive;color:var(--mech);position:relative;display:inline-block}
+.etyk::after{content:"";position:absolute;left:-3px;right:-4px;bottom:1px;height:9px;background:var(--zloto);opacity:.5;border-radius:3px 8px 4px 9px;z-index:-1;transform:rotate(-1.5deg)}
+.nast{isolation:isolate}
+.nast h2{font-size:21px;line-height:1.25;margin:8px 0 14px}
+.nast.koniec h2{margin-bottom:0}
+.przyc{display:grid;grid-template-columns:1fr auto;gap:10px}
+
+.lekcje{list-style:none;margin-top:18px}
+.lekcje li{display:flex;align-items:center;gap:12px;padding:6px 0;border-top:1px solid var(--linia)}
+.lekcje li:first-child{border-top:0}
+.lekcje a{flex:1;padding:8px 0;font-size:16px;line-height:1.3}
+.ptak{width:40px;height:40px;flex:none;border-radius:50%;box-shadow:inset 0 0 0 1.8px var(--linia);display:flex;align-items:center;justify-content:center;color:var(--szary);font-size:14px}
+.ptak .ik{width:24px;height:24px}
+.zrob .ptak{background:var(--mech);color:var(--tlo);box-shadow:none}
+.zrob a{color:var(--szary)}
+.teraz a{font-weight:900}
+.teraz .ptak{box-shadow:inset 0 0 0 2px var(--mech);color:var(--las);font-weight:900}
+
+.dymek{position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 12px);background:var(--las);color:var(--tlo);border-radius:16px;padding:14px 46px 14px 16px;display:flex;flex-direction:column;gap:10px;max-width:536px;margin:0 auto;animation:wjazd .25s ease-out;z-index:5}
+.dymek .btn{background:var(--zloto);color:var(--las);min-height:44px}
+.dymek .zamknij{position:absolute;right:6px;top:4px;width:40px;height:40px;font-size:26px;color:var(--tlo)}
+@keyframes wjazd{from{transform:translateY(20px);opacity:0}}
+
+.quiz .skad{font-size:13.5px;color:var(--szary)}
+.quiz h2{font-size:21px;line-height:1.3;margin:8px 0 18px}
+.odp{display:flex;flex-direction:column;gap:10px}
+.o{text-align:left;padding:13px 16px;min-height:52px;border-radius:13px;background:#fff;box-shadow:inset 0 0 0 1.6px var(--linia);font-size:16.5px;line-height:1.3}
+.o:disabled{cursor:default}
+.o.dobra{background:var(--szalwia);box-shadow:inset 0 0 0 2px var(--mech);font-weight:900}
+.o.zla{background:var(--blad2);box-shadow:inset 0 0 0 2px var(--blad);text-decoration:line-through;text-decoration-thickness:1.5px}
+.why{margin-top:16px;padding:12px 14px;border-left:3px solid var(--zloto);background:var(--tlo2);border-radius:0 10px 10px 0;font-size:15.5px}
+
+.wynik .wielki{font:700 64px/1 Caveat,cursive;color:var(--las);margin:8px 0 6px}
+.wynik h3{font-size:16px;margin:22px 0 6px}
+.bledy{list-style:none}
+.bledy li{padding:10px 0;border-top:1px solid var(--linia);display:flex;flex-direction:column;gap:2px;font-size:15px}
+.bledy span{color:var(--mech)}
+.drobny{font-size:14px;color:var(--szary);margin-top:16px}
+.kopia .kom{margin-top:12px;font-weight:900;color:var(--mech)}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="ikony.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

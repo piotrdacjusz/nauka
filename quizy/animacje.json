@@ -1,0 +1,248 @@
+{
+ "l1": [
+  {
+   "q": "Czym brief różni się od zwykłego promptu?",
+   "a": [
+    "Jest dłuższy i bardziej opisowy",
+    "Mówi, co się dzieje w której sekundzie",
+    "Ma więcej przymiotników o tempie"
+   ],
+   "ok": 1,
+   "why": "Animacja to decyzje w czasie. Jak ich nie podasz, Claude je zgadnie, a zgadywanie wygląda jak szablon."
+  },
+  {
+   "q": "Ile pól ma brief ruchu?",
+   "a": [
+    "Cztery",
+    "Sześć",
+    "Osiem"
+   ],
+   "ok": 1,
+   "why": "Cel i widz, kadr i czas, marka, ruch sekunda po sekundzie, tekst w kadrze, zakazy. /film wypełnia je sam."
+  },
+  {
+   "q": "Jak w briefie opisać tempo?",
+   "a": [
+    "Słowami „szybko i płynnie”",
+    "Odesłaniem do przykładowego filmu",
+    "Liczbami: sekundy i odstępy"
+   ],
+   "ok": 2,
+   "why": "„Szybko” i „dynamicznie” nic nie znaczą. Znaczą liczby, np. 9 skoków co 1/3 s."
+  },
+  {
+   "q": "Ile zmian stanu unosi 10-sekundowy film?",
+   "a": [
+    "Jedną",
+    "Dwie albo trzy",
+    "Tyle, ile się zmieści"
+   ],
+   "ok": 0,
+   "why": "Przed → po, bałagan → porządek. Dwa pomysły w jednym filmie to zero pomysłów."
+  },
+  {
+   "q": "Co ma być w klatce 0?",
+   "a": [
+    "Logo marki",
+    "Pusty papier na wejście",
+    "Coś, co już się rusza"
+   ],
+   "ok": 2,
+   "why": "Decyzja „oglądam / przewijam” zapada w pierwszej sekundzie. Logo idzie na koniec."
+  },
+  {
+   "q": "Kto pisze treść napisów w kadrze?",
+   "a": [
+    "Claude, bo zna zasady",
+    "Ty; Claude proponuje gdzie i kiedy",
+    "Generator wideo"
+   ],
+   "ok": 1,
+   "why": "Napis wymyślony przez model to pierwszy znak AI: za długi, za mądry, bez Twojego głosu."
+  },
+  {
+   "q": "Bez dźwięku nie wiadomo, o co chodzi. Czego brakuje?",
+   "a": [
+    "Efektu przejścia",
+    "Podpisu",
+    "Lektora"
+   ],
+   "ok": 1,
+   "why": "Większość ogląda wyciszona. Brakuje podpisu, nie efektu."
+  },
+  {
+   "q": "Ile słów maksymalnie na planszy?",
+   "a": [
+    "3–5",
+    "8–10",
+    "Jedno zdanie, dowolnie długie"
+   ],
+   "ok": 0,
+   "why": "Jak w kinie niemym: krótko, żeby widz zdążył przeczytać."
+  }
+ ],
+ "l2": [
+  {
+   "q": "Gdzie żyje styl marki?",
+   "a": [
+    "W pliku marki, który Claude czyta",
+    "W przymiotnikach w każdym prompcie",
+    "W pamięci modelu"
+   ],
+   "ok": 0,
+   "why": "Styl to plik, nie przymiotnik. Zmiana stylu to jedna poprawka w pliku marki."
+  },
+  {
+   "q": "Co znaczy ruch „na dwójkach”?",
+   "a": [
+    "Dwie rzeczy ruszają się naraz",
+    "12 rysunków na sekundę zamiast 30",
+    "Każde ujęcie trwa dwa razy dłużej"
+   ],
+   "ok": 1,
+   "why": "Tak ruszają się kreskówki. Lekki skok wygląda jak ręka, idealna gładkość jak komputer."
+  },
+  {
+   "q": "Linia, która „wrze”, to linia, która:",
+   "a": [
+    "świeci delikatną poświatą",
+    "pulsuje w rytm muzyki",
+    "drga lekko co 3 klatki"
+   ],
+   "ok": 2,
+   "why": "Wygląda, jakby była rysowana od nowa w każdej klatce. Poświata to akurat znak AI."
+  },
+  {
+   "q": "Ruch ze stałą prędkością wygląda jak:",
+   "a": [
+    "kreskówka",
+    "PowerPoint",
+    "najazd kamery"
+   ],
+   "ok": 1,
+   "why": "Prawdziwe rzeczy ruszają szybko i hamują albo się rozpędzają. Stała prędkość to slajd."
+  },
+  {
+   "q": "Ile bezruchu po ważnej zmianie?",
+   "a": [
+    "0,5–1 s",
+    "0,1 s",
+    "2–3 s"
+   ],
+   "ok": 0,
+   "why": "Akcja, pauza, akcja. Brak pauzy to najczęstszy błąd amatorów i modeli."
+  },
+  {
+   "q": "Jaki ruch kamery jest dozwolony?",
+   "a": [
+    "Szybkie skoki lewo–prawo",
+    "Powolny najazd albo odjazd",
+    "Obrót wokół obiektu"
+   ],
+   "ok": 1,
+   "why": "Skoki wyglądają jak trzęsąca się ręka. 1,00 → 1,06 przez cały film wystarczy."
+  },
+  {
+   "q": "Utwór ma 120 BPM. Co ile wypada bit?",
+   "a": [
+    "Co 1 s",
+    "Co 0,25 s",
+    "Co 0,5 s"
+   ],
+   "ok": 2,
+   "why": "60 s / 120 uderzeń = 0,5 s, więc ruch planujesz w półsekundach."
+  },
+  {
+   "q": "Paleta 5+ to:",
+   "a": [
+    "papier, granat, żółta akwarela",
+    "biały papier, czarny tusz, bursztyn",
+    "granat, gradient, poświata"
+   ],
+   "ok": 0,
+   "why": "Biały papier, tusz i bursztyn to Remont. Gradient i poświata to znaki AI."
+  }
+ ],
+ "l3": [
+  {
+   "q": "Który z nich to znak AI?",
+   "a": [
+    "Jedna rzecz w ruchu, reszta stoi",
+    "Wszystko wchodzi naraz i fade-inem",
+    "Pauza po ważnej zmianie"
+   ],
+   "ok": 1,
+   "why": "Wejście wszystkiego naraz z fade-inem jest na liście znaków AI. Pozostałe dwie to dobre praktyki z lekcji 2."
+  },
+  {
+   "q": "Kiedy robisz render?",
+   "a": [
+    "Od razu po briefie",
+    "Przed animatikiem",
+    "Po akcepcie klatek"
+   ],
+   "ok": 2,
+   "why": "Najpierw pasek 6 klatek i animatik na telefonie, dopiero potem render."
+  },
+  {
+   "q": "Co musi mieć reklama?",
+   "a": [
+    "Logo dopiero na końcu",
+    "Markę i produkt w 3 s, jeden komunikat",
+    "Najpierw rozrywkę, produkt przy okazji"
+   ],
+   "ok": 1,
+   "why": "Logo na końcu i rozrywka przed produktem to zasady organiku, nie reklamy."
+  },
+  {
+   "q": "Format organiku na IG:",
+   "a": [
+    "Pion 9:16",
+    "Kwadrat 1:1",
+    "Poziom 16:9"
+   ],
+   "ok": 0,
+   "why": "Organik idzie w pionie. Kwadrat albo 4:5 to formaty reklamy."
+  },
+  {
+   "q": "Co robisz kodem (Remotion), a nie generatorem?",
+   "a": [
+    "Prawdziwe światło w salonie",
+    "Przejazd kamery po wnętrzu",
+    "Typografię, napisy i logo"
+   ],
+   "ok": 2,
+   "why": "Kod jest dokładny co do klatki i za 0 zł. Generator daje prawdziwy świat w ruchu."
+  },
+  {
+   "q": "Ile kosztuje Kling w planie Standard?",
+   "a": [
+    "ok. 10 $ miesięcznie",
+    "ok. 39,99 $ miesięcznie",
+    "ok. 2 zł za 8 s"
+   ],
+   "ok": 0,
+   "why": "39,99 $ to abonament Kodree, a 2 zł za 8 s to Gemini przez API."
+  },
+  {
+   "q": "Ile prób zwykle kosztuje jedno dobre ujęcie z generatora?",
+   "a": [
+    "Jedna",
+    "3–4",
+    "Około 10"
+   ],
+   "ok": 1,
+   "why": "Dlatego liczysz koszt zaakceptowanego ujęcia, razem z odrzutami."
+  },
+  {
+   "q": "Werdykt o kursie Kodree:",
+   "a": [
+    "Kupić, sylabus jest mocny",
+    "Nie kupować",
+    "Kupić miesiąc na próbę"
+   ],
+   "ok": 1,
+   "why": "Sylabus pokrywa się z reklamą, a abonament odnawia się sam. To samo masz w /film i w tych lekcjach."
+  }
+ ]
+}

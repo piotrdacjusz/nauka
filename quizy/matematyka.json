@@ -1,0 +1,681 @@
+{
+ "m1": [
+  {
+   "q": "Kiedy implikacja p ⇒ q jest fałszywa?",
+   "a": [
+    "Tylko gdy p = 1, q = 0",
+    "Tylko gdy p = 0, q = 1",
+    "Gdy p i q mają różne wartości"
+   ],
+   "ok": 0,
+   "why": "Implikacja pada tylko wtedy, gdy z prawdy wynika fałsz. Różne wartości to za dużo: 0 ⇒ 1 jest prawdziwe."
+  },
+  {
+   "q": "Ile wierszy ma tabela zero-jedynkowa dla p i q?",
+   "a": [
+    "2",
+    "4",
+    "8"
+   ],
+   "ok": 1,
+   "why": "Dwie zmienne, każda 0 albo 1: 2² = 4 układy. 8 byłoby dla p, q, r."
+  },
+  {
+   "q": "Ile wynosi 0 ⇒ 1?",
+   "a": [
+    "0",
+    "Zależy od reszty formuły",
+    "1"
+   ],
+   "ok": 2,
+   "why": "Z fałszu wynika wszystko: 0 ⇒ cokolwiek = 1. Wpisanie tu 0 to klasyczny błąd."
+  },
+  {
+   "q": "Ostatnia kolumna wyszła 1, 1, 0, 1. Co piszesz?",
+   "a": [
+    "Formuła jest tautologią",
+    "Formuła nie jest tautologią",
+    "Trzeba dołożyć wiersze dla r"
+   ],
+   "ok": 1,
+   "why": "Wystarczy jedno zero w kolumnie spójnika głównego i to już nie jest tautologia."
+  },
+  {
+   "q": "Czy (p ∧ q) ⇒ p jest tautologią?",
+   "a": [
+    "Nie, fałsz dla p = 1, q = 0",
+    "Tak",
+    "Nie, fałsz dla p = 0, q = 1"
+   ],
+   "ok": 1,
+   "why": "p ∧ q = 1 tylko przy 1 i 1, a wtedy p = 1. W pozostałych wierszach poprzednik to 0, więc całość 1."
+  },
+  {
+   "q": "(p ⇒ q) ⇒ (q ⇒ p) — wynik?",
+   "a": [
+    "Tautologia",
+    "Nie jest: fałsz dla p = 1, q = 0",
+    "Nie jest: fałsz dla p = 0, q = 1"
+   ],
+   "ok": 2,
+   "why": "Dla p = 0, q = 1: p ⇒ q = 1, a q ⇒ p = 1 ⇒ 0 = 0, więc całość 1 ⇒ 0 = 0. Przy p = 1, q = 0 poprzednik jest 0, więc całość 1."
+  },
+  {
+   "q": "Który spójnik liczysz w tabeli na samym końcu?",
+   "a": [
+    "Spójnik główny",
+    "Ten w najmniejszym nawiasie",
+    "Zawsze negację"
+   ],
+   "ok": 0,
+   "why": "Idziesz od najmniejszych nawiasów na zewnątrz, a spójnik główny jest ostatni i to jego kolumna decyduje."
+  }
+ ],
+ "m2": [
+  {
+   "q": "Co zakładasz na starcie skróconej metody?",
+   "a": [
+    "Że formuła ma wartość 1",
+    "Że formuła ma wartość 0",
+    "Że p = 1 i q = 1"
+   ],
+   "ok": 1,
+   "why": "To dowód nie wprost: zakładasz, że formuła może być fałszywa, i szukasz sprzeczności."
+  },
+  {
+   "q": "A ⇒ B ma wartość 0. Jakie są A i B?",
+   "a": [
+    "A = 0, B = 1",
+    "A = 0, B = 0",
+    "A = 1, B = 0"
+   ],
+   "ok": 2,
+   "why": "To jedyny przypadek fałszu implikacji, dlatego metoda działa najlepiej, gdy spójnikiem głównym jest ⇒."
+  },
+  {
+   "q": "Założenie zera doprowadziło do sprzeczności. Wniosek?",
+   "a": [
+    "Formuła jest tautologią",
+    "Formuła nie jest tautologią",
+    "Trzeba założyć 1 i liczyć od nowa"
+   ],
+   "ok": 0,
+   "why": "Skoro formuła nie może dać 0, to zawsze daje 1, czyli jest tautologią."
+  },
+  {
+   "q": "Doszedłeś do p = 0, q = 1 bez sprzeczności. Wniosek?",
+   "a": [
+    "Formuła jest tautologią",
+    "Metoda nic nie rozstrzyga",
+    "Nie jest tautologią; p = 0, q = 1 to kontrprzykład"
+   ],
+   "ok": 2,
+   "why": "Brak sprzeczności oznacza, że znalazłeś wartości dające 0. To kontrprzykład, nie dowód tautologii."
+  },
+  {
+   "q": "Kiedy skrócona metoda jest najwygodniejsza?",
+   "a": [
+    "Gdy spójnikiem głównym jest ⇔",
+    "Gdy spójnikiem głównym jest ⇒",
+    "Gdy spójnikiem głównym jest ∧"
+   ],
+   "ok": 1,
+   "why": "Implikacja ma tylko jeden przypadek zera. Przy ⇔ albo ∧ przypadków zera jest kilka i szybciej zrobić tabelę."
+  },
+  {
+   "q": "p ⇒ (q ⇒ p): zakładasz 0. Co wychodzi?",
+   "a": [
+    "p = 1, potem p = 0: sprzeczność, tautologia",
+    "p = 1, q = 0: kontrprzykład",
+    "p = 0, q = 1: kontrprzykład"
+   ],
+   "ok": 0,
+   "why": "Całość 0 daje p = 1 i q ⇒ p = 0, czyli q = 1 i p = 0. A p już jest 1, więc sprzeczność."
+  },
+  {
+   "q": "[(p ∨ q) ∧ ¬p] ⇒ q: zakładasz 0. Gdzie jest sprzeczność?",
+   "a": [
+    "Nie ma, to nie jest tautologia",
+    "¬p = 0, a miało być 1",
+    "p ∨ q = 0, a miało być 1"
+   ],
+   "ok": 2,
+   "why": "q = 0, lewa strona = 1, więc ¬p = 1 i p = 0. Wtedy p ∨ q = 0 ∨ 0 = 0, a miało być 1."
+  }
+ ],
+ "m3": [
+  {
+   "q": "A = ⟨−1, 3⟩, B = (0, +∞). A ∩ B = ?",
+   "a": [
+    "⟨0, 3⟩",
+    "(0, 3⟩",
+    "(0, 3)"
+   ],
+   "ok": 1,
+   "why": "0 nie należy do B, więc odpada z części wspólnej. 3 jest w obu, więc nawias domknięty."
+  },
+  {
+   "q": "A = ⟨−1, 3⟩, B = (0, +∞). A \\ B = ?",
+   "a": [
+    "⟨−1, 0⟩",
+    "⟨−1, 0)",
+    "(−1, 0)"
+   ],
+   "ok": 0,
+   "why": "0 nie należy do B, więc nikt go z A nie zabiera i zostaje w wyniku. Koniec „przechodzi na drugą stronę”."
+  },
+  {
+   "q": "A = ⟨−1, 3⟩, B = (0, +∞). B \\ A = ?",
+   "a": [
+    "⟨3, +∞)",
+    "(3, +∞⟩",
+    "(3, +∞)"
+   ],
+   "ok": 2,
+   "why": "3 należy do A, więc wypada z B \\ A. Przy nieskończoności zawsze nawias okrągły."
+  },
+  {
+   "q": "Który symbol odpowiada spójnikowi „i”?",
+   "a": [
+    "∪",
+    "∩",
+    "\\"
+   ],
+   "ok": 1,
+   "why": "∩ to część wspólna: element musi być w A i w B. ∪ to „lub”."
+  },
+  {
+   "q": "A = ⟨1, 4), B = ⟨4, 6⟩. A ∩ B = ?",
+   "a": [
+    "{4}",
+    "∅",
+    "⟨4, 6⟩"
+   ],
+   "ok": 1,
+   "why": "Przedziały stykają się w 4, ale 4 nie należy do A, więc nie mają nic wspólnego."
+  },
+  {
+   "q": "A = ⟨−2, 5), B = ⟨1, 7⟩. B \\ A = ?",
+   "a": [
+    "(5, 7⟩",
+    "⟨1, 5)",
+    "⟨5, 7⟩"
+   ],
+   "ok": 2,
+   "why": "5 nie należy do A, więc zostaje w B \\ A. Końcówka 7 jest w B, więc domknięta."
+  },
+  {
+   "q": "A — dzielniki 12, B — dzielniki 18. A \\ B = ?",
+   "a": [
+    "{4, 12}",
+    "{9, 18}",
+    "{1, 2, 3, 6}"
+   ],
+   "ok": 0,
+   "why": "A = {1, 2, 3, 4, 6, 12}, B = {1, 2, 3, 6, 9, 18}. Z A zostaje to, czego nie ma w B: 4 i 12."
+  }
+ ],
+ "m4": [
+  {
+   "q": "x R y ⇔ x + y ≤ 7 na ℝ. Czy jest zwrotna?",
+   "a": [
+    "Tak, bo dodawanie jest przemienne",
+    "Nie: dla x = 4 mamy 4 + 4 = 8 > 7",
+    "Tak, bo 0 + 0 ≤ 7"
+   ],
+   "ok": 1,
+   "why": "Zwrotność musi działać dla każdego x. Jeden kontrprzykład, x = 4, ją obala."
+  },
+  {
+   "q": "Ta sama relacja x + y ≤ 7. Czy jest symetryczna?",
+   "a": [
+    "Tak, bo x + y = y + x",
+    "Nie, bo nie jest zwrotna",
+    "Nie: kontrprzykład (6, 1)"
+   ],
+   "ok": 0,
+   "why": "Jeśli x + y ≤ 7, to y + x ≤ 7, bo to ta sama liczba. Symetria nie zależy od zwrotności."
+  },
+  {
+   "q": "Kontrprzykład na przechodniość x + y ≤ 7:",
+   "a": [
+    "(1, 2), (2, 1), a 1 ≠ 2",
+    "(4, 4) nie należy",
+    "(6, 1), (1, 6), a (6, 6) nie należy"
+   ],
+   "ok": 2,
+   "why": "6 + 1 = 7 i 1 + 6 = 7 przechodzą, a 6 + 6 = 12 > 7 już nie. Pierwsza opcja obala antysymetrię, nie przechodniość."
+  },
+  {
+   "q": "Relacja równoważności to:",
+   "a": [
+    "zwrotna + antysymetryczna + przechodnia",
+    "symetryczna + antysymetryczna + przechodnia",
+    "zwrotna + symetryczna + przechodnia"
+   ],
+   "ok": 2,
+   "why": "Z antysymetrią zamiast symetrii masz relację porządku. Równoważność to trójka: zwrotna, symetryczna, przechodnia."
+  },
+  {
+   "q": "Ile przykładów wystarczy, by wykazać, że relacja NIE jest zwrotna?",
+   "a": [
+    "Jeden",
+    "Dwa: (x, y) i (y, x)",
+    "Trzeba sprawdzić wszystkie elementy"
+   ],
+   "ok": 0,
+   "why": "Na „nie” wystarcza jeden element, który nie jest w relacji sam ze sobą."
+  },
+  {
+   "q": "x R y ⇔ x dzieli y, na ℕ₊. Jaka to relacja?",
+   "a": [
+    "Równoważności",
+    "Porządku",
+    "Ani jedno, ani drugie"
+   ],
+   "ok": 1,
+   "why": "Zwrotna (x | x), antysymetryczna i przechodnia, ale nie symetryczna (2 | 4, 4 ∤ 2). To porządek."
+  },
+  {
+   "q": "R = {(0,3), (3,0), (1,2), (2,1)} na {0, 1, 2, 3}. Przechodnia?",
+   "a": [
+    "Tak, bo jest symetryczna",
+    "Nie: (0,3), (3,0), a brak (0,0)",
+    "Nie: brak pary (1,3)"
+   ],
+   "ok": 1,
+   "why": "Para tam i z powrotem wymaga (0,0), a jej nie ma. Brak (1,3) nic nie dowodzi, bo z 2 nie idzie strzałka do 3."
+  }
+ ],
+ "m5": [
+  {
+   "q": "f: ℝ → ℝ, f(x) = x². Czy jest iniekcją?",
+   "a": [
+    "Tak, bo jest ciągła",
+    "Nie: f(−2) = f(2) = 4",
+    "Tak, bo każdemu x daje jeden y"
+   ],
+   "ok": 1,
+   "why": "Różne x dają tu ten sam y. „Jeden y dla każdego x” to definicja funkcji, nie iniekcji."
+  },
+  {
+   "q": "Kiedy funkcja ma funkcję odwrotną?",
+   "a": [
+    "Gdy jest iniekcją",
+    "Gdy jest suriekcją",
+    "Gdy jest bijekcją"
+   ],
+   "ok": 2,
+   "why": "Potrzebne są obie własności naraz: różne x dają różne y i każdy y jest trafiony."
+  },
+  {
+   "q": "f(x) = 2x + 1, ℝ → ℝ. f⁻¹(x) = ?",
+   "a": [
+    "(x − 1)/2",
+    "(x + 1)/2",
+    "1/(2x + 1)"
+   ],
+   "ok": 0,
+   "why": "Z y = 2x + 1 wychodzi x = (y − 1)/2. 1/f to odwrotność liczby, nie funkcja odwrotna."
+  },
+  {
+   "q": "f(x) = x + 3, g(x) = 2x. f(g(x)) = ?",
+   "a": [
+    "2x + 6",
+    "2x + 3",
+    "2x² + 3"
+   ],
+   "ok": 1,
+   "why": "Najpierw g: 2x, potem f dodaje 3. 2x + 6 to g(f(x)), więc złożenie nie jest przemienne."
+  },
+  {
+   "q": "f: ℝ → ℝ, f(x) = |x|. Co jest prawdą?",
+   "a": [
+    "Ani iniekcja, ani suriekcja",
+    "Suriekcja, ale nie iniekcja",
+    "Bijekcja"
+   ],
+   "ok": 0,
+   "why": "f(−1) = f(1), więc nie iniekcja. Ujemnych wartości nie ma, więc nie „na” ℝ."
+  },
+  {
+   "q": "f(x) = x² jako ℝ → ⟨0, +∞). Czym jest?",
+   "a": [
+    "Iniekcją",
+    "Suriekcją",
+    "Bijekcją"
+   ],
+   "ok": 1,
+   "why": "Każde y ≥ 0 jest trafione, więc „na”. Ale f(−2) = f(2), więc nie iniekcja i nie bijekcja."
+  },
+  {
+   "q": "f: ℕ → ℕ, reszta z dzielenia x przez 9. Zbiór wartości?",
+   "a": [
+    "ℕ",
+    "{1, 2, …, 9}",
+    "{0, 1, …, 8}"
+   ],
+   "ok": 2,
+   "why": "Reszta z dzielenia przez 9 to 0 do 8. Dlatego f nie jest suriekcją na ℕ."
+  },
+  {
+   "q": "Test iniekcji na wykresie:",
+   "a": [
+    "Pionowa prosta przecina wykres najwyżej raz",
+    "Pozioma prosta przecina wykres najwyżej raz",
+    "Pozioma prosta przecina wykres co najmniej raz"
+   ],
+   "ok": 1,
+   "why": "Pozioma prosta to jedna wartość y. Dwa przecięcia oznaczają dwa x z tym samym y. „Co najmniej raz” to test suriekcji."
+  }
+ ],
+ "m6": [
+  {
+   "q": "lim (3n² − n + 1)/(2n² + 5) = ?",
+   "a": [
+    "1",
+    "3/2",
+    "+∞"
+   ],
+   "ok": 1,
+   "why": "Ten sam stopień, więc iloraz współczynników przy n²: 3/2. „∞/∞ = 1” to symbol nieoznaczony, nie wynik."
+  },
+  {
+   "q": "lim (5n + 2)/(n² + 1) = ?",
+   "a": [
+    "0",
+    "5",
+    "+∞"
+   ],
+   "ok": 0,
+   "why": "Licznik niższego stopnia niż mianownik, więc ułamek dąży do 0."
+  },
+  {
+   "q": "lim (2n³ + n)/(n³ − 4) = ?",
+   "a": [
+    "−1/2",
+    "2",
+    "+∞"
+   ],
+   "ok": 1,
+   "why": "Wyłączasz n³: (2 + 1/n²)/(1 − 4/n³) → 2/1 = 2."
+  },
+  {
+   "q": "lim (n² + 1)/(5n + 2) = ?",
+   "a": [
+    "1/5",
+    "+∞",
+    "0"
+   ],
+   "ok": 1,
+   "why": "Licznik wyższego stopnia, współczynniki dodatnie, więc +∞."
+  },
+  {
+   "q": "lim (1 + 3/n)ⁿ = ?",
+   "a": [
+    "1",
+    "3e",
+    "e³"
+   ],
+   "ok": 2,
+   "why": "Wzór (1 + a/n)ⁿ → eᵃ, tu a = 3. Jedynka to pułapka symbolu 1^∞."
+  },
+  {
+   "q": "Który z nich NIE jest symbolem nieoznaczonym?",
+   "a": [
+    "∞/∞",
+    "1^∞",
+    "∞ + ∞",
+    "0 · ∞"
+   ],
+   "ok": 2,
+   "why": "∞ + ∞ to po prostu ∞. Nieoznaczone są ∞/∞, ∞ − ∞, 0 · ∞ i 1^∞."
+  },
+  {
+   "q": "(n + 1)² po rozpisaniu to:",
+   "a": [
+    "n² + 1",
+    "n² + 2n + 1",
+    "n² + n + 1"
+   ],
+   "ok": 1,
+   "why": "Wzór skróconego mnożenia: a² + 2ab + b². Zgubione 2n to typowy błąd z lekcji."
+  },
+  {
+   "q": "lim (1/2)ⁿ = ?",
+   "a": [
+    "1/2",
+    "1",
+    "0"
+   ],
+   "ok": 2,
+   "why": "qⁿ → 0, gdy |q| < 1. Każde mnożenie przez 1/2 zmniejsza wyraz o połowę."
+  }
+ ],
+ "m7": [
+  {
+   "q": "Σ 1/n: wyrazy dążą do 0. Szereg jest:",
+   "a": [
+    "zbieżny",
+    "rozbieżny",
+    "zbieżny warunkowo"
+   ],
+   "ok": 1,
+   "why": "Szereg harmoniczny to pułapka: aₙ → 0 to tylko warunek konieczny, a ten szereg jest rozbieżny."
+  },
+  {
+   "q": "Σ n/(n + 1) — zbieżny?",
+   "a": [
+    "Rozbieżny, bo aₙ → 1 ≠ 0",
+    "Zbieżny, bo aₙ < 1",
+    "Zbieżny, bo d'Alembert daje g = 1"
+   ],
+   "ok": 0,
+   "why": "Wyrazy nie idą do 0, więc warunek konieczny pada i szereg jest rozbieżny. g = 1 niczego nie rozstrzyga."
+  },
+  {
+   "q": "Σ n/2ⁿ. Ile wynosi g z d'Alemberta?",
+   "a": [
+    "1",
+    "2",
+    "1/2"
+   ],
+   "ok": 2,
+   "why": "aₙ₊₁/aₙ = (n + 1)/(2n) → 1/2 < 1, więc szereg zbieżny."
+  },
+  {
+   "q": "D'Alembert dał g = 1. Wniosek?",
+   "a": [
+    "Kryterium nie rozstrzyga",
+    "Szereg zbieżny",
+    "Szereg rozbieżny"
+   ],
+   "ok": 0,
+   "why": "Przy g = 1 kryterium milczy i trzeba innego, np. Raabego."
+  },
+  {
+   "q": "Σ (n/(2n + 1))ⁿ — kryterium i wynik?",
+   "a": [
+    "d'Alembert: g = 2, rozbieżny",
+    "Cauchy: g = 1/2, zbieżny",
+    "Cauchy: g = 1, nie rozstrzyga"
+   ],
+   "ok": 1,
+   "why": "Całe wyrażenie do potęgi n, więc Cauchy: ⁿ√aₙ = n/(2n + 1) → 1/2 < 1."
+  },
+  {
+   "q": "Σ 2ⁿ/n². Ile wynosi g z d'Alemberta?",
+   "a": [
+    "1/2",
+    "1",
+    "2"
+   ],
+   "ok": 2,
+   "why": "aₙ₊₁/aₙ = 2n²/(n + 1)² → 2 > 1, więc szereg rozbieżny."
+  },
+  {
+   "q": "Σ 3ⁿ/n!. Ile wynosi aₙ₊₁/aₙ?",
+   "a": [
+    "3n",
+    "3/(n + 1)",
+    "3/n!"
+   ],
+   "ok": 1,
+   "why": "3ⁿ⁺¹ = 3 · 3ⁿ, (n + 1)! = (n + 1) · n!, po skróceniu 3/(n + 1) → 0 < 1, więc zbieżny."
+  }
+ ],
+ "m8": [
+  {
+   "q": "(5ˣ)′ = ?",
+   "a": [
+    "5x⁴",
+    "5ˣ · ln 5",
+    "x · 5ˣ⁻¹"
+   ],
+   "ok": 1,
+   "why": "To funkcja wykładnicza: (aˣ)′ = aˣ · ln a. 5x⁴ to pochodna x⁵, pomyłka z ćwiczeń 6.12."
+  },
+  {
+   "q": "f(x) = 3x² − 4x. f′(x) = ?",
+   "a": [
+    "6x − 4",
+    "3x − 4",
+    "6x² − 4"
+   ],
+   "ok": 0,
+   "why": "(xⁿ)′ = n·xⁿ⁻¹, stała przed funkcją zostaje: 3 · 2x − 4."
+  },
+  {
+   "q": "Styczna do y = x² w x₀ = 3:",
+   "a": [
+    "y = 6x + 9",
+    "y = 3x",
+    "y = 6x − 9"
+   ],
+   "ok": 2,
+   "why": "f(3) = 9, f′(3) = 6, więc y = 9 + 6(x − 3) = 6x − 9."
+  },
+  {
+   "q": "Co geometrycznie oznacza f′(x₀)?",
+   "a": [
+    "Wartość funkcji w x₀",
+    "Nachylenie stycznej w x₀",
+    "Pole pod wykresem do x₀"
+   ],
+   "ok": 1,
+   "why": "Pochodna to współczynnik kierunkowy stycznej w tym punkcie."
+  },
+  {
+   "q": "(√x)′ = ?",
+   "a": [
+    "2√x",
+    "1/√x",
+    "1/(2√x)"
+   ],
+   "ok": 2,
+   "why": "√x = x^(1/2), więc pochodna (1/2)x^(−1/2) = 1/(2√x)."
+  },
+  {
+   "q": "(1/x)′ = ?",
+   "a": [
+    "−1/x²",
+    "1/x²",
+    "ln x"
+   ],
+   "ok": 0,
+   "why": "1/x = x⁻¹, pochodna −1 · x⁻² = −1/x². ln x to odwrotna sytuacja: (ln x)′ = 1/x."
+  },
+  {
+   "q": "Czy funkcja ciągła zawsze ma pochodną?",
+   "a": [
+    "Tak, ciągłość wystarcza",
+    "Nie, np. |x| w zerze",
+    "Tak, jeśli jest określona na ℝ"
+   ],
+   "ok": 1,
+   "why": "Ciągłość jest warunkiem koniecznym, nie wystarczającym. |x| w zerze ma ostry dziubek i nie ma stycznej."
+  }
+ ],
+ "m9": [
+  {
+   "q": "(f·g)′ = ?",
+   "a": [
+    "f′·g′",
+    "f′g + fg′",
+    "f′g − fg′"
+   ],
+   "ok": 1,
+   "why": "Pochodna iloczynu to nie iloczyn pochodnych. Minus jest we wzorze na iloraz, nie na iloczyn."
+  },
+  {
+   "q": "(x² · cos x)′ = ?",
+   "a": [
+    "2x cos x − x² sin x",
+    "−2x sin x",
+    "2x cos x + x² sin x"
+   ],
+   "ok": 0,
+   "why": "f′g + fg′ = 2x · cos x + x² · (−sin x). −2x sin x to iloczyn pochodnych, typowy błąd."
+  },
+  {
+   "q": "Która funkcja jest zewnętrzna w (3x² + 1)³?",
+   "a": [
+    "x²",
+    "3x² + 1",
+    "Potęga trzecia"
+   ],
+   "ok": 2,
+   "why": "Przy podstawianiu liczby na końcu podnosisz do sześcianu, więc to warstwa zewnętrzna."
+  },
+  {
+   "q": "((3x² + 1)³)′ = ?",
+   "a": [
+    "3(3x² + 1)²",
+    "18x(3x² + 1)²",
+    "6x(3x² + 1)²"
+   ],
+   "ok": 1,
+   "why": "Zewnętrzna: 3(3x² + 1)², razy wewnętrzna 6x, razem 18x(3x² + 1)². Pierwsza opcja gubi pochodną wewnętrznej."
+  },
+  {
+   "q": "(e^(x²))′ = ?",
+   "a": [
+    "2x · e^(x²)",
+    "e^(x²)",
+    "x² · e^(x² − 1)"
+   ],
+   "ok": 0,
+   "why": "eᵘ zostaje eᵘ, ale trzeba dopisać pochodną wewnętrznej u = x², czyli 2x."
+  },
+  {
+   "q": "(sin x · ctg x)′ — najszybciej:",
+   "a": [
+    "cos x",
+    "−sin x",
+    "cos x · ctg x + 1/sin x"
+   ],
+   "ok": 1,
+   "why": "Najpierw uprość: sin x · ctg x = cos x, a (cos x)′ = −sin x."
+  },
+  {
+   "q": "((x² + 1)/(x − 1))′ — co jest w liczniku?",
+   "a": [
+    "(x² + 1) − 2x(x − 1)",
+    "2x(x − 1) − (x² + 1)",
+    "2x(x − 1) + (x² + 1)"
+   ],
+   "ok": 1,
+   "why": "(f′g − fg′)/g²: najpierw f′g = 2x(x − 1), potem minus fg′ = (x² + 1) · 1. Kolejność ma znaczenie."
+  },
+  {
+   "q": "(tg(x + x⁵))′ = ?",
+   "a": [
+    "1/cos²(x + x⁵)",
+    "(1 + 5x⁴)/cos²(x + x⁵)",
+    "(1 + 5x⁴)/cos²x"
+   ],
+   "ok": 1,
+   "why": "(tg u)′ = 1/cos²u, razy u′ = 1 + 5x⁴. W cosinusie zostaje nietknięty środek."
+  }
+ ]
+}

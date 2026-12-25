@@ -1,0 +1,682 @@
+{
+ "t1": [
+  {
+   "q": "Ile punktów maksymalnie na jednym slajdzie zalecał prowadzący?",
+   "a": [
+    "2–3",
+    "4–5",
+    "8–10",
+    "Bez limitu, byle czytelnie"
+   ],
+   "ok": 1,
+   "why": "Zasada prostoty: 1 slajd = 1 idea, najwyżej 4–5 punktów. Przy 8–10 dzielisz na dwa slajdy."
+  },
+  {
+   "q": "Jaki minimalny rozmiar tekstu głównego na slajdzie podał prowadzący?",
+   "a": [
+    "12 pkt",
+    "18 pkt",
+    "24 pkt",
+    "36 pkt"
+   ],
+   "ok": 2,
+   "why": "Tekst główny minimum 24 pkt, inaczej z końca sali nikt go nie przeczyta."
+  },
+  {
+   "q": "Ile fontów najwyżej w całej prezentacji?",
+   "a": [
+    "2 — nagłówki i treść",
+    "1, zawsze ten sam",
+    "3–4 dla urozmaicenia",
+    "Dowolnie, jeśli z jednego szablonu"
+   ],
+   "ok": 0,
+   "why": "Spójność: jeden szablon, 2–3 kolory i najwyżej 2 fonty — jeden do nagłówków, drugi do treści."
+  },
+  {
+   "q": "Jak sprawdzić czytelność slajdu przed wystąpieniem?",
+   "a": [
+    "Powiększyć go na laptopie",
+    "Obejrzeć z 3–4 m albo na rzutniku",
+    "Wydrukować w A4",
+    "Policzyć słowa"
+   ],
+   "ok": 1,
+   "why": "Test kontrastu i hierarchii: czy da się przeczytać z 3–4 metrów albo bezpośrednio na rzutniku."
+  },
+  {
+   "q": "Kiedy według prowadzącego używać animacji na slajdzie?",
+   "a": [
+    "Na każdym slajdzie, dla dynamiki",
+    "Nigdy",
+    "Tylko gdy ma konkretny cel",
+    "Tylko na slajdzie tytułowym"
+   ],
+   "ok": 2,
+   "why": "Animacja tylko wtedy, gdy ma cel — animacje „bo są” wyglądają niepoważnie."
+  },
+  {
+   "q": "Masz slajd z listą „fundamenty, ściany, dach, wykończenie”. Co radził prowadzący?",
+   "a": [
+    "Dopisać do każdego punktu opis",
+    "Pogrubić słowa kluczowe",
+    "Zamienić listę na 4 zdjęcia etapów",
+    "Dodać animację wjazdu punktów"
+   ],
+   "ok": 2,
+   "why": "Zasada „obraz zamiast tekstu”: cztery zdjęcia etapów mówią więcej niż lista słów."
+  }
+ ],
+ "t2": [
+  {
+   "q": "Którą wadę PowerPointa wymienił prowadzący?",
+   "a": [
+    "Wymaga stałego internetu",
+    "Wymaga licencji pakietu Office",
+    "W darmowej wersji prezentacja jest publiczna",
+    "Nie ma szablonów"
+   ],
+   "ok": 1,
+   "why": "PowerPoint wymaga licencji (Office) i kusi przeładowaniem tekstem. Internetu wymagają Prezi i Canva."
+  },
+  {
+   "q": "Jaki warunek ma darmowa wersja Prezi?",
+   "a": [
+    "Najwyżej 10 slajdów",
+    "Znak wodny na każdym slajdzie",
+    "Prezentacja musi być publiczna",
+    "Działa tylko offline"
+   ],
+   "ok": 2,
+   "why": "W darmowym Prezi prezentacja jest publiczna — dlatego nie wrzucasz tam poufnego projektu klienta."
+  },
+  {
+   "q": "Do jakiego formatu Canva eksportuje prezentację dla PowerPointa?",
+   "a": [
+    "PPTX",
+    "PRZ",
+    "ODT",
+    "KEY"
+   ],
+   "ok": 0,
+   "why": "Canva → Udostępnij → Pobierz → PowerPoint (PPTX); część efektów może się uprościć."
+  },
+  {
+   "q": "Czym wyróżnia się Prezi?",
+   "a": [
+    "Najlepszymi animacjami przejść",
+    "Jedną wielką mapą z przybliżaniem (zoom)",
+    "Pracą bez internetu",
+    "Eksportem do Worda"
+   ],
+   "ok": 1,
+   "why": "Prezi to jedna „mapa”, po której kamera najeżdża i przybliża — styl opowiadający, do storytellingu."
+  },
+  {
+   "q": "Prezentujesz inwestorowi w jego biurze, bez pewnego Wi-Fi. Co wybierasz?",
+   "a": [
+    "Prezi w darmowej wersji",
+    "Canvę otwartą w przeglądarce",
+    "PowerPoint albo Canvę wyeksportowaną do PPTX",
+    "Dowolne, byle ładne"
+   ],
+   "ok": 2,
+   "why": "Prezi i Canva wymagają internetu, a sytuacja jest biznesowa — plik lokalny w PowerPoincie."
+  },
+  {
+   "q": "Do czego prowadzący polecał Canvę?",
+   "a": [
+    "Do raportów i biznesu",
+    "Do mediów społecznościowych i szybkich materiałów",
+    "Do konferencji ze storytellingiem",
+    "Do prezentacji bez internetu"
+   ],
+   "ok": 1,
+   "why": "Canva: drag and drop, mnóstwo szablonów — do social mediów i szybkich, ładnych materiałów. Słabsze animacje, wymaga internetu."
+  }
+ ],
+ "t3": [
+  {
+   "q": "Jakie tempo mówienia podał prowadzący?",
+   "a": [
+    "60–80 słów/min",
+    "120–150 słów/min",
+    "180–200 słów/min",
+    "250 słów/min"
+   ],
+   "ok": 1,
+   "why": "Ok. 120–150 słów na minutę, z pauzą po kluczowym punkcie i wolniej na szczegółach."
+  },
+  {
+   "q": "Które pytanie do sali prowadzący uznał za złe?",
+   "a": [
+    "„Co o tym myślicie?”",
+    "„Kto już to widział?”",
+    "„Czy wszyscy rozumieją?”",
+    "„Kto ma z tym doświadczenie?”"
+   ],
+   "ok": 2,
+   "why": "Na „czy wszyscy rozumieją?” każdy odpowie „tak” — lepsze są pytania otwarte."
+  },
+  {
+   "q": "Masz 90 minut na sali. Ile planujesz mówić?",
+   "a": [
+    "Ok. 70 minut",
+    "90 minut",
+    "100 minut z pytaniami",
+    "45 minut"
+   ],
+   "ok": 0,
+   "why": "„Masz 90 minut — planuj 70”: zapas na pytania, poślizg i sprzęt."
+  },
+  {
+   "q": "Ile razy przećwiczyć wystąpienie przed prezentacją?",
+   "a": [
+    "Wcale, ważna jest spontaniczność",
+    "Raz, w myślach",
+    "2–3 razy na głos",
+    "10 razy z kartki"
+   ],
+   "ok": 2,
+   "why": "Prowadzący: przećwicz 2–3 razy na głos, najlepiej ze stoperem — bez próby kończysz w połowie materiału."
+  },
+  {
+   "q": "Jaką strukturę wystąpienia polecał prowadzący?",
+   "a": [
+    "Wstęp — rozwinięcie — podsumowanie",
+    "Same pytania do sali",
+    "Od razu wnioski, bez wstępu",
+    "Czytanie kolejnych slajdów"
+   ],
+   "ok": 0,
+   "why": "Klasyka: wstęp, rozwinięcie, podsumowanie; trzymasz się punktów, nie czytasz slajdów."
+  },
+  {
+   "q": "Prezentujesz projekt inwestorowi, a nie kolegom. Co się zmienia?",
+   "a": [
+    "Nic, treść jest ta sama",
+    "Sposób prezentacji dopasowany do odbiorcy",
+    "Tylko kolory slajdów",
+    "Długość — zawsze dwa razy dłużej"
+   ],
+   "ok": 1,
+   "why": "Pierwszy krok przygotowania to poznać odbiorców — inwestorowi pokazujesz inaczej niż kolegom ze studiów."
+  }
+ ],
+ "t4": [
+  {
+   "q": "Czym jest dezinformacja?",
+   "a": [
+    "Nieświadomym powieleniem błędu",
+    "Celowym szerzeniem fałszu",
+    "Każdym filmem zrobionym przez AI",
+    "Hejtem w komentarzach"
+   ],
+   "ok": 1,
+   "why": "Misinformacja to fałsz szerzony nieświadomie, dezinformacja — celowo."
+  },
+  {
+   "q": "Jak przekazać hasło do zaszyfrowanego pliku wysłanego mailem?",
+   "a": [
+    "W tym samym mailu",
+    "W drugim mailu chwilę później",
+    "Na Messengerze",
+    "Innym kanałem — SMS-em lub telefonicznie"
+   ],
+   "ok": 3,
+   "why": "Zasada dwóch kanałów: mało prawdopodobne, że ktoś przejmie naraz skrzynkę i SMS-y."
+  },
+  {
+   "q": "Co oznacza tekst pisany Caps Lockiem?",
+   "a": [
+    "Krzyk",
+    "Pośpiech",
+    "Oficjalny ton",
+    "Ważną informację"
+   ],
+   "ok": 0,
+   "why": "Netykieta: Caps Lock w sieci to krzyk, także w mailu do klienta."
+  },
+  {
+   "q": "W jakim czasie odpowiadać na maila służbowego?",
+   "a": [
+    "Od razu, w 15 minut",
+    "W ciągu 24 godzin",
+    "Do tygodnia",
+    "Tylko gdy sprawa jest pilna"
+   ],
+   "ok": 1,
+   "why": "Mail służbowy — odpowiedź w ciągu 24 h; komunikatory (Slack, Teams) — w kilka godzin."
+  },
+  {
+   "q": "Który serwis służy do weryfikacji informacji?",
+   "a": [
+    "Unsplash",
+    "Pixabay",
+    "Snopes",
+    "Prezi"
+   ],
+   "ok": 2,
+   "why": "Na zajęciach: Google Fact Check Tool, Snopes i PolitiFact. Unsplash i Pixabay to banki zdjęć."
+  },
+  {
+   "q": "Na grupie roku ktoś wrzuca sensację „naukowcy odkryli…”. Pierwszy krok?",
+   "a": [
+    "Udostępnić, skoro wszyscy już wiedzą",
+    "Zapytać: jacy naukowcy, z jakiej publikacji?",
+    "Dać lajka, ale nie udostępniać",
+    "Zgłosić na policję"
+   ],
+   "ok": 1,
+   "why": "Weryfikacja: najpierw źródło, potem drugie potwierdzenie (BBC, Reuters, Nature). Bez potwierdzenia nie udostępniasz."
+  }
+ ],
+ "t5": [
+  {
+   "q": "Kiedy powstaje prawo autorskie do artykułu?",
+   "a": [
+    "Po rejestracji",
+    "Po publikacji w internecie",
+    "Po oznaczeniu znakiem ©",
+    "Automatycznie, w chwili stworzenia"
+   ],
+   "ok": 3,
+   "why": "Ochrona powstaje automatycznie, bez rejestracji i bez znaczka © — prowadzący: „bardzo ważna kwestia”."
+  },
+  {
+   "q": "Jak długo trwają autorskie prawa majątkowe w Polsce i UE?",
+   "a": [
+    "Życie autora + 70 lat",
+    "50 lat od powstania",
+    "70 lat od publikacji",
+    "Do śmierci autora"
+   ],
+   "ok": 0,
+   "why": "Całe życie autora i 70 lat po śmierci (art. 36 ustawy o prawie autorskim)."
+  },
+  {
+   "q": "Autor zmarł w 1925 r. Do kiedy chronione są jego utwory?",
+   "a": [
+    "Do 1975",
+    "Do 1995",
+    "Do 2025",
+    "Bezterminowo"
+   ],
+   "ok": 1,
+   "why": "Przykład Żeromskiego: 1925 + 70 = 1995 (termin liczy się w pełnych latach po roku śmierci, więc do końca 1995)."
+  },
+  {
+   "q": "Licencja niekomercyjna pozwala:",
+   "a": [
+    "Użyć zdjęcia na stronie firmy",
+    "Sprzedawać utwór",
+    "Użyć utworu prywatnie",
+    "Podpisać się jako autor"
+   ],
+   "ok": 2,
+   "why": "Niekomercyjna = tylko prywatnie; na stronie firmy już nie."
+  },
+  {
+   "q": "Czego nie wolno robić ze zdjęciami z Unsplash?",
+   "a": [
+    "Używać ich komercyjnie",
+    "Pobierać ich za darmo",
+    "Używać na stronie firmy",
+    "Sprzedawać ich ani wrzucać na podobny portal"
+   ],
+   "ok": 3,
+   "why": "Unsplash pozwala na darmowe użycie, także komercyjne — zakazana jest sprzedaż zdjęć i wrzucanie ich do podobnego serwisu."
+  },
+  {
+   "q": "Wklejasz do pracy akapit z cudzego artykułu bez podania źródła. To:",
+   "a": [
+    "Plagiat",
+    "Cytat",
+    "Parafraza",
+    "Użycie na licencji CC0"
+   ],
+   "ok": 0,
+   "why": "Cudzy tekst bez źródła to plagiat — prowadzący: 0 pkt za pracę i dalsze konsekwencje."
+  }
+ ],
+ "t6": [
+  {
+   "q": "Jaką minimalną długość hasła prowadzący nazwał standardem?",
+   "a": [
+    "6 znaków",
+    "8 znaków",
+    "12 znaków",
+    "20 znaków"
+   ],
+   "ok": 2,
+   "why": "Standard to minimum 12 znaków; NIST zaleca 15, a najważniejsza jest losowość."
+  },
+  {
+   "q": "Metoda łamania hasła sprawdzająca wszystkie kombinacje po kolei to:",
+   "a": [
+    "Metoda słownikowa",
+    "Brute force",
+    "Phishing",
+    "Smishing"
+   ],
+   "ok": 1,
+   "why": "Brute force to wszystkie kombinacje; metoda słownikowa to słowa ze słownika z dopiskami (drukarka01, drukarka02)."
+  },
+  {
+   "q": "Hasła drukarka01, drukarka02 łatwo złamać metodą:",
+   "a": [
+    "Słownikową",
+    "Smishingu",
+    "Vishingu",
+    "Ransomware"
+   ],
+   "ok": 0,
+   "why": "Metoda słownikowa bierze słowo ze słownika i dokleja typowe dopiski — takie hasło pada szybko."
+  },
+  {
+   "q": "Przychodzi powiadomienie o logowaniu, którego sam nie zaczynałeś. Co robisz?",
+   "a": [
+    "Zatwierdzasz, żeby nie blokować konta",
+    "Odrzucasz — zatwierdzasz tylko własne logowanie",
+    "Zatwierdzasz i zmieniasz hasło jutro",
+    "Ignorujesz, samo wygaśnie i nic się nie dzieje"
+   ],
+   "ok": 1,
+   "why": "Powiadomienie 2FA zatwierdzasz tylko przy własnym logowaniu; obce oznacza, że ktoś zna Twoje hasło."
+  },
+  {
+   "q": "Jaki skrót od razu blokuje ekran w Windows?",
+   "a": [
+    "Ctrl+Alt+Del",
+    "Alt+F4",
+    "Win+L",
+    "Ctrl+Shift+Delete"
+   ],
+   "ok": 2,
+   "why": "Win+L blokuje od razu; do tego automatyczna blokada po ok. 5 minutach. Ctrl+Shift+Delete czyści dane przeglądarki."
+  },
+  {
+   "q": "Po co kody zapasowe przy 2FA?",
+   "a": [
+    "Żeby nie wpisywać hasła",
+    "Żeby przyspieszyć logowanie",
+    "Żeby wejść na konto po utracie telefonu",
+    "Żeby udostępnić konto rodzinie"
+   ],
+   "ok": 2,
+   "why": "2FA bez kodów zapasowych to ryzyko: zgubisz telefon i zostajesz bez konta. Kody drukujesz albo trzymasz w sejfie."
+  }
+ ],
+ "t7": [
+  {
+   "q": "Co gwarantuje kłódka HTTPS przy adresie strony?",
+   "a": [
+    "Że strona należy do prawdziwej firmy",
+    "Szyfrowanie połączenia przeglądarka–serwer",
+    "Brak wirusów na stronie",
+    "Anonimowość użytkownika"
+   ],
+   "ok": 1,
+   "why": "Kłódka to zaklejona koperta — szyfruje połączenie, ale nie potwierdza, że strona jest prawdziwa. Fałszywa też ją ma."
+  },
+  {
+   "q": "Czym jest smishing?",
+   "a": [
+    "Phishingiem przez SMS",
+    "Wyłudzeniem przez telefon",
+    "Fałszywym kodem QR",
+    "Podszywaniem się pod rówieśnika dziecka"
+   ],
+   "ok": 0,
+   "why": "Smishing = SMS, vishing = rozmowa telefoniczna."
+  },
+  {
+   "q": "Dzwoni „pracownik banku” i zna Twój PESEL. Co robisz?",
+   "a": [
+    "Potwierdzasz dane, skoro je zna",
+    "Instalujesz program, o który prosi",
+    "Podajesz kod BLIK",
+    "Rozłączasz się i dzwonisz sam na numer z aplikacji banku"
+   ],
+   "ok": 3,
+   "why": "Znajomość PESEL-u niczego nie dowodzi — dane służą do uwiarygodnienia. Oddzwaniasz sam na znany numer."
+  },
+  {
+   "q": "Na co patrzysz najpierw w podejrzanym mailu?",
+   "a": [
+    "Na logo firmy",
+    "Na pełny adres nadawcy i domenę",
+    "Na podpis",
+    "Na godzinę wysłania"
+   ],
+   "ok": 1,
+   "why": "Nazwa wyświetlana i logo mogą kłamać; sprawdzasz pełny adres, domenę i adres odpowiedzi."
+  },
+  {
+   "q": "Skąd otwierać stronę banku?",
+   "a": [
+    "Z linku w SMS-ie od banku",
+    "Z linku w mailu",
+    "Z zakładki albo wpisując adres samemu",
+    "Z kodu QR na ulotce"
+   ],
+   "ok": 2,
+   "why": "Stronę banku czy poczty otwierasz sam — z zakładki albo wpisując adres, nigdy z linku."
+  },
+  {
+   "q": "Grooming to:",
+   "a": [
+    "Dorosły podszywający się pod rówieśnika dziecka",
+    "Mail „dopłać do paczki”",
+    "Hejt w komentarzach",
+    "Fałszywy mandat z kodem QR"
+   ],
+   "ok": 0,
+   "why": "Grooming — dorosły udaje rówieśnika, żeby zdobyć zaufanie dziecka."
+  }
+ ],
+ "t8": [
+  {
+   "q": "Który malware szyfruje dane i żąda okupu?",
+   "a": [
+    "Spyware",
+    "Keylogger",
+    "Ransomware",
+    "Adware"
+   ],
+   "ok": 2,
+   "why": "Ransomware szyfruje i żąda okupu — a zapłata nie gwarantuje odszyfrowania."
+  },
+  {
+   "q": "Keylogger najczęściej trafia na komputer:",
+   "a": [
+    "Z aktualizacją systemu",
+    "Z pirackim oprogramowaniem",
+    "Przez połączenie HTTPS",
+    "Z kopii zapasowej"
+   ],
+   "ok": 1,
+   "why": "Keylogger przechwytuje wpisywane znaki i jest częstym dodatkiem do pirackich programów."
+  },
+  {
+   "q": "Uruchomiłeś podejrzany program. Co robisz najpierw?",
+   "a": [
+    "Odłączasz komputer od sieci",
+    "Zmieniasz hasła na tym komputerze",
+    "Czekasz, czy coś się stanie",
+    "Formatujesz dysk"
+   ],
+   "ok": 0,
+   "why": "Najpierw odcinasz sieć, żeby program nie wysyłał danych; potem IT, czas i nazwa pliku. Hasła zmieniasz z innego urządzenia."
+  },
+  {
+   "q": "Na jaki numer przekazujesz podejrzane SMS-y do CERT Polska?",
+   "a": [
+    "112",
+    "997",
+    "8080",
+    "7726"
+   ],
+   "ok": 2,
+   "why": "SMS-y przekazujesz na 8080, podejrzane strony zgłaszasz przez incydent.cert.pl."
+  },
+  {
+   "q": "Po co próbne odtworzenie kopii zapasowej?",
+   "a": [
+    "Żeby przyspieszyć komputer",
+    "Żeby sprawdzić, że kopia naprawdę działa",
+    "Żeby usunąć wirusy",
+    "Bo wymaga tego RODO"
+   ],
+   "ok": 1,
+   "why": "Kopia, której nie da się odtworzyć, nie istnieje — dlatego robisz próbne odtworzenie."
+  },
+  {
+   "q": "Dlaczego nie zmieniasz haseł na zainfekowanym komputerze?",
+   "a": [
+    "Bo zmiana haseł nic nie daje",
+    "Bo keylogger przechwyci nowe hasła",
+    "Bo antywirus zablokuje zmianę",
+    "Bo hasła zmienia się tylko w banku"
+   ],
+   "ok": 1,
+   "why": "Keylogger zapisuje każdy wpisany znak, więc nowe hasła ustawiasz z innego, czystego urządzenia."
+  }
+ ],
+ "t9": [
+  {
+   "q": "Czy numer albumu studenta jest daną osobową?",
+   "a": [
+    "Nie, to tylko numer",
+    "Tak — pozwala zidentyfikować studenta",
+    "Tylko razem z imieniem",
+    "Tylko w wersji papierowej"
+   ],
+   "ok": 1,
+   "why": "Dane osobowe to informacje o osobie zidentyfikowanej lub możliwej do zidentyfikowania — także nr albumu, imienny e-mail, wizerunek."
+  },
+  {
+   "q": "Minimalizacja danych oznacza:",
+   "a": [
+    "Zbieranie tylko danych potrzebnych do celu",
+    "Zbieranie jak najwięcej na zapas",
+    "Szyfrowanie wszystkich danych",
+    "Usuwanie danych po roku"
+   ],
+   "ok": 0,
+   "why": "Minimalizacja: tylko to, co potrzebne do celu. PESEL w formularzu do wyceny remontu jest zbędny."
+  },
+  {
+   "q": "Które prawo z RODO pozwala przenieść pliki z Google Drive do Dropboxa?",
+   "a": [
+    "Prawo dostępu",
+    "Prawo do usunięcia",
+    "Prawo do przenoszenia danych",
+    "Prawo do sprostowania"
+   ],
+   "ok": 2,
+   "why": "Prawo do przenoszenia danych — eksport od jednego dostawcy do drugiego."
+  },
+  {
+   "q": "Co robi tryb incognito?",
+   "a": [
+    "Ukrywa Cię całkowicie w internecie",
+    "Nie zapisuje historii na Twoim komputerze",
+    "Szyfruje połączenie",
+    "Ukrywa Cię przed pracodawcą"
+   ],
+   "ok": 1,
+   "why": "Incognito nie zapisuje lokalnej historii — i nic więcej; nie daje anonimowości wobec stron ani pracodawcy."
+  },
+  {
+   "q": "Gdzie składasz skargę na naruszenie ochrony danych?",
+   "a": [
+    "Do UODO",
+    "Do IOD w firmie",
+    "Do CERT Polska",
+    "Do Rzecznika Praw Obywatelskich"
+   ],
+   "ok": 0,
+   "why": "Skargi — do UODO; pytania do firmy — do administratora danych albo IOD (inspektora w firmie)."
+  },
+  {
+   "q": "Wysyłasz jednego maila do 40 klientów. Gdzie wpisujesz ich adresy?",
+   "a": [
+    "W polu „Do”",
+    "W polu „DW”",
+    "W polu „UDW”",
+    "W treści maila"
+   ],
+   "ok": 2,
+   "why": "UDW ukrywa adresy przed pozostałymi odbiorcami; w „Do” i „DW” każdy widzi cudze adresy."
+  }
+ ],
+ "t10": [
+  {
+   "q": "Który komputer pokonał Kasparowa w 1997 r.?",
+   "a": [
+    "AlexNet",
+    "Deep Blue",
+    "Watson",
+    "Transformer"
+   ],
+   "ok": 1,
+   "why": "Deep Blue, 1997 — szachy to jasne reguły i mały świat. AlexNet to 2012, Transformer 2017."
+  },
+  {
+   "q": "Co w 2017 r. przyniósł Transformer?",
+   "a": [
+    "Publiczny ChatGPT",
+    "Pierwszy program szachowy",
+    "Mechanizm uwagi",
+    "Rozpoznawanie kotów bez treningu"
+   ],
+   "ok": 2,
+   "why": "Transformer (2017) z mechanizmem uwagi — model ocenia, które fragmenty wejścia są ważne. ChatGPT publicznie: 2022."
+  },
+  {
+   "q": "Dlaczego odpowiedzi modelu językowego brzmią przekonująco, nawet gdy są błędne?",
+   "a": [
+    "Bo model sprawdza fakty w sieci",
+    "Bo dobiera kolejne fragmenty tekstu według wzorców",
+    "Bo ma dostęp do bazy prawdziwych odpowiedzi",
+    "Bo zawsze cytuje źródła"
+   ],
+   "ok": 1,
+   "why": "Model dobiera tekst, który pasuje, a nie który jest prawdziwy — dlatego fakty sprawdzasz sam."
+  },
+  {
+   "q": "Czym Perplexity różni się od zwykłego czatu według prowadzącego?",
+   "a": [
+    "Działa bez internetu",
+    "Generuje tylko obrazy",
+    "Łączy AI z wyszukiwarką i podaje źródła",
+    "Pracuje tylko na Twoich PDF-ach"
+   ],
+   "ok": 2,
+   "why": "Perplexity = AI + wyszukiwarka ze źródłami. Na własnych plikach pracuje NotebookLM."
+  },
+  {
+   "q": "Do czego służy NotebookLM?",
+   "a": [
+    "Do pytań o własne źródła, np. PDF podręcznika",
+    "Do wyszukiwania newsów w sieci",
+    "Do generowania muzyki",
+    "Do edycji zdjęć"
+   ],
+   "ok": 0,
+   "why": "Wrzucasz własne źródła i pytasz o nie; dostajesz odpowiedzi z odnośnikami, fiszki, mapy myśli i podsumowania."
+  },
+  {
+   "q": "Filtr spamu nauczył się, że „wygrać” to podejrzane słowo. Co może się stać?",
+   "a": [
+    "Nic — filtr się nie myli",
+    "Prawdziwe zaproszenie z tym słowem trafi do spamu",
+    "Filtr zacznie przepuszczać cały spam",
+    "Skrzynka przestanie działać"
+   ],
+   "ok": 1,
+   "why": "Model dopasowany do przykładów może błędnie rozpoznać — prawdziwy mail ze słowem „wygrać” trafia do spamu."
+  }
+ ]
+}

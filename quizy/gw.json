@@ -1,0 +1,626 @@
+{
+ "r1": [
+  {
+   "q": "Co mówi odległość bisa A″ od osi x₁₂?",
+   "a": [
+    "Głębokość punktu A, czyli odległość od ściany π₂",
+    "Wysokość punktu A nad podłogą π₁",
+    "Odległość prima A′ od bisa A″"
+   ],
+   "ok": 1,
+   "why": "Bis to widok z przodu, więc nad osią odkładasz wysokość. Głębokość czytasz z prima."
+  },
+  {
+   "q": "Jak leżą względem siebie A′ i A″ na arkuszu?",
+   "a": [
+    "Na prostej równoległej do x₁₂",
+    "Symetrycznie względem osi x₁₂",
+    "Na jednej odnoszącej prostopadłej do x₁₂",
+    "Dowolnie, byle bis nad osią, a prim pod"
+   ],
+   "ok": 2,
+   "why": "Oba rzuty tego samego punktu łączy odnosząca prostopadła do osi. Bez tego prim i bis do siebie nie pasują."
+  },
+  {
+   "q": "Punkt wisi wysoko nad podłogą, tuż przy ścianie. Gdzie są rzuty?",
+   "a": [
+    "Bis tuż nad osią, prim daleko pod osią",
+    "Oba rzuty daleko od osi",
+    "Bis daleko nad osią, prim tuż pod osią",
+    "Oba rzuty tuż przy osi"
+   ],
+   "ok": 2,
+   "why": "Wysoko = bis daleko od osi. Blisko ściany = mała głębokość, więc prim prawie na osi."
+  },
+  {
+   "q": "Skąd odczytasz, jak blisko ciebie (daleko od ściany) jest punkt?",
+   "a": [
+    "Z odległości prima od osi x₁₂",
+    "Z odległości bisa od osi x₁₂",
+    "Z długości odnoszącej między A′ a A″"
+   ],
+   "ok": 0,
+   "why": "Głębokość, czyli odległość od π₂, to odległość prima pod osią. Długość odnoszącej to suma wysokości i głębokości, nic z niej nie wyczytasz."
+  },
+  {
+   "q": "Punkt leży na podłodze π₁. Gdzie jest jego bis?",
+   "a": [
+    "Pod osią, w tym samym miejscu co prim",
+    "Na osi x₁₂",
+    "Nad osią, tak wysoko, jak głęboko leży prim"
+   ],
+   "ok": 1,
+   "why": "Wysokość punktu na podłodze to zero, a bis nad osią pokazuje właśnie wysokość. Zero nad osią to sama oś."
+  },
+  {
+   "q": "Na którym rzucie pokazujesz rozwiązanie zadania?",
+   "a": [
+    "Na obu: na primie i na bisie",
+    "Na tym, na którym lepiej widać",
+    "Tylko na π₂, bo to widok z przodu"
+   ],
+   "ok": 0,
+   "why": "Jeden rzut nie wyznacza punktu w przestrzeni. Wynik zawsze pokazujesz na obu rzutach, z opisanymi primami i bisami."
+  }
+ ],
+ "r2": [
+  {
+   "q": "Płaszczyzna pionowo rzutująca jest prostopadła do…",
+   "a": [
+    "π₁ i jest kreską na primie",
+    "π₂ i jest kreską na primie",
+    "π₂ i jest kreską na bisie",
+    "π₁ i jest kreską na bisie"
+   ],
+   "ok": 2,
+   "why": "Pionowo rzutująca wbija się prostopadle w ścianę π₂, więc patrząc z przodu widzisz ją jako kreskę."
+  },
+  {
+   "q": "Jak zapisujesz na arkuszu płaszczyznę pionowo rzutującą przez l?",
+   "a": [
+    "α′ = l′",
+    "α″ ⊥ l″",
+    "Opisujesz metodę słowami pod rysunkiem",
+    "α″ = l″"
+   ],
+   "ok": 3,
+   "why": "Ta płaszczyzna na bisie pokrywa się z l″, więc tylko ją opisujesz: α″ = l″. Słownego opisu metody nie trzeba."
+  },
+  {
+   "q": "Punkt X leży w płaszczyźnie pionowo rzutującej α. Co na pewno wiesz?",
+   "a": [
+    "X′ leży na prostej l′",
+    "X″ leży na kresce α″",
+    "X′ i X″ leżą na tej samej kresce"
+   ],
+   "ok": 1,
+   "why": "Wszystko, co leży w płaszczyźnie pionowo rzutującej, ma bis na jej kresce. O primie nic to nie mówi."
+  },
+  {
+   "q": "Płaszczyzna poziomo rzutująca β poprowadzona przez prostą l to…",
+   "a": [
+    "β″ = l″ — kreska na π₂",
+    "płaszczyzna równoległa do π₁ przez l",
+    "β′ = l′ — kreska na π₁"
+   ],
+   "ok": 2,
+   "why": "Poziomo rzutująca to nie pozioma: stoi pionowo jak ściana działowa, prostopadle do π₁, więc z góry jest kreską l′."
+  },
+  {
+   "q": "Jakie są ściany boczne graniastosłupa prostego stojącego na π₁?",
+   "a": [
+    "Pionowo rzutujące: na bisie są kreskami",
+    "Poziomo rzutujące: z góry to boki podstawy",
+    "Ogólnego położenia: trzeba je ciąć płaszczyzną"
+   ],
+   "ok": 1,
+   "why": "Ściany są pionowe, czyli prostopadłe do π₁. Z góry każda jest kreską, czyli bokiem podstawy."
+  },
+  {
+   "q": "Po co w ogóle płaszczyzna rzutująca w zadaniach?",
+   "a": [
+    "Pokazuje rzeczywistą długość prostej",
+    "Zastępuje odnoszące między rzutami",
+    "Jest kreską, więc łatwo znaleźć jej punkty wspólne z figurą"
+   ],
+   "ok": 2,
+   "why": "Płaszczyzna, którą widać jako kreskę, od ręki daje miejsca, gdzie tnie boki figury. To punkt wyjścia do przebić."
+  }
+ ],
+ "r3": [
+  {
+   "q": "l′ przecina bok A′B′ na rysunku. Czy to punkt przebicia?",
+   "a": [
+    "Tak, wystarczy odnieść go w górę na l″",
+    "Tak, przecięcie na primie zawsze jest przebiciem",
+    "Nie: w przestrzeni prosta i bok zwykle się mijają"
+   ],
+   "ok": 2,
+   "why": "Przecięcie na jednym rzucie to pozór. Uczciwe przecięcie dostajesz dopiero w jednej płaszczyźnie, dlatego prowadzisz α przez l."
+  },
+  {
+   "q": "Masz α″ = l″. Co robisz w następnym kroku?",
+   "a": [
+    "Zaznaczasz 1″, 2″ tam, gdzie α″ tnie boki figury",
+    "Zaznaczasz P″ tam, gdzie l″ tnie bok figury",
+    "Rysujesz m″ równolegle do l″"
+   ],
+   "ok": 0,
+   "why": "Kreska α″ przecina brzeg figury w dwóch punktach. To z nich zbudujesz prostą m, wzdłuż której α tnie figurę."
+  },
+  {
+   "q": "1″ leży na boku A″D″. Gdzie szukasz 1′?",
+   "a": [
+    "Na l′, na odnoszącej z 1″",
+    "Na pierwszym boku, który przetnie odnosząca",
+    "Na A′D′, na odnoszącej z 1″"
+   ],
+   "ok": 2,
+   "why": "Punkt leży na boku AD, więc na primie też musi być na A′D′. Odnosząca dokładnie prostopadła do osi, nic na oko."
+  },
+  {
+   "q": "Czym jest prosta m = 12?",
+   "a": [
+    "Krawędzią przecięcia α z płaszczyzną figury",
+    "Rzutem prostej l na figurę",
+    "Prostą prostopadłą do l w punkcie P"
+   ],
+   "ok": 0,
+   "why": "m leży i w figurze, i w α. Prosta l też leży w α, więc m i l naprawdę się przecinają, w punkcie P."
+  },
+  {
+   "q": "P′ = m′ ∩ l′ wypadł poza figurą. Co robisz?",
+   "a": [
+    "Bierzesz najbliższy wierzchołek figury jako P",
+    "Zmieniasz płaszczyznę na β′ = l′, aż P wejdzie",
+    "Piszesz na arkuszu: brak punktu przebicia"
+   ],
+   "ok": 2,
+   "why": "Prosta przebija płaszczyznę figury, ale nie samą figurę. Trzeba to napisać, puste pole kosztuje punkty."
+  },
+  {
+   "q": "Na π₂ 1″ ≡ 3″ (1 na boku, 3 na l), a 1′ jest dalej od osi niż 3′. Co widać?",
+   "a": [
+    "Prostą; bok jest tam przerywany",
+    "Nic nie wiadomo bez trzeciego rzutu",
+    "Bok; l″ jest tam przerywana"
+   ],
+   "ok": 2,
+   "why": "Dalej od osi na primie znaczy bliżej ciebie. Bok jest z przodu i zasłania prostą."
+  },
+  {
+   "q": "Robisz kontrolę płaszczyzną β′ = l′ zamiast α″ = l″. Co powinno wyjść?",
+   "a": [
+    "Ten sam punkt P (albo ten sam brak przebicia)",
+    "Inny punkt, bo zmieniła się płaszczyzna",
+    "Punkt symetryczny względem x₁₂"
+   ],
+   "ok": 0,
+   "why": "Punkt przebicia nie zależy od wybranej płaszczyzny pomocniczej. Druga droga to kontrola, wynik musi się zgadzać."
+  }
+ ],
+ "r4": [
+  {
+   "q": "Czym jest przekrój w zadaniu przebicia bryły prostą?",
+   "a": [
+    "Rzutem bryły na płaszczyznę α",
+    "Wielokątem, wzdłuż którego α″ = l″ tnie bryłę",
+    "Podstawą bryły przesuniętą do wysokości l"
+   ],
+   "ok": 1,
+   "why": "Płaszczyzna przez l tnie bryłę wzdłuż wielokąta. Przekrój i prosta leżą w α, więc da się je uczciwie przeciąć."
+  },
+  {
+   "q": "Ile najwyżej punktów przebicia ma prosta z bryłą wypukłą?",
+   "a": [
+    "Jeden",
+    "Tyle, ile ścian bocznych",
+    "Dwa",
+    "Cztery"
+   ],
+   "ok": 2,
+   "why": "Prosta wchodzi do bryły wypukłej raz i raz wychodzi: P i Q. Może też nie przebić wcale albo tylko dotknąć."
+  },
+  {
+   "q": "Gdzie są P′ i Q′?",
+   "a": [
+    "Tam, gdzie l′ wchodzi do przekroju i z niego wychodzi",
+    "Tam, gdzie l′ przecina krawędzie podstawy",
+    "Tam, gdzie α″ przecina krawędzie boczne"
+   ],
+   "ok": 0,
+   "why": "Na α″ znajdujesz tylko wierzchołki przekroju. Przebicia to miejsca, gdzie l′ przechodzi przez brzeg przekroju na primie."
+  },
+  {
+   "q": "Jak rysujesz odcinek PQ prostej?",
+   "a": [
+    "Ciągłą, bo to wynik zadania",
+    "Przerywaną na obu rzutach",
+    "Przerywaną tylko na π₂"
+   ],
+   "ok": 1,
+   "why": "PQ biegnie w środku bryły, więc z żadnej strony go nie widać."
+  },
+  {
+   "q": "Przekrój 1′2′3′ wyszedł krzywy, nie pasuje do bryły. Najczęstsza przyczyna?",
+   "a": [
+    "Punkt odniesiony na złą krawędź na primie",
+    "Za krótko narysowana prosta l",
+    "Płaszczyzna α″ = l″ zamiast β′ = l′"
+   ],
+   "ok": 0,
+   "why": "1″ leży na A″W″, więc 1′ musi trafić na A′W′. Pomyłka krawędzi psuje cały przekrój."
+  },
+  {
+   "q": "Ostrosłup czworokątny ABCDW. Jaki może być przekrój płaszczyzną α?",
+   "a": [
+    "Czworokąt, gdy α tnie cztery krawędzie boczne",
+    "Zawsze trójkąt, bo α tnie trzy krawędzie",
+    "Zawsze podstawa ABCD"
+   ],
+   "ok": 0,
+   "why": "α może przeciąć wszystkie cztery krawędzie boczne i wtedy przekrój ma cztery wierzchołki."
+  }
+ ],
+ "r5": [
+  {
+   "q": "Ile co najmniej płaszczyzn pomocniczych potrzebujesz?",
+   "a": [
+    "Jedną: od razu daje całą krawędź",
+    "Trzy: po jednej na każdy bok, inaczej się nie da",
+    "Dwie: każda daje jeden punkt krawędzi k"
+   ],
+   "ok": 2,
+   "why": "Krawędź przenikania to prosta, a prostą wyznaczają dwa punkty. Jedna płaszczyzna pomocnicza daje jeden punkt."
+  },
+  {
+   "q": "Jak traktujesz bok KL, przez który prowadzisz płaszczyznę?",
+   "a": [
+    "Jak prostą z rozdziału 3: szukasz jej przebicia z ABC",
+    "Jak oś obrotu",
+    "Jak gotowy fragment krawędzi przenikania"
+   ],
+   "ok": 0,
+   "why": "Każdy bok to zwykła prosta. Przebicie boku KL z trójkątem ABC daje pierwszy punkt P krawędzi."
+  },
+  {
+   "q": "Co jest odpowiedzią w zadaniu przenikania dwóch trójkątów?",
+   "a": [
+    "Odcinek k wspólny dla obu trójkątów",
+    "Cała prosta k = PQ",
+    "Odcinek PQ"
+   ],
+   "ok": 0,
+   "why": "Prosta PQ to przecięcie płaszczyzn. Trójkąty mają wspólny tylko jej kawałek, który leży w obu naraz."
+  },
+  {
+   "q": "Punkt Q wypadł poza trójkątem ABC. Co dalej?",
+   "a": [
+    "Q i tak jest końcem odcinka przenikania",
+    "Trójkąty w ogóle się nie przenikają",
+    "Część wspólna kończy się na boku ABC, w punkcie R"
+   ],
+   "ok": 2,
+   "why": "Q leży na prostej k, ale już poza ABC. Odcinek wspólny urywa się tam, gdzie k wychodzi z ABC przez bok."
+  },
+  {
+   "q": "Co robisz z m, n i płaszczyznami pomocniczymi po skończeniu?",
+   "a": [
+    "Wymazujesz, zostaje sam odcinek k",
+    "Zostawiasz m i n, a płaszczyzny wymazujesz",
+    "Zostawiasz je na rysunku"
+   ],
+   "ok": 2,
+   "why": "Konstrukcja ma zostać, bo pokazuje, skąd wzięły się P i Q."
+  },
+  {
+   "q": "Co dzieje się z widocznością przy krawędzi przenikania?",
+   "a": [
+    "Nic, jeden trójkąt zasłania drugi w całości",
+    "Zmienia się, który trójkąt jest na wierzchu",
+    "Rozstrzygasz ją tylko na π₂"
+   ],
+   "ok": 1,
+   "why": "Wzdłuż krawędzi trójkąty przechodzą przez siebie, więc po jej drugiej stronie na wierzchu jest ten drugi."
+  }
+ ],
+ "r6": [
+  {
+   "q": "Czym są punkty konkurencyjne?",
+   "a": [
+    "Punkty przebicia P i Q",
+    "Punkty, w których prosta przecina oś x₁₂",
+    "Dwa punkty, które pokrywają się na jednym rzucie, a na drugim nie"
+   ],
+   "ok": 2,
+   "why": "To jeden punkt na boku, drugi na prostej, nałożone na siebie na jednym rzucie. Drugi rzut mówi, który jest z wierzchu."
+  },
+  {
+   "q": "Na π₂ (z przodu) widzisz ten z punktów konkurencyjnych, którego…",
+   "a": [
+    "bis jest wyżej",
+    "prim jest dalej od osi",
+    "prim jest bliżej osi"
+   ],
+   "ok": 1,
+   "why": "Dalej od osi na primie to bliżej ciebie. Z przodu widać to, co bliżej."
+  },
+  {
+   "q": "Na π₁ (z góry) widzisz ten z punktów konkurencyjnych, którego…",
+   "a": [
+    "bis jest wyżej",
+    "prim jest dalej od osi",
+    "bis jest niżej"
+   ],
+   "ok": 0,
+   "why": "Z góry widać to, co wyżej, a wysokość czytasz z bisa."
+  },
+  {
+   "q": "Gdzie widoczność prostej względem płaskiej figury może się zmienić?",
+   "a": [
+    "W punkcie przebicia P i na brzegu figury",
+    "W każdym punkcie konkurencyjnym",
+    "Tylko na końcach narysowanej prostej"
+   ],
+   "ok": 0,
+   "why": "Prosta zmienia stronę figury tylko w P, a poza obrysem nic jej nie zasłania. Dlatego jedno sprawdzenie na rzut wystarczy."
+  },
+  {
+   "q": "3′ ≡ 4′ (3 na boku BC, 4 na l), 3″ jest wyżej niż 4″. Co na π₁?",
+   "a": [
+    "Widać bok; l′ jest tam przerywana",
+    "Widać prostą; l′ jest tam ciągła",
+    "Trzeba porównać odległość primów od osi"
+   ],
+   "ok": 0,
+   "why": "Na π₁ wygrywa wyższy punkt. Bok jest wyżej, więc prosta jest pod trójkątem."
+  },
+  {
+   "q": "Na π₂ prosta jest przed trójkątem od boku do P″. A od P″ do drugiego boku?",
+   "a": [
+    "Ciągła: skoro była przed, to dalej jest",
+    "Taka sama jak ten kawałek na π₁",
+    "Przerywana: w P przechodzi za trójkąt"
+   ],
+   "ok": 2,
+   "why": "W punkcie przebicia prosta przechodzi na drugą stronę figury. Na każdym rzucie przerywany bywa inny kawałek."
+  }
+ ],
+ "r7": [
+  {
+   "q": "Czemu wejścia krawędzi ostrosłupa w graniastosłup widać od razu na π₁?",
+   "a": [
+    "Ostrosłup stoi podstawą na π₁",
+    "Na π₁ krawędzie mają prawdziwą długość",
+    "Ściany graniastosłupa są pionowe: z góry to boki podstawy"
+   ],
+   "ok": 2,
+   "why": "Pionowa ściana z góry jest kreską. Przecięcie krawędzi ostrosłupa z tą kreską to od razu punkt na ścianie."
+  },
+  {
+   "q": "Odniesiony punkt wypadł powyżej górnej podstawy (z > H). Co z nim?",
+   "a": [
+    "Odrzucasz: nie leży na ścianie bocznej",
+    "Rysujesz, bo leży na krawędzi ostrosłupa",
+    "Przesuwasz go na górną krawędź ściany"
+   ],
+   "ok": 0,
+   "why": "Ściana boczna kończy się na wysokości H. Wyżej krawędź jej nie przebija, więc punkt nie istnieje."
+  },
+  {
+   "q": "Kiedy łączysz dwa punkty linii przenikania odcinkiem?",
+   "a": [
+    "Gdy leżą na tej samej ścianie obu brył",
+    "Gdy mają kolejne numery",
+    "Gdy leżą na tej samej krawędzi ostrosłupa"
+   ],
+   "ok": 0,
+   "why": "Odcinek przenikania biegnie po ścianie, więc oba końce muszą leżeć na wspólnej ścianie i jednej, i drugiej bryły."
+  },
+  {
+   "q": "Kiedy musisz dodatkowo sprawdzić pionowe krawędzie graniastosłupa?",
+   "a": [
+    "Gdy ostrosłup jest wyższy niż H",
+    "Gdy wierzchołek podstawy leży w rzucie ostrosłupa na π₁",
+    "Nigdy: wystarczą krawędzie ostrosłupa"
+   ],
+   "ok": 1,
+   "why": "Pionowa krawędź z góry jest punktem. Jeśli ten punkt leży w rzucie ostrosłupa, krawędź przebija jego ścianę."
+  },
+  {
+   "q": "Pionowa krawędź przebija ścianę ostrosłupa. Jak znaleźć wysokość punktu?",
+   "a": [
+    "Odnosząc wierzchołek podstawy wprost na π₂",
+    "Prostą pomocniczą w tej ścianie przez wierzchołek i ten punkt",
+    "Obracając krawędź do poziomu"
+   ],
+   "ok": 1,
+   "why": "Ściana ostrosłupa jest skośna, więc wysokości nie odczytasz od razu. Prosta w ścianie przez W i ten punkt ją daje."
+  },
+  {
+   "q": "Po czym poznasz na π₁ tylną ścianę graniastosłupa?",
+   "a": [
+    "Jej bok podstawy leży bliżej osi x₁₂",
+    "Jej bok podstawy leży dalej od osi x₁₂",
+    "Jest najdłuższym bokiem podstawy"
+   ],
+   "ok": 0,
+   "why": "Bliżej osi na primie to dalej od ciebie, czyli z tyłu. Odcinki na tylnej ścianie są na π₂ przerywane."
+  },
+  {
+   "q": "Linia przenikania leży na tylnej ścianie graniastosłupa. Jak na π₂?",
+   "a": [
+    "Ciągła",
+    "Ciągła, jeśli ostrosłup jest z przodu",
+    "Przerywana"
+   ],
+   "ok": 2,
+   "why": "Odcinek widać tylko wtedy, gdy leży na ścianie widocznej w obu bryłach. Tylna ściana graniastosłupa odpada."
+  },
+  {
+   "q": "Jak wygląda linia przenikania na π₁?",
+   "a": [
+    "Jest osobnym trójkątem w środku podstawy",
+    "Pokrywa się z bokami podstawy graniastosłupa",
+    "Nie ma jej na π₁"
+   ],
+   "ok": 1,
+   "why": "Wszystkie punkty leżą na pionowych ścianach, a te z góry są bokami podstawy. Na π₁ nic nie konstruujesz."
+  }
+ ],
+ "r8": [
+  {
+   "q": "Na której rzutni widać prawdziwą długość odcinka?",
+   "a": [
+    "Na tej, do której odcinek jest równoległy",
+    "Na tej, do której jest prostopadły",
+    "Zawsze na π₂"
+   ],
+   "ok": 0,
+   "why": "Rzut odcinka równoległego do rzutni ma jego pełną długość. Dlatego obracasz go, aż stanie równolegle."
+  },
+  {
+   "q": "Oś obrotu pionowa przez B. Co dzieje się z B?",
+   "a": [
+    "Obraca się o ten sam kąt co A",
+    "Przesuwa się do osi x₁₂",
+    "Stoi w miejscu, bo leży na osi"
+   ],
+   "ok": 2,
+   "why": "Punkt na osi obrotu się nie rusza. Kręcisz tylko A."
+  },
+  {
+   "q": "Przy osi pionowej przez B obracasz A′ po łuku, aż…",
+   "a": [
+    "A₁′B′ będzie prostopadłe do x₁₂",
+    "A₁′B′ będzie równoległe do x₁₂",
+    "A₁′ trafi na oś x₁₂"
+   ],
+   "ok": 1,
+   "why": "A₁′B′ równoległe do osi znaczy, że odcinek stał się równoległy do ściany π₂. Wtedy bis pokaże prawdziwą długość."
+  },
+  {
+   "q": "Co z wysokością A przy obrocie wokół osi pionowej?",
+   "a": [
+    "Zmienia się na wysokość punktu B",
+    "Rośnie o tyle, o ile wydłużył się prim",
+    "Nie zmienia się: A₁″ na poziomej przez A″"
+   ],
+   "ok": 2,
+   "why": "Przy osi pionowej punkt kręci się w poziomej płaszczyźnie. Bis przenosisz poziomo na odnoszącą z A₁′."
+  },
+  {
+   "q": "Gdzie po tym obrocie odczytasz prawdziwą długość AB?",
+   "a": [
+    "A₁′B′",
+    "A″B″",
+    "A₁″B″"
+   ],
+   "ok": 2,
+   "why": "A₁′B′ ma tę samą długość co A′B′, bo prim tylko się obrócił. Prawdziwa długość wychodzi na bisie po obrocie."
+  },
+  {
+   "q": "Rzut A′B′ ma długość 3, a końce różnią się wysokością o 4. Ile ma AB?",
+   "a": [
+    "7",
+    "5",
+    "1",
+    "√7"
+   ],
+   "ok": 1,
+   "why": "Trójkąt różnicowy: przyprostokątne 3 i 4, przeciwprostokątna √(9 + 16) = 5."
+  },
+  {
+   "q": "Co robisz z kątem obrotu ω na arkuszu?",
+   "a": [
+    "Mierzysz kątomierzem i wpisujesz",
+    "Zawsze obracasz o 90°",
+    "Zaznaczasz kierunek strzałką, miary nie podajesz"
+   ],
+   "ok": 2,
+   "why": "Kąt wynika z tego, kiedy odcinek stanie równolegle. Liczy się kierunek i oznaczenie ω, nie miara."
+  }
+ ],
+ "r9": [
+  {
+   "q": "Z1: czemu wychodzi jedna zamknięta łamana, a nie dwie?",
+   "a": [
+    "Krawędź MM₁ omija graniastosłup sześciokątny",
+    "Sześciokątny ma krawędzie pionowe",
+    "Krawędzie trójkątnego są równoległe do x₁₂"
+   ],
+   "ok": 0,
+   "why": "Gdyby wszystkie trzy krawędzie przechodziły na wylot, byłyby dwie łamane. Jedna krawędź mija bryłę, więc linia jest jedna."
+  },
+  {
+   "q": "Z1: punkt krawędzi pionowej leży na π₁ w pasie między K′K₁′ a M′M₁′. Co to daje?",
+   "a": [
+    "Ta krawędź mija trójkątny",
+    "Ta krawędź przebija jedną ścianę trójkątnego",
+    "Ta krawędź przebija dwie ściany trójkątnego"
+   ],
+   "ok": 2,
+   "why": "Pionowa krawędź w tym pasie przechodzi przez graniastosłup trójkątny na wylot: wchodzi jedną ścianą, wychodzi drugą."
+  },
+  {
+   "q": "Z1: jak dostać wysokość punktu krawędzi pionowej na skośnej ścianie KL?",
+   "a": [
+    "Prostą pomocniczą w ścianie, nieprostopadłą do x₁₂",
+    "Prostą pomocniczą w ścianie, prostopadłą do x₁₂",
+    "Odczytując ją z kreski K″M″"
+   ],
+   "ok": 0,
+   "why": "Skośnej ściany nie widać jako kreski. Prosta prostopadła do x₁₂ pokryje się na π₂ z krawędzią i nic nie da."
+  },
+  {
+   "q": "Z2: najkrótsza droga do przebić graniastosłupa stojącego na π₁ prostą l?",
+   "a": [
+    "α″ = l″ i przekrój graniastosłupa",
+    "Obrót prostej l do poziomu",
+    "β′ = l′: przebicia czytasz na bokach podstawy"
+   ],
+   "ok": 2,
+   "why": "Ściany są pionowe, więc P′ i Q′ to przecięcia l′ z bokami podstawy. Przekrój przez α″ też zadziała, ale to dwa razy więcej roboty."
+  },
+  {
+   "q": "Z2: P″ wypadł nad górną podstawą, Q″ między podstawami. Co to znaczy?",
+   "a": [
+    "Prosta przebija górną podstawę: szukasz tego na π₂",
+    "Prosta wchodzi ścianą boczną, tylko wyżej",
+    "Prosta w ogóle nie przebija bryły"
+   ],
+   "ok": 0,
+   "why": "Nad ścianą boczną prosta jej nie przebija, ale skoro Q jest w środku wysokości, musi przejść przez górną podstawę. Ta na π₂ jest kreską."
+  },
+  {
+   "q": "Z3: oś prostopadła do π₂ przez B. Co nie zmienia się przy obrocie A?",
+   "a": [
+    "Wysokość A: A₁″ na poziomej przez A″",
+    "Głębokość A: A₁′ na równoległej do x₁₂ przez A′",
+    "Głębokość B przenoszona na A₁′"
+   ],
+   "ok": 1,
+   "why": "A kręci się w płaszczyźnie równoległej do π₂, więc zachowuje własną odległość od ściany. Wysokość się zmienia."
+  },
+  {
+   "q": "Z3: gdzie odczytujesz prawdziwą długość po obrocie wokół osi ⊥ π₂?",
+   "a": [
+    "Na π₂, z A₁″B″",
+    "Na π₂, z A″B″",
+    "Na π₁, z A₁′B′"
+   ],
+   "ok": 2,
+   "why": "Po obrocie A₁″B″ jest równoległe do x₁₂, czyli odcinek jest równoległy do π₁. Długość widać więc z góry."
+  },
+  {
+   "q": "Z4: rzut trójkąta ABC na π₁ jest kreską. Co to daje?",
+   "a": [
+    "Trójkąt jest poziomy, prim to prawdziwa wielkość",
+    "Płaszczyzna ⊥ π₁, wystarczy jeden obrót",
+    "Potrzebne są dwa obroty, jak na zajęciach"
+   ],
+   "ok": 1,
+   "why": "Kreska na π₁ znaczy płaszczyznę prostopadłą do π₁. Pierwszy obrót z zajęć masz w prezencie, zostaje jeden."
+  }
+ ]
+}
