@@ -70,7 +70,7 @@ const SLUG="cw-02-jedna-prosba",zb=document.getElementById("zrobione"),M=()=>{tr
 const pokaz=()=>{const d=M()[SLUG];if(d){zb.textContent="Przerobione ✓ "+d;zb.classList.add("jest")}};pokaz();
 zb.onclick=()=>{const m=M();m[SLUG]=new Date().toISOString().slice(0,10);localStorage.setItem("nauka-mimochodem",JSON.stringify(m));pokaz();if(typeof wyslijPostep==="function")wyslijPostep("lekcja:"+SLUG)};
 const O=()=>{try{return JSON.parse(localStorage.getItem("nauka-odp"))||{}}catch(e){return {}}},zapiszO=(i,o)=>{const a=O();a[SLUG]=a[SLUG]||{};a[SLUG][i]=Object.assign(a[SLUG][i]||{},o);localStorage.setItem("nauka-odp",JSON.stringify(a))};
-const zd=s=>s.trim().replace(/(^|\s)(ul|dn|np|godz|tys|ok|tj|tzn|nr|al|ds|prof|dr|mgr|inż|św|ww|wg|zob|r)\.(?=\s)/giu,"$1$2§").replace(/([.!?…])\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ0-9„"(\[—–-])/g,"$1\n").split("\n").map(x=>x.replace(/§/g,".")).filter(x=>x.trim()),sl=s=>s.split(/\s+/).filter(Boolean).length;
+const zd=s=>s.trim().replace(/(^|\n)\s*(\d+)\.(?=\s)/g,"$1$2§").replace(/(^|\s)(ul|dn|np|godz|tys|ok|tj|tzn|nr|al|ds|prof|dr|mgr|inż|św|ww|wg|zob|r)\.(?=\s)/giu,"$1$2§").replace(/([.!?…])\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ0-9„"(\[—–-])/g,"$1\n").split("\n").map(x=>x.replace(/§/g,".")).filter(x=>x.trim()),sl=s=>s.split(/\s+/).filter(Boolean).length;
 const ocen=(tx,R)=>{const Z=zd(tx),cel={pierwsze:Z[0]||"",ostatnie:Z[Z.length-1]||"",calosc:tx},w=[];
  const org=R.zdanie.toLowerCase().split(/\s+/),moje=tx.toLowerCase().split(/\s+/).filter(Boolean),wsp=moje.filter(x=>org.includes(x)).length/Math.max(1,moje.length);
  if(wsp>0.8&&moje.length>3)w.push([false,"To prawie to samo zdanie. Napisz je od nowa, nie poprawiaj słów."]);
