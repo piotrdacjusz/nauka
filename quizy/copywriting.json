@@ -622,5 +622,57 @@
    "ok": 2,
    "why": "Ruch zatrzymuje kciuk, a napis działa bez dźwięku. Twarz bez dźwięku nic nie mówi, a plansza z nazwą to logo."
   }
+ ],
+ "cw-13-rolka": [
+  {
+   "q": "Z czego według NoSpoko składa się rolka?",
+   "a": [
+    "Problem, badanie, mechanizm i podsumowanie na końcu",
+    "Hook, trzy szybkie porady i prośba o obserwowanie",
+    "Hook, jedna rzecz w środku i payoff na końcu"
+   ],
+   "ok": 2,
+   "why": "Hook jest obietnicą, payoff jej spłatą. Widz ogląda, żeby domknąć to, co otworzyłeś."
+  },
+  {
+   "q": "Które otwarcie rolki o słówkach wygrywa według NoSpoko?",
+   "a": [
+    "„Trzy triki na słówka, które działają od pierwszego dnia”",
+    "„Sto słówek w tydzień, po pięć minut w autobusie”",
+    "„Czy masz problem z nauką słówek do szkoły?”"
+   ],
+   "ok": 1,
+   "why": "Jedna obietnica z konkretem. Pierwsze zapowiada listę zamiast jednej rzeczy, trzecie odsiewa tych, którzy problemu nie mają."
+  },
+  {
+   "q": "Jakie trzy warstwy ma hook według Wiktora?",
+   "a": [
+    "Obraz, jeden napis i to, co mówisz albo co się dzieje",
+    "Obraz, napis z całym hookiem i muzyka z trendu",
+    "Pytanie do widza, napis z tytułem i twarz w kadrze"
+   ],
+   "ok": 0,
+   "why": "Wszystkie trzy grają razem od pierwszej klatki, jak korepetytorka rozwiązująca zadanie w desce."
+  },
+  {
+   "q": "Tytuł i miniatura: „Sto słówek w tydzień w autobusie”. Które otwarcie filmu robi to, czego chce Brownlee?",
+   "a": [
+    "Krótka historia o tym, jak w szkole nie znosiłeś słówek",
+    "Szybki przegląd trzech aplikacji do nauki słówek na start",
+    "Kadr z autobusu, telefon w ręku, napis „słówko 1 ze 100”"
+   ],
+   "ok": 2,
+   "why": "W pierwszych 3 sekundach widz ma zobaczyć to, co obiecały tytuł i miniatura. Dwa pozostałe otwarcia są sensowne, ale odkładają obietnicę."
+  },
+  {
+   "q": "W pomyśle z Harrym Potterem najmocniejsze jest „powiedziałem rodzicom, że jestem chory”. Gdzie to dać?",
+   "a": [
+    "Na końcu, jako puentę całej reklamy",
+    "W środku, po dwóch pytaniach na rozgrzewkę",
+    "Na samym początku, a szybkie czytanie na końcu"
+   ],
+   "ok": 2,
+   "why": "Zacznij od końca: scena zatrzymuje kciuk szybciej niż pytanie „pamiętasz…?”. Na koniec zostaje sposób, czyli kurs."
+  }
  ]
 }
