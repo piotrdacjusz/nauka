@@ -518,5 +518,57 @@
    "ok": 1,
    "why": "Druga od razu daje to, co miało zaskoczyć, i zostawia pytanie, co w takim razie zmienić. Dwie pozostałe dalej zapowiadają."
   }
+ ],
+ "cw-11-karuzela-do-zapisania": [
+  {
+   "q": "Wiktor pyta, komu ktoś to prześle. Który pierwszy slajd najłatwiej wysłać drugiemu rodzicowi z komentarzem?",
+   "a": [
+    "„5 metod nauki, które poleca psycholog”",
+    "„Syn robił notatki godzinę. Kolorowe. Z czterema zakreślaczami.”",
+    "„Jak wspierać dziecko w nauce bez stresu”"
+   ],
+   "ok": 1,
+   "why": "Druga to scena, w której rodzic rozpozna własny dom i dopisze „zobacz, to Kuba”. Dwie pozostałe to tytuły poradników."
+  },
+  {
+   "q": "Która teza da polaryzację, a nie konflikt, w rozumieniu Wiktora?",
+   "a": [
+    "„Rodzice, którzy odrabiają lekcje za dzieci, uczą je bezradności”",
+    "„Prace domowe w podstawówce zadaje się dziś rodzicom, nie dzieciom”",
+    "„Jeśli odrabiasz lekcje za dziecko, przestań, bo mu szkodzisz”"
+   ],
+   "ok": 1,
+   "why": "Złość idzie w system prac domowych, więc rodzice kłócą się ze sobą. Pierwsza i trzecia uderzają w rodziców, więc kłócą się z tobą."
+  },
+  {
+   "q": "Co Wiktor mówi o „zostaw lajka i obserwuj” w treściach organicznych?",
+   "a": [
+    "Że kazanie odbiera wiarygodność i według niego działa odwrotnie",
+    "Że wezwanie warto dawać zawsze, byle na samym końcu materiału",
+    "Że wezwanie działa w karuzelach, a w rolkach odbiera zasięg"
+   ],
+   "ok": 0,
+   "why": "To jego doświadczenie z organiku, nie prawo. W reklamie płatnej wezwanie zostaje, a w organiku przetestuj wersję bez niego."
+  },
+  {
+   "q": "Które zakończenie karuzeli o powtórkach daje krok, który czytelnik zrobi sam?",
+   "a": [
+    "„Zapisz tę karuzelę, przyda ci się przed sprawdzianem”",
+    "„Więcej takich metod znajdziesz w naszym kursie”",
+    "„Przy kolejnej powtórce zamknij zeszyt i wypisz, co pamiętasz”"
+   ],
+   "ok": 2,
+   "why": "Trzecie daje czynność na konkretny moment. Pierwsze prosi o coś dla posta, drugie odsyła do oferty."
+  },
+  {
+   "q": "Gawande pisał checklisty dla chirurgów. Która lista najbliżej trzyma się jego zasad?",
+   "a": [
+    "Pięć kroków na wieczór przed kartkówką, każdy zaczyna się od czynności",
+    "Dwanaście rad o nauce, od snu po dietę, na każdą okazję w roku",
+    "Sześć obszarów kursu SUO z krótkim opisem każdego z nich"
+   ],
+   "ok": 0,
+   "why": "U Gawande'a lista jest krótka, na konkretny moment i składa się z kroków. Miejsce na spis modułów jest na landingu."
+  }
  ]
 }
