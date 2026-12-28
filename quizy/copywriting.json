@@ -466,5 +466,57 @@
    "ok": 2,
    "why": "Najpierw sympatia i humor, potem kurs. Ludzie mają polubić autora, zanim cokolwiek kupią."
   }
+ ],
+ "cw-10-pierwszy-slajd": [
+  {
+   "q": "Trzy pierwsze slajdy tej samej karuzeli. Który najbardziej wygląda jak list ze stosu A Halberta?",
+   "a": [
+    "„5 skutecznych sposobów na naukę” z logo fundacji",
+    "„Czytał notatkę cztery razy. Na sprawdzianie i tak pustka.”",
+    "„Nauka bez stresu: poradnik dla ucznia i rodzica”"
+   ],
+   "ok": 1,
+   "why": "Stos A to wiadomość od człowieka o konkretnej sprawie. Lista sposobów i tytuł poradnika kciuk rozpoznaje jako reklamę."
+  },
+  {
+   "q": "Slajd „Powtórki przed sprawdzianem” jest jasny i wiadomo, kogo dotyczy. Którego C z testu Wiktora mu brakuje?",
+   "a": [
+    "Jasności",
+    "Kontekstu",
+    "Ciekawości"
+   ],
+   "ok": 2,
+   "why": "Wiadomo, o czym będzie i w jakiej sytuacji. Nic jednak nie zostawia pytania, więc nie ma powodu, żeby przesunąć."
+  },
+  {
+   "q": "Który pierwszy slajd o egzaminie ósmoklasisty najmocniej odsiewa ludzi spoza tematu?",
+   "a": [
+    "„Masz dziecko w ósmej klasie? Ten post jest dla ciebie”",
+    "„Arkusze leżą w sejfie, a uczniowie i tak piszą do mnie po nie”",
+    "„W maju ósmoklasista pisze trzy egzaminy w trzy dni z rzędu”"
+   ],
+   "ok": 0,
+   "why": "Pierwszy zwraca się tylko do rodziców ósmoklasistów, więc reszta przewija. Czy to obniża zasięg twoich karuzel, sprawdź testem, jak radzi Wiktor."
+  },
+  {
+   "q": "Wiktor radzi „zacznij od końca”. Co konkretnie robisz z gotową karuzelą?",
+   "a": [
+    "Czytasz ostatni slajd i sprawdzasz, czy nie powinien być pierwszy",
+    "Przenosisz wezwanie do działania z ostatniego slajdu na pierwszy",
+    "Odwracasz kolejność slajdów, żeby wniosek stał na początku"
+   ],
+   "ok": 0,
+   "why": "Puenta często jest najlepszym hookiem. Postawiona na początku obiecuje, a środek karuzeli tę obietnicę dowozi."
+  },
+  {
+   "q": "Twój slajd: „Chcesz poznać sekret maturzystów? To, co za chwilę powiem, może Cię zaskoczyć.” Która poprawka trzyma się zasady hook i payoff?",
+   "a": [
+    "„Sekret maturzystów z wysokimi wynikami: przesuń, a się dowiesz”",
+    "„Celujesz w 80%, a próbna daje 55. Więcej godzin tego nie zmieni.”",
+    "„Maturzyści z wysokimi wynikami mają swoją metodę. Poznaj ją.”"
+   ],
+   "ok": 1,
+   "why": "Druga od razu daje to, co miało zaskoczyć, i zostawia pytanie, co w takim razie zmienić. Dwie pozostałe dalej zapowiadają."
+  }
  ]
 }
