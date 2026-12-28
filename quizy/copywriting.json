@@ -258,5 +258,57 @@
    "ok": 2,
    "why": "Spis działów to katalog. List trzyma jedną obietnicę od pierwszego do ostatniego zdania."
   }
+ ],
+ "cw-06-hook": [
+  {
+   "q": "Które otwarcie rolki przechodzi test trzech C?",
+   "a": [
+    "Cześć, nazywam się Piotr i opowiem ci dziś o pamięci",
+    "Twoje dziecko czyta notatki trzeci raz i dalej nie umie. Wiem, dlaczego",
+    "Pamięć to bardzo ciekawy temat"
+   ],
+   "ok": 1,
+   "why": "Jasne, w świecie rodzica i z pytaniem, na które odpowiedź przyjdzie dalej. Pozostałe są rozbiegiem albo ogólnikiem."
+  },
+  {
+   "q": "Caples: co w nagłówku działa najsłabiej, kiedy stoi samo?",
+   "a": [
+    "Ciekawość",
+    "Interes czytelnika",
+    "Nowość"
+   ],
+   "ok": 0,
+   "why": "Ciekawość ściąga uwagę, ale sprzedaje dopiero z interesem czytelnika. Sackheim połączył je w jednym pytaniu."
+  },
+  {
+   "q": "Po co Ogilvy dał modelowi Hathaway opaskę na oku?",
+   "a": [
+    "Żeby pokazać, że koszula pasuje do każdej okazji",
+    "Żeby czytelnik zapytał, co się stało, i czytał dalej",
+    "Żeby model wyglądał groźnie i męsko"
+   ],
+   "ok": 1,
+   "why": "„Story appeal”: element, który nie pasuje, każe dopowiedzieć historię. Hook stawia pytanie, odpowiedź jest dalej."
+  },
+  {
+   "q": "Co radzi Wiktor na hook rolki organicznej?",
+   "a": [
+    "Zacząć od pytania, kto jest grupą docelową",
+    "Przedstawić się, zanim padnie obietnica",
+    "Nie odsiewać widzów pytaniem „czy masz dziecko?”"
+   ],
+   "ok": 2,
+   "why": "Jego zdaniem o zasięgu decydują pierwsi widzowie, więc hook ma ich nie odsiewać. To rada do sprawdzenia na twoim koncie, nie prawo algorytmu."
+  },
+  {
+   "q": "W Twojej reklamie z Harrym Potterem najmocniejsze zdanie stoi trzecie. Co robisz?",
+   "a": [
+    "Zostawiasz, bo pytanie na początek jest bezpieczniejsze",
+    "Przenosisz je na początek",
+    "Dopisujesz przed nim, kim jesteś"
+   ],
+   "ok": 1,
+   "why": "Najmocniejsze zdanie na początku działa jako hook. Pytanie retoryczne przed nim to rozbieg."
+  }
  ]
 }
