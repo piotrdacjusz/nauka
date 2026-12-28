@@ -726,5 +726,67 @@
    "ok": 2,
    "why": "Akt pierwszy już masz. Film potrzebuje zwrotu i przemiany tego samego bohatera, badanie może wejść jako dowód po historii."
   }
+ ],
+ "cw-15-wlasny-glos": [
+  {
+   "q": "Ogilvy radził nie wysyłać tekstu w dniu napisania. Co robić następnego ranka?",
+   "a": [
+    "Przepuścić tekst przez korektę automatyczną",
+    "Przeczytać go na głos i dopiero wtedy poprawić",
+    "Skrócić go o połowę bez czytania"
+   ],
+   "ok": 1,
+   "why": "Na głos słychać, które zdania są twoje, a które sztuczne. Korekta wyłapie literówki, nie głos."
+  },
+  {
+   "q": "O jakie metafory chodzi w pierwszej regule Orwella?",
+   "a": [
+    "O każdą przenośnię, bo tekst reklamy ma być dosłowny",
+    "O metafory z literatury, których czytelnik może nie znać",
+    "O utarte figury, które przywykłeś widzieć w druku"
+   ],
+   "ok": 2,
+   "why": "Orwell nie zakazuje przenośni. Wyrzuca te, które widziałeś tysiąc razy, jak „kluczowa rola”."
+  },
+  {
+   "q": "Czat napisał: „Regularność odgrywa kluczową rolę w nauce słówek”. Która poprawka jest najlepsza?",
+   "a": [
+    "„Siadamy codziennie na dziesięć minut i przerabiamy jedną listę słówek”",
+    "„Bez codziennych powtórek twoje dziecko nie zapamięta żadnych słówek”",
+    "„Regularne powtarzanie słówek ma w nauce naprawdę duże znaczenie”"
+   ],
+   "ok": 0,
+   "why": "Druga usunęła kliszę, ale dopisała obietnicę, której nikt nie sprawdził. Trzecia zmieniła tylko słowa."
+  },
+  {
+   "q": "Co mówi poradnik Wikipedii o zdaniu z „nie tylko…, ale też…”?",
+   "a": [
+    "Że tekst na pewno napisał czat i trzeba go odrzucić",
+    "Że to sygnał do sprawdzenia, bo ludzie też tak piszą",
+    "Że to dowód dopiero wtedy, gdy takie zwroty padają trzy razy"
+   ],
+   "ok": 1,
+   "why": "Lista opisuje obserwacje redaktorów, nie wykrywacz. Wzór wyrzucasz, bo nie chcesz tak brzmieć."
+  },
+  {
+   "q": "Co radzi Michael Lewis, gdy nie wiesz, jak brzmi twój głos?",
+   "a": [
+    "Przepisywać ręcznie teksty ulubionego autora, aż wejdą w ucho",
+    "Pisać codziennie rano trzy strony i nie wracać do nich",
+    "Napisać list do bliskiej osoby i przeczytać tekst na głos"
+   ],
+   "ok": 2,
+   "why": "W liście do kogoś bliskiego nie boisz się oceny, a ucho łapie zdania napuszone."
+  },
+  {
+   "q": "Która wersja zdania z reklamy SUO brzmi jak ty na warsztatach?",
+   "a": [
+    "„Pytam maturzystów, ile godzin siedzą nad biologią, i słyszę: cztery dziennie”",
+    "„Problem to nie ilość nauki, to sposób przygotowań do matury”",
+    "„Ilość nauki rzadko jest problemem, częściej sposób przygotowań”"
+   ],
+   "ok": 0,
+   "why": "Druga zgubiła „warto”, ale weszła w kontrast „to nie X, to Y”. Trzecia jest poprawna i mogłaby stać w każdej broszurze."
+  }
  ]
 }
