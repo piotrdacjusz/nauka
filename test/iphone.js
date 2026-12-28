@@ -15,7 +15,7 @@ const OUT = process.argv[3] || "/tmp/nauka-test";
   const ok = (w, opis) => { if (!w) throw new Error("FAIL: " + opis); console.log("ok  " + opis); };
 
   await p.goto(URL_); await p.waitForSelector(".kursy li");
-  ok((await p.locator(".kursy li").count()) === 8, "8 kursów na ekranie głównym");
+  ok((await p.locator(".kursy li").count()) === 9, "9 kursów na ekranie głównym");
   ok((await p.textContent(".powt .licz")).trim() === "0", "licznik powtórek = 0 na starcie");
   await p.screenshot({ path: `${OUT}/1-start.png`, fullPage: true });
 
