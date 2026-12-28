@@ -414,5 +414,57 @@
    "ok": 1,
    "why": "Zapowiedź zaskoczenia to zapychacz. Zaskakuje fakt albo scena, nie obietnica, że zaraz będzie zaskakująco."
   }
+ ],
+ "cw-09-wpis-do-konca": [
+  {
+   "q": "O czym naprawdę jest „Moneyball” według Lewisa?",
+   "a": [
+    "O tym, jak statystyka zmieniła baseball",
+    "O tym, jak rynek źle wycenia ludzi",
+    "O tym, jak menedżer zbudował drużynę z gwiazd"
+   ],
+   "ok": 1,
+   "why": "Baseball jest tłem. Historia ciągnie, bo dotyczy ludzi, których ktoś źle ocenił, a to zna każdy."
+  },
+  {
+   "q": "Masz we wpisie fakt o krzywej zapominania. Co zrobiłby z nim Lewis?",
+   "a": [
+    "Przyczepiłby go do ucznia, który w środę umiał, a w piątek miał pustkę",
+    "Dałby wykres i trzy źródła naukowe, żeby fakt był wiarygodny",
+    "Zostawiłby sam fakt, bo dobra liczba broni się bez historii"
+   ],
+   "ok": 0,
+   "why": "Fakt zostaje, tylko dostaje człowieka. Wtedy rodzic widzi w nim swoje dziecko."
+  },
+  {
+   "q": "Czym jest ziarno ciekawości u Sugarmana?",
+   "a": [
+    "Pytaniem w tytule, które obiecuje odpowiedź we wpisie",
+    "Podsumowaniem na końcu akapitu, które domyka myśl",
+    "Krótkim zdaniem na końcu akapitu, które wciąga do następnego"
+   ],
+   "ok": 2,
+   "why": "Akapit, który zamyka temat, daje pretekst do wyjścia. Ziarno ciekawości daje powód, żeby czytać dalej."
+  },
+  {
+   "q": "Czym według Gladwella różni się napięcie od zaskoczenia?",
+   "a": [
+    "W napięciu czytelnik nie wie, że czegoś nie wie",
+    "W napięciu czytelnik wie, że czegoś nie wie, i czeka",
+    "W napięciu czytelnik dostaje odpowiedź, zanim zada pytanie"
+   ],
+   "ok": 1,
+   "why": "Zaskoczenie przychodzi znienacka. Napięcie trzyma czytelnika, bo zna pytanie i czeka na odpowiedź."
+  },
+  {
+   "q": "Gdzie we wpisie na blogu 5+ pojawia się kurs?",
+   "a": [
+    "W pierwszym zdaniu, żeby nikt go nie przeoczył",
+    "W każdym akapicie, po trochu",
+    "Na końcu, jednym zdaniem, kiedy czytelnik już coś zrozumiał"
+   ],
+   "ok": 2,
+   "why": "Najpierw sympatia i humor, potem kurs. Ludzie mają polubić autora, zanim cokolwiek kupią."
+  }
  ]
 }
