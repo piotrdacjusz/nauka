@@ -1,5 +1,6 @@
 // Ikony tuszem: jedna kreska, ten sam rozmiar, viewBox 48×48
 const IKONY = {
+  kartka: '<path d="M13 6h16l8 8v28H13z"/><path d="M29 6v8h8"/><path d="M18 22h14M18 28h14M18 34h9"/>',
   rzut: '<path d="M10 6v22h30V6"/><path d="M10 28 4 40h30l6-12"/><circle cx="25" cy="15" r="1.8" fill="currentColor"/><path d="M25 17v11l-4 7" stroke-dasharray="2.5 3"/>',
   kolba: '<path d="M18 6h12M20.5 6v12.5L10 37.5c-1.2 2.4.3 4.5 3 4.5h22c2.7 0 4.2-2.1 3-4.5L27.5 18.5V6"/><path d="M13.5 31c3.5-1.6 6.5 1.4 10.5 0s6.5-1.5 10.5 0"/><circle cx="21" cy="36.5" r="1.3"/><circle cx="27.5" cy="35" r="1"/>',
   matma: '<path d="M6 40h36M9 43V6"/><path d="M12 37c7-1 11-8 15-16s8-11 13-11"/><path d="M15 33 37 15" stroke-dasharray="2.5 3"/><circle cx="25.5" cy="24" r="1.8" fill="currentColor"/>',

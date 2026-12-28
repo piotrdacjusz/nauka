@@ -422,5 +422,18 @@
     "url": "https://piotrdacjusz.github.io/animacje-nauka/#l3"
    }
   ]
+ },
+ {
+  "id": "copywriting",
+  "nazwa": "Copywriting",
+  "podtytul": "przedmiot: maile, reklamy, każdy tekst",
+  "ikona": "kartka",
+  "lekcje": [
+   {
+    "id": "cw-01-pierwsze-zdanie",
+    "t": "Nagłówek i pierwsze zdanie",
+    "url": "https://piotrdacjusz.github.io/nauka/copywriting/cw-01-pierwsze-zdanie.html"
+   }
+  ]
  }
 ]

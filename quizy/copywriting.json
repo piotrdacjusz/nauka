@@ -1,0 +1,54 @@
+{
+ "cw-01-pierwsze-zdanie": [
+  {
+   "q": "Ogilvy: po napisaniu nagłówka wydałeś 80 centów z dolara. Co z tego wynika dla wpisu na blogu 5+?",
+   "a": [
+    "Tytuł i pierwsze zdanie piszesz najstaranniej, bo od nich zależy, kto czyta dalej",
+    "Tytuł piszesz pod wyszukiwarkę, bo z niej przychodzi większość czytelników wpisu",
+    "Tytuł dopisujesz na końcu, bo dopiero wtedy wiesz, o czym naprawdę jest wpis"
+   ],
+   "ok": 0,
+   "why": "U Ogilvy'ego nagłówek decyduje, czy reszta w ogóle zostanie przeczytana. Wyszukiwarka i kolejność pisania to inne sprawy."
+  },
+  {
+   "q": "Sugarman: jaka jest rola pierwszego zdania?",
+   "a": [
+    "Przedstawić nadawcę, żeby czytelnik wiedział, kto pisze",
+    "Sprawić, żeby czytelnik przeczytał drugie zdanie",
+    "Streścić ofertę, żeby czytelnik od razu wiedział, o co chodzi"
+   ],
+   "ok": 1,
+   "why": "Pierwsze zdanie nie musi wszystkiego powiedzieć. Ma wciągnąć dalej, jak zjeżdżalnia."
+  },
+  {
+   "q": "Które otwarcie reklamy kursu angielskiego jest bliżej Caplesa?",
+   "a": [
+    "W restauracji w Rzymie zamówiłem po angielsku i kelner mnie nie zrozumiał.",
+    "W restauracji w Rzymie kelner mnie nie zrozumiał. Tydzień później gadaliśmy o piłce.",
+    "W restauracji w Rzymie zamawiałem palcem w menu. Kurs angielskiego to zmienił."
+   ],
+   "ok": 1,
+   "why": "Wszystkie mają scenę. Drugie ma też przemianę i nie mówi o kursie, tak jak „Śmiali się, kiedy siadałem do pianina”."
+  },
+  {
+   "q": "Który temat mailingu do rodziców wygląda jak list ze stosu A?",
+   "a": [
+    "Nowości w kursach Fundacji na ferie zimowe",
+    "Ferie z książką: 5 sposobów na czytanie z dzieckiem",
+    "Mój syn przeczytał w ferie trzy książki. Pokażę, jak"
+   ],
+   "ok": 2,
+   "why": "Tylko trzeci brzmi jak wiadomość od człowieka w konkretnej sprawie. Pierwszy to ogłoszenie firmy, drugi tytuł poradnika."
+  },
+  {
+   "q": "Twoja reklama zaczyna się od „Ostatnia prosta przed egzaminem to mnóstwo zamieszania.” Które pierwsze zdanie wybierasz?",
+   "a": [
+    "Wtorek, 21:40. Syn mówi, że umie, a zeszyt jest pusty.",
+    "Egzamin ósmoklasisty to stresujący czas dla całej rodziny.",
+    "Do egzaminu zostały cztery miesiące, a materiału jest dużo."
+   ],
+   "ok": 0,
+   "why": "Pierwsze pokazuje scenę, którą rodzic zna z domu. Dwa pozostałe nazywają sytuację, zamiast ją pokazać."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 // Offline: najpierw pamięć podręczna, w tle dociąga nowszą wersję
-const WERSJA = "nauka-2";
-const PLIKI = ["./", "index.html", "app.js", "ikony.js", "kursy.json", "manifest.webmanifest",
+const WERSJA = "nauka-3";
+const PLIKI = ["./", "index.html", "app.js", "ikony.js", "kursy.json", "manifest.webmanifest", "copywriting/cw-01-pierwsze-zdanie.html", "quizy/copywriting.json", "postep.js",
   "quizy/gw.json", "quizy/chemia.json", "quizy/matematyka.json", "quizy/rysunek.json", "quizy/bhp.json", "quizy/ti.json", "quizy/owi.json", "quizy/animacje.json",
   "fonty/lato-latin-400-normal.woff2", "fonty/lato-latin-ext-400-normal.woff2", "fonty/lato-latin-900-normal.woff2", "fonty/lato-latin-ext-900-normal.woff2",
   "fonty/caveat-latin-700-normal.woff2", "fonty/caveat-latin-ext-700-normal.woff2", "ikony/apple-touch-icon.png", "ikony/ikona-192.png"];
