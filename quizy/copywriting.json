@@ -50,5 +50,57 @@
    "ok": 0,
    "why": "Pierwsze pokazuje scenę, którą rodzic zna z domu. Dwa pozostałe nazywają sytuację, zamiast ją pokazać."
   }
+ ],
+ "cw-02-jedna-prosba": [
+  {
+   "q": "Hopkins liczył kupony, które wracały z reklam. Czego uczy to piszącego maila z ofertą?",
+   "a": [
+    "Że rabat w kuponie to najpewniejszy sposób na sprzedaż",
+    "Że dłuższy tekst zawsze sprzedaje lepiej niż krótki",
+    "Że tekst ma prosić o jedną czynność, którą da się policzyć"
+   ],
+   "ok": 2,
+   "why": "Kupon był sposobem liczenia, nie rabatem. Tekst ocenia się po tym, ile osób zrobiło to, o co prosił."
+  },
+  {
+   "q": "Mail kończy się „Zapisz się dziś”. Który dopisek daje prawdziwy powód, żeby zrobić to dziś?",
+   "a": [
+    "…bo pierwsza lekcja przyjdzie jutro o 7 rano",
+    "…bo warto zadbać o naukę dziecka już teraz",
+    "…bo to najlepszy moment, żeby wreszcie zacząć"
+   ],
+   "ok": 0,
+   "why": "Tylko pierwszy mówi, co się stanie po zapisie i dlaczego dziś. Dwa pozostałe brzmią jak powód, ale niczego nie podają."
+  },
+  {
+   "q": "Które zakończenie reklamy kursu stosuje całą lekcję?",
+   "a": [
+    "Kliknij, zobacz pierwszą lekcję i zapisz się na nasz newsletter.",
+    "Kliknij i zobacz pierwszą lekcję, bo do niedzieli jest za darmo.",
+    "Kliknij i zobacz pierwszą lekcję, jeśli szukasz pomocy przed egzaminem."
+   ],
+   "ok": 1,
+   "why": "Jedna czynność, wiadomo, co będzie po kliknięciu, i prawdziwy powód „teraz”. Pierwsze prosi o dwie rzeczy, trzecie podsuwa „jeśli”."
+  },
+  {
+   "q": "Rodzice piszą, że webinar o 18:00 wypada, gdy odbierają dzieci z treningów. Które zdanie pod przyciskiem zdejmie tę obawę?",
+   "a": [
+    "Prowadzący odpowie na wszystkie pytania na czacie.",
+    "Zapisy zamykamy jutro, a miejsc zostało niewiele.",
+    "Nagranie przyślemy mailem, obejrzysz je wieczorem."
+   ],
+   "ok": 2,
+   "why": "Obawa dotyczy godziny, więc zdejmuje ją nagranie. Czat i termin zapisów odpowiadają na inne pytania."
+  },
+  {
+   "q": "Twoje reklamy kończą się „jeśli to brzmi interesująco, kliknij”. Którą poprawkę wybierasz?",
+   "a": [
+    "Kliknij i dowiedz się więcej o kursie, który pomógł tysiącom.",
+    "Kliknij i zobacz plan pierwszej lekcji, zanim ruszy nabór.",
+    "Kliknij teraz, jeśli Twoje dziecko pisze w tym roku egzamin."
+   ],
+   "ok": 1,
+   "why": "Druga mówi, co rodzic zobaczy i dlaczego teraz. Pierwsza nic nie obiecuje, trzecia dalej podsuwa „jeśli”."
+  }
  ]
 }
