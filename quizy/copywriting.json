@@ -310,5 +310,57 @@
    "ok": 1,
    "why": "Najmocniejsze zdanie na początku działa jako hook. Pytanie retoryczne przed nim to rozbieg."
   }
+ ],
+ "cw-07-landing": [
+  {
+   "q": "Gdzie w ofercie Popiela pojawia się cena?",
+   "a": [
+    "Zaraz pod nagłówkiem, żeby skaner od razu ją złapał",
+    "Po tym, jak klient usłyszał, co dokładnie dostaje",
+    "Po gwarancji, tuż przed przyciskiem kupna"
+   ],
+   "ok": 1,
+   "why": "Każda sekcja przygotowuje następną. Cena bez wiedzy, co jest w środku, to liczba bez sensu."
+  },
+  {
+   "q": "Co mówi trzecie prawo Kruga?",
+   "a": [
+    "Nie każ użytkownikowi myśleć, co kliknąć",
+    "Wyrzuć połowę słów, a potem połowę tego, co zostało",
+    "Liczba kliknięć nie gra roli, jeśli każde jest oczywiste"
+   ],
+   "ok": 1,
+   "why": "To trzecie prawo. Pierwsze to „nie każ mi myśleć”, drugie mówi o oczywistych kliknięciach. Ludzie skanują, więc zbędne słowa zasłaniają to, czego szukają."
+  },
+  {
+   "q": "Która sekcja „dla kogo” działa najlepiej?",
+   "a": [
+    "Dla każdego ucznia, który chce rozwijać swoje umiejętności",
+    "Dla słabszych, dobrych i zestresowanych uczniów przed egzaminem",
+    "Dla ósmoklasisty, który w kwietniu nie wie, od którego zadania zacząć"
+   ],
+   "ok": 2,
+   "why": "Jedna osoba w konkretnej chwili. Rodzic widzi w niej swoje dziecko, a w „każdym uczniu” nie widzi nikogo."
+  },
+  {
+   "q": "Co z ceny według Popiela zostaje u ciebie, a co odpada?",
+   "a": [
+    "Zostaje rozkładanie na dzień i porównanie, odpada wymyślona kotwica",
+    "Zostaje suma „wartości bonusów”, odpada porównanie z codziennym wydatkiem",
+    "Zostaje cała sekwencja z wyceną bonusów, bo Popiel ją przetestował"
+   ],
+   "ok": 0,
+   "why": "Rachunek na prawdziwej cenie to arytmetyka. Kotwica, której nikt nie zapłacił, to naciąganie, a doktryna 5+ go zabrania."
+  },
+  {
+   "q": "Rodzic przyszedł na landing z reklamy. Co według Ogilvy'ego przekona go najmocniej?",
+   "a": [
+    "Krótki tekst, bo rodzic i tak nie czyta",
+    "Mocne przymiotniki, które budują nastrój",
+    "Fakty: ile lekcji, ile minut, kto to przygotował"
+   ],
+   "ok": 2,
+   "why": "Im więcej konkretnych informacji, tym mocniej tekst przekonuje. Fakt odpowiada na pytanie, które rodzic ma w głowie."
+  }
  ]
 }
