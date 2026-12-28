@@ -362,5 +362,57 @@
    "ok": 2,
    "why": "Im więcej konkretnych informacji, tym mocniej tekst przekonuje. Fakt odpowiada na pytanie, które rodzic ma w głowie."
   }
+ ],
+ "cw-08-tytul-i-lead": [
+  {
+   "q": "Po co dziennikarz pisze w kształcie odwróconej piramidy?",
+   "a": [
+    "Żeby tekst dało się uciąć od dołu bez utraty sensu",
+    "Żeby czytelnik doczytał do końca, zanim pozna sedno",
+    "Żeby szczegóły i tło przygotowały czytelnika na wniosek"
+   ],
+   "ok": 0,
+   "why": "Najważniejsze stoi na górze. Czytelnik, który przestanie po leadzie, i tak wie, o co chodzi."
+  },
+  {
+   "q": "Które zdanie artykułu Zinsser uważa za najważniejsze?",
+   "a": [
+    "Ostatnie, bo zostaje w pamięci",
+    "Tytuł, bo czyta go Google",
+    "Pierwsze, bo od niego zależy, czy ktoś przeczyta drugie"
+   ],
+   "ok": 2,
+   "why": "Jeśli pierwsze zdanie nie wciągnie, reszty nikt nie zobaczy."
+  },
+  {
+   "q": "Dlaczego Gladwell zaczyna „Punkt przełomowy” od butów Hush Puppies?",
+   "a": [
+    "Bo chciał w pierwszym zdaniu podać tezę książki",
+    "Bo zagadka „jak to się stało?” wciąga, zanim czytelnik wie, o czym jest książka",
+    "Bo buty są głównym tematem całej książki"
+   ],
+   "ok": 1,
+   "why": "Scena z zagadką ciągnie czytelnika dalej. Wyjaśnienie, o czym jest książka, przychodzi później."
+  },
+  {
+   "q": "Który tytuł ma napięcie między słowami, o którym mówi Gladwell?",
+   "a": [
+    "Szybkie czytanie: poradnik dla dorosłych",
+    "Wszystko o szybkim czytaniu w jednym miejscu",
+    "Szybkie czytanie bez pośpiechu"
+   ],
+   "ok": 2,
+   "why": "„Szybkie” i „bez pośpiechu” do siebie nie pasują, więc czytelnik chce sprawdzić, o co chodzi. Pozostałe to etykiety."
+  },
+  {
+   "q": "Twoja reklama ma zdanie „To, co za chwilę powiem, może Cię zaskoczyć.” Co z nim robisz we wpisie?",
+   "a": [
+    "Zostawiasz, bo buduje oczekiwanie przed faktem",
+    "Skreślasz i od razu podajesz to, co miało zaskoczyć",
+    "Przenosisz je na koniec, żeby domknęło wpis"
+   ],
+   "ok": 1,
+   "why": "Zapowiedź zaskoczenia to zapychacz. Zaskakuje fakt albo scena, nie obietnica, że zaraz będzie zaskakująco."
+  }
  ]
 }
