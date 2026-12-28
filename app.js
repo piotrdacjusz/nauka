@@ -228,9 +228,9 @@ function trasa() {
   Q = null; S = wczytaj();
   const h = location.hash.replace(/\?.*$/, "");
   let m;
-  if ((m = h.match(/^#\/k\/(\w+)$/))) ekranKurs(m[1]);
+  if ((m = h.match(/^#\/k\/([\w-]+)$/))) ekranKurs(m[1]);
   else if (h === "#/powtorka") startQuiz("powtorka");
-  else if ((m = h.match(/^#\/quiz\/(\w+)(?:\/(\w+))?$/))) startQuiz("trening", m[1], m[2]);
+  else if ((m = h.match(/^#\/quiz\/([\w-]+)(?:\/([\w-]+))?$/))) startQuiz("trening", m[1], m[2]);
   else if (h === "#/kopia") ekranKopia();
   else ekranStart();
 }
