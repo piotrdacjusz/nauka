@@ -674,5 +674,57 @@
    "ok": 2,
    "why": "Zacznij od końca: scena zatrzymuje kciuk szybciej niż pytanie „pamiętasz…?”. Na koniec zostaje sposób, czyli kurs."
   }
+ ],
+ "cw-14-krotki-film": [
+  {
+   "q": "Kuba co wieczór czyta notatki trzy razy. Które „aż w końcu” daje prawdziwą przemianę?",
+   "a": [
+    "Aż w końcu czyta je czwarty raz, tym razem z kubkiem kakao",
+    "Aż w końcu zamyka zeszyt i pisze z pamięci trzy rzeczy",
+    "Aż w końcu rodzice kupują mu kurs szybkiego czytania"
+   ],
+   "ok": 1,
+   "why": "Pierwsza zmienia dekorację, trzecia to zakup. Tylko w drugiej Kuba robi coś inaczej niż każdego wieczoru."
+  },
+  {
+   "q": "Ćwiczysz akty Fielda na filmie 60 s. Jaki podział przyjmujesz w tym zadaniu?",
+   "a": [
+    "Około 15 s na świat i kłopot, 30 s na zmaganie, 15 s na rozwiązanie",
+    "Równo po 20 s na świat, na zmaganie i na rozwiązanie",
+    "Około 10 s na świat, 40 s na zmaganie i 10 s na rozwiązanie"
+   ],
+   "ok": 0,
+   "why": "Field liczy akty mniej więcej 1 : 2 : 1. To proporcja do ćwiczenia, środek jest najdłuższy."
+  },
+  {
+   "q": "Który początek filmu buduje napięcie po hitchcockowsku?",
+   "a": [
+    "Kuba wkuwa cały wieczór, a w ostatnim kadrze widać, że to nie ten rozdział",
+    "Kuba wkuwa cały wieczór przy coraz głośniejszej muzyce, rano biegnie na sprawdzian",
+    "Na telefonie wiadomość „jutro ułamki”, a Kuba otwiera geometrię i wkuwa cały wieczór"
+   ],
+   "ok": 2,
+   "why": "Widz wie o pomyłce od pierwszego kadru i wie, że jutro sprawdzian. Pierwsza wersja to zaskoczenie, druga to sam nastrój."
+  },
+  {
+   "q": "Który start sprawia najszybciej, że widzowi zależy na bohaterze, jak chce Stanton?",
+   "a": [
+    "Lektor mówi, ilu ósmoklasistów co roku boi się matematyki",
+    "Kuba chowa kartkówkę z jedynką do plecaka, zanim tata wejdzie do pokoju",
+    "Kuba siedzi w ławce, a na tablicy wisi wzór na pole koła"
+   ],
+   "ok": 1,
+   "why": "Sekret przed tatą daje powód, żeby Kubie kibicować. Liczba i sam kadr z ławki nikogo nie wiążą z bohaterem."
+  },
+  {
+   "q": "W Twojej reklamie chłopak mówi „no… wszystko”, a potem wchodzi badanie z 2013 roku. Co robisz w filmie 60 s?",
+   "a": [
+    "Zostawiasz badanie, ale skracasz je do jednego zdania w środku",
+    "Kończysz na „no… wszystko” i dajesz planszę z ceną kursu",
+    "Zostajesz z chłopakiem do końca i pokazujesz, co robi inaczej"
+   ],
+   "ok": 2,
+   "why": "Akt pierwszy już masz. Film potrzebuje zwrotu i przemiany tego samego bohatera, badanie może wejść jako dowód po historii."
+  }
  ]
 }
