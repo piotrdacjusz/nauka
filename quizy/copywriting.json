@@ -154,5 +154,57 @@
    "ok": 2,
    "why": "Liczba ma mieć jedno źródło i być wszędzie taka sama. Średnia z dwóch niesprawdzonych liczb to trzecia niesprawdzona."
   }
+ ],
+ "cw-04-ciecie": [
+  {
+   "q": "Które cięcie zdania „Zajęcia, które odbędą się w sobotę 12 kwietnia o godz. 10, zostały przeniesione do sali 4” jest dobre?",
+   "a": [
+    "Zajęcia zostały przeniesione do sali 4",
+    "W sobotę 12 kwietnia o 10 zajęcia są w sali 4",
+    "Zajęcia w sobotę zostały przeniesione do sali 4"
+   ],
+   "ok": 1,
+   "why": "Zostaje data, godzina i sala, a znika strona bierna i „które”. Pozostałe są krótsze, ale gubią fakt."
+  },
+  {
+   "q": "Czego Strunk NIE każe robić, kiedy pisze „omit needless words”?",
+   "a": [
+    "Wyrzucać słów, które nic nie robią",
+    "Pisać samymi krótkimi zdaniami i wycinać szczegóły",
+    "Wyrzucać zdań, bez których akapit się obejdzie"
+   ],
+   "ok": 1,
+   "why": "Sam zastrzega, że zdania mogą być długie, a szczegóły zostają. Ma pracować każde słowo."
+  },
+  {
+   "q": "Jak Owsiany każe redagować tekst?",
+   "a": [
+    "Wszystko naraz, w jednym uważnym czytaniu",
+    "W trakcie pisania, zdanie po zdaniu",
+    "Po jednej kategorii błędu naraz, w kilku przejściach"
+   ],
+   "ok": 2,
+   "why": "Kto szuka wszystkiego naraz, nie znajduje niczego. Najpierw korekta, potem prostota, logika i flow."
+  },
+  {
+   "q": "Która wersja zdania „Materiały zostały przygotowane przez ekspertów” mówi to samo krócej?",
+   "a": [
+    "Eksperci przygotowali materiały",
+    "Materiały są już przygotowane",
+    "Przygotowaliśmy dla ciebie materiały"
+   ],
+   "ok": 0,
+   "why": "Strona bierna podaje tu wykonawcę, tylko dłużej. Czynnie wychodzi ta sama informacja w trzech słowach. Pozostałe gubią ekspertów albo zmieniają, kto pracował."
+  },
+  {
+   "q": "Tniesz reklamę. Które cięcie jest lepsze?",
+   "a": [
+    "Wyrzucasz cenę z terminem i zostawiasz oba żarty",
+    "Skracasz oba żarty do połowy i zostawiasz resztę",
+    "Wyrzucasz drugi żart i zostawiasz cenę z terminem"
+   ],
+   "ok": 2,
+   "why": "Fakty, bez których klient nie kupi, zostają. Drugi żart, bez którego nikt nie zrozumie mniej, idzie do pliku na następną reklamę."
+  }
  ]
 }
