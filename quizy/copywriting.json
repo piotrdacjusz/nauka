@@ -570,5 +570,57 @@
    "ok": 0,
    "why": "U Gawande'a lista jest krótka, na konkretny moment i składa się z kroków. Miejsce na spis modułów jest na landingu."
   }
+ ],
+ "cw-12-scenariusz-reklamy-wideo": [
+  {
+   "q": "Jakie zadanie stało przed kampanią „got milk?”?",
+   "a": [
+    "Przekonać do mleka ludzi, którzy w ogóle go nie pili",
+    "Sprawić, żeby ci, którzy już piją mleko, pili częściej",
+    "Przypomnieć wszystkim, że mleko jest zdrowe i ma wapń"
+   ],
+   "ok": 1,
+   "why": "Większość Kalifornijczyków deklarowała, że pije mleko, a o zdrowiu i tak wiedzieli. Rosnąć mogła częstotliwość."
+  },
+  {
+   "q": "Który wgląd z grupy fokusowej stał za spotem „Aaron Burr”?",
+   "a": [
+    "O mleku myślimy dopiero wtedy, gdy go zabraknie",
+    "Mleko kojarzy się z dzieciństwem i z domem rodzinnym",
+    "Mleko kupuje się z przyzwyczajenia, a nie z wyboru"
+   ],
+   "ok": 0,
+   "why": "Spot pokazuje pusty karton w najgorszym momencie. Brak produktu sprzedaje produkt."
+  },
+  {
+   "q": "Trzy zakończenia spotu o koncentracji. Które kończy na mocnym akcencie, jak radzą Goodby i Silverstein?",
+   "a": [
+    "Uczeń kończy lekcję, na ekranie logo i adres strony",
+    "Lektor mówi, że skupienia da się nauczyć w tydzień",
+    "Uczeń zamyka zeszyt po kwadransie, a mama zasypia nad jego książką"
+   ],
+   "ok": 2,
+   "why": "Tylko trzecie ma puentę z humorem w obrazie. Dwa pozostałe kończą informacją, której nie ma czym zagrać."
+  },
+  {
+   "q": "Na wykresie czasu nad osią jest tekst lektora od 5. do 12. sekundy, a pod osią w tym miejscu pusto. Co to znaczy?",
+   "a": [
+    "Tekst jest za długi i trzeba go skrócić o połowę",
+    "Lektor mówi coś, do czego widz nie ma żadnego kadru",
+    "Obraz odpoczywa, więc spot ma w tym miejscu dobre tempo"
+   ],
+   "ok": 1,
+   "why": "Wykres pokazuje dziurę: słowa bez obrazu. Najpierw dopisz kadr, dopiero potem sprawdzaj stoperem, czy trzeba ciąć."
+  },
+  {
+   "q": "Pierwszy kadr reklamy o koncentracji. Który zadziała u kogoś, kto ogląda bez dźwięku?",
+   "a": [
+    "Piotr patrzy w kamerę i mówi: „Pogadajmy o skupieniu”",
+    "Plansza „Pogotowie koncentracji” na tle biurka i zeszytu",
+    "Telefon wibruje i zsuwa się z biurka, napis: „Szósty raz w kwadrans”"
+   ],
+   "ok": 2,
+   "why": "Ruch zatrzymuje kciuk, a napis działa bez dźwięku. Twarz bez dźwięku nic nie mówi, a plansza z nazwą to logo."
+  }
  ]
 }
