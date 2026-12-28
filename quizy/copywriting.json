@@ -206,5 +206,57 @@
    "ok": 2,
    "why": "Fakty, bez których klient nie kupi, zostają. Drugi żart, bez którego nikt nie zrozumie mniej, idzie do pliku na następną reklamę."
   }
+ ],
+ "cw-05-reklama-meta": [
+  {
+   "q": "Co według Schwartza potrafi tekst reklamy?",
+   "a": [
+    "Stworzyć pragnienie, którego wcześniej nie było",
+    "Wzmocnić strach, żeby ludzie szybciej kupili",
+    "Skierować pragnienie, które ludzie już mają, na konkretny produkt"
+   ],
+   "ok": 2,
+   "why": "Reklama nie wymyśla lęku ani marzenia. Bierze to, co już jest, i pokazuje jedno wyjście."
+  },
+  {
+   "q": "Rodzic wczoraj dodał pakiet do koszyka i nie zapłacił. Od czego zaczynasz reklamę?",
+   "a": [
+    "Od ceny i terminu",
+    "Od historii z warsztatów",
+    "Od pytania, czy dziecko ma problem z nauką"
+   ],
+   "ok": 0,
+   "why": "Zna produkt i chce go kupić, czyli jest najbardziej świadomy. Czeka na konkret i powód, żeby dokończyć dziś."
+  },
+  {
+   "q": "Trzy kroki Bossego to:",
+   "a": [
+    "Problem, historia, badanie",
+    "Co mam, co ci to da, co zrobić",
+    "Uwaga, zainteresowanie, pragnienie"
+   ],
+   "ok": 1,
+   "why": "Każde zdanie ma jedno zadanie. To szkielet wersji na 40 słów i końcówki długiej reklamy."
+  },
+  {
+   "q": "Co robi list Conroya dla „Wall Street Journal”, zanim powie o gazecie?",
+   "a": [
+    "Wylicza działy gazety i ich autorów",
+    "Opowiada o dwóch absolwentach, z których po latach tylko jeden został prezesem",
+    "Porównuje cenę prenumeraty z ceną kioskową"
+   ],
+   "ok": 1,
+   "why": "Najpierw scena i zwrot, które budzą pytanie „co zrobił inaczej?”. Gazeta pojawia się dopiero jako odpowiedź."
+  },
+  {
+   "q": "Dlaczego list Conroya nie wymienia działów i kolumn gazety?",
+   "a": [
+    "Bo działy zmieniały się co roku i list by się zestarzał",
+    "Bo redakcja nie pozwoliła ich opisywać w reklamie",
+    "Bo sprzedaje jedną obietnicę, a nie spis treści"
+   ],
+   "ok": 2,
+   "why": "Spis działów to katalog. List trzyma jedną obietnicę od pierwszego do ostatniego zdania."
+  }
  ]
 }
