@@ -102,5 +102,57 @@
    "ok": 1,
    "why": "Druga mówi, co rodzic zobaczy i dlaczego teraz. Pierwsza nic nie obiecuje, trzecia dalej podsuwa „jeśli”."
   }
+ ],
+ "cw-03-jedna-obietnica": [
+  {
+   "q": "Co Reeves rozumiał przez USP?",
+   "a": [
+    "Najniższą cenę, której konkurencja nie przebije",
+    "Jedną obietnicę, której konkurencja nie składa",
+    "Listę zalet, których konkurencja nie ma"
+   ],
+   "ok": 1,
+   "why": "Jedna, wyróżniająca i powtarzana. Lista zalet rozmywa, a cena nie jest obietnicą korzyści."
+  },
+  {
+   "q": "Hopkins opisał mycie butelek parą, choć robiły to wszystkie browary. Dlaczego to zadziałało?",
+   "a": [
+    "Bo pierwszy konkretnie opisał proces, o którym inni milczeli",
+    "Bo jako jedyny zarzucił konkurentom brudne butelki",
+    "Bo browar wprowadził nową technologię mycia butelek"
+   ],
+   "ok": 0,
+   "why": "Obietnica należy do tego, kto pierwszy ją konkretnie opisze. Nie trzeba było nikogo oczerniać ani niczego wymyślać."
+  },
+  {
+   "q": "Który opis kursu pokazuje rezultat dla rodzica, a nie samą cechę?",
+   "a": [
+    "Kurs ma 45 lekcji po 5 minut i jedno zadanie na kartce po każdej.",
+    "Krótkie lekcje sprawią, że dziecko będzie się uczyć lepiej i chętniej.",
+    "Lekcja trwa 5 minut, więc dziecko robi ją w autobusie, a wieczór macie wolny."
+   ],
+   "ok": 2,
+   "why": "Trzeci przepuszcza cechę przez „i co z tego?” aż do sceny z życia. Pierwszy to same cechy, drugi obietnica bez konkretu."
+  },
+  {
+   "q": "Ogilvy napisał o zegarze zamiast o „cichym aucie”. Którą zasadę to pokazuje?",
+   "a": [
+    "Reklama luksusowego auta musi mówić językiem inżyniera",
+    "Fakt, który czytelnik sam przelicza na korzyść, działa mocniej niż przymiotnik",
+    "Nagłówek z liczbą zawsze przyciąga więcej czytelników"
+   ],
+   "ok": 1,
+   "why": "„Cichy” to opinia. Tykanie zegara przy 60 milach na godzinę to fakt, z którego czytelnik sam wyciąga wniosek."
+  },
+  {
+   "q": "Na Twoim landingu stoi raz 84%, a raz 86% ukończeń. Co robisz?",
+   "a": [
+    "Zostawiasz obie, różnica dwóch punktów nic nie zmienia",
+    "Wpisujesz 85% jako bezpieczny środek",
+    "Sprawdzasz w logach platformy i wpisujesz wszędzie jedną"
+   ],
+   "ok": 2,
+   "why": "Liczba ma mieć jedno źródło i być wszędzie taka sama. Średnia z dwóch niesprawdzonych liczb to trzecia niesprawdzona."
+  }
  ]
 }
