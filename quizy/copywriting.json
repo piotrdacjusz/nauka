@@ -788,5 +788,57 @@
    "ok": 0,
    "why": "Druga zgubiła „warto”, ale weszła w kontrast „to nie X, to Y”. Trzecia jest poprawna i mogłaby stać w każdej broszurze."
   }
+ ],
+ "cw-16-portfolio": [
+  {
+   "q": "Co pokazuje historia Caplesa o reklamie, która sprzedała 19,5 raza więcej niż druga?",
+   "a": [
+    "Że większa reklama zawsze sprzedaje lepiej",
+    "Że różnicę robi trafiony argument, a sprawdzi go tylko test",
+    "Że zdjęcia sprzedają lepiej niż sam tekst"
+   ],
+   "ok": 1,
+   "why": "Obie reklamy miały to samo miejsce i tę samą gazetę. Różnił je argument, a różnicę pokazała dopiero liczba."
+  },
+  {
+   "q": "Po co Hopkins wkładał do reklam kupony z oznaczeniem?",
+   "a": [
+    "Żeby policzyć, która reklama naprawdę sprzedaje",
+    "Żeby reklama wyglądała poważniej",
+    "Żeby klient miał zniżkę na następny zakup"
+   ],
+   "ok": 0,
+   "why": "Kupon z numerem mówił, z której reklamy przyszedł klient. Duże pieniądze szły dopiero za zwycięzcą."
+  },
+  {
+   "q": "Jak King każe przejść od pierwszej wersji do drugiej?",
+   "a": [
+    "Pierwszą od razu pokazać czytelnikom, drugą pisać po ich uwagach",
+    "Pisać obie przy otwartych drzwiach, od razu myśląc o czytelniku",
+    "Pierwszą pisać dla siebie, a w drugiej wyciąć mniej więcej 10%"
+   ],
+   "ok": 2,
+   "why": "Zamknięte drzwi przy pisaniu, otwarte przy redakcji. Minus 10% to wzór, który dostał od redaktora; u ciebie to ćwiczenie."
+  },
+  {
+   "q": "Test A/B w Mecie, równe budżety, tydzień. A: 2 000 wyświetleń, 9 zakupów. B: 2 000 wyświetleń, 12 zakupów. Co wpisujesz do portfolio?",
+   "a": [
+    "B wygrał, przenoszę cały budżet na B i zamykam test",
+    "Wynik nierozstrzygnięty: za mało zakupów, test trwa albo go powtarzam",
+    "A przegrał, więc jego hook wyrzucam i piszę nowy od zera"
+   ],
+   "ok": 1,
+   "why": "Dziewięć i dwanaście zakupów to różnica, która łatwo wychodzi przypadkiem. Zapisujesz liczby i „nierozstrzygnięte”, zamiast ogłaszać zwycięzcę."
+  },
+  {
+   "q": "W twoich ćwiczeniach wracała ta sama słabość. Którą wersję końcówki reklamy redakcja portfolio przepuści?",
+   "a": [
+    "„Bez stresu, bez nerwów, bez głupich błędów. Kliknij i sprawdź.”",
+    "„W kwietniu syn sam sprawdza arkusz z listą i oddaje go spokojnie. Kliknij i zobacz listę.”",
+    "„Twoje dziecko poczuje się pewniej i będzie zadowolone. Kliknij i sprawdź.”"
+   ],
+   "ok": 1,
+   "why": "Pierwsza to wyliczanka „bez…, bez…”, trzecia nazywa stan zamiast przemiany. Tylko druga pokazuje, co dziecko robi inaczej."
+  }
  ]
 }
