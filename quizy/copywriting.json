@@ -892,5 +892,57 @@
    "ok": 2,
    "why": "Powroty, gdy coś umknęło, pomagają rozumieć, więc ich blokowanie nie jest celem. Numerek oszczędza tylko szukania miejsca, i to jest payoff."
   }
+ ],
+ "rs-02-przemiana-przed-i-po": [
+  {
+   "q": "Caples: „Śmiali się, kiedy siadałem do pianina. Ale kiedy zacząłem grać!…”. Co z tego bierzesz do rolki z przemianą?",
+   "a": [
+    "Wynik „po” podany w pierwszym zdaniu, żeby widz od razu wiedział, ile zyska",
+    "Scenę „przed”, którą widać, i zwrot, po którym widz chce wiedzieć, jak to się stało",
+    "Opis metody krok po kroku, żeby widz mógł ją od razu powtórzyć"
+   ],
+   "ok": 1,
+   "why": "Caples sprzedaje przemianę: wstyd przed, zaskoczenie po. Wynik na starcie zabija ciekawość, a instrukcja to już nie historia."
+  },
+  {
+   "q": "Rolka z żółtym podręcznikiem. Co na końcu najlepiej mówi „po” bez komentarza?",
+   "a": [
+    "Zakreślacz, który po kilku tygodniach dalej jest prawie pełny",
+    "Plansza z liczbą zaliczonych kolokwiów w semestrze",
+    "Nowy zakreślacz w innym kolorze leżący na biurku"
+   ],
+   "ok": 0,
+   "why": "Ten sam przedmiot w nowym stanie pokazuje zmianę. Plansza to dodatek z zewnątrz, a nowy kolor nie mówi, co się zmieniło."
+  },
+  {
+   "q": "Który tekst ma przemianę, a nie tylko radę?",
+   "a": [
+    "Zakreślaj mniej, a z każdej strony zapamiętasz więcej.",
+    "Najlepsi studenci zaznaczają jedno zdanie na stronę.",
+    "W październiku zakreślałem wszystko. Dziś na marginesie mam po dwa słowa."
+   ],
+   "ok": 2,
+   "why": "Tylko trzeci ma „przed” i „po”. Dwa pierwsze to porady, bez sceny i bez zmiany."
+  },
+  {
+   "q": "Twoja wersja rolki z włoskim kryminałem. Co musi być prawdziwe, żeby ją nagrać?",
+   "a": [
+    "Liczby stron i minut, a resztę można wymyślić dla rytmu",
+    "Całe zdarzenie: co robiłeś przed, co zmieniłeś, dlaczego i co z tego wyszło",
+    "Zakończenie, bo to ono zostaje widzowi w głowie"
+   ],
+   "ok": 1,
+   "why": "Mówisz o sobie, więc zmyślona przemiana jest świadectwem bez pokrycia. Podmiana samych liczb nie wystarcza."
+  },
+  {
+   "q": "Chcesz w rolce pokazać, że czytasz sprawniej niż miesiąc temu. Co jest uczciwym pomiarem?",
+   "a": [
+    "Strony przeczytane przy gotowaniu jajka, dziś i miesiąc temu",
+    "Rozdziały przeczytane w tygodniu, bo rozdział to stała jednostka",
+    "Słowa na minutę na podobnym, nowym tekście i kilka pytań o treść"
+   ],
+   "ok": 2,
+   "why": "Strony i rozdziały mają różną długość i trudność. Liczysz słowa na porównywalnym tekście i sprawdzasz, ile zrozumiałeś."
+  }
  ]
 }
