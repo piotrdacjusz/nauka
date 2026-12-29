@@ -81,6 +81,7 @@ function ekranStart() {
     <p>${zrob} z ${wszystkie} lekcji za Tobą</p>
   </header>
   <main>
+    ${KURSY.filter(k => k.naGorze).map(k => `<a class="kafel" href="${k.naGorze.url}"><b>${esc(k.naGorze.t)}</b><small>${esc(k.naGorze.opis || "")}</small></a>`).join("")}
     <a class="powt ${due.length ? "" : "pusta"}" href="${due.length ? "#/powtorka" : "#/"}">
       <span class="licz">${due.length}</span>
       <span class="opis">${due.length ? `<b>do powtórki dziś</b><small>pytania z ${lekcjeDue} lekcji · ok. ${Math.max(1, Math.round(Math.min(due.length, NA_SESJE) * 0.4))} min</small>` : `<b>dziś czysto</b><small>${nast ? `następna powtórka ${kiedy(dniDo(nast))}` : "oznacz lekcję jako zrobioną, a pytania wrócą jutro"}</small>`}</span>
@@ -109,6 +110,7 @@ function ekranKurs(kid) {
     ${pasek(z, k.lekcje.length)}<p class="ile">${z} z ${k.lekcje.length} lekcji</p>
   </header>
   <main>
+    ${k.naGorze ? `<a class="kafel" href="${k.naGorze.url}"><b>${esc(k.naGorze.t)}</b><small>${esc(k.naGorze.opis || "")}</small></a>` : ""}
     ${n ? `<section class="nast">
       <span class="etyk">następna lekcja</span>
       <h2>${esc(n.t)}</h2>

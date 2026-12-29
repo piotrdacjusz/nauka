@@ -568,6 +568,11 @@
     "url": "https://piotrdacjusz.github.io/nauka/copywriting/nagr-04-instrukcja-fotel-minutnik.html"
    }
   ],
-  "grupa": "zawodowe"
+  "grupa": "zawodowe",
+  "naGorze": {
+   "t": "▶ Rolki do nagrania 30.12 (15)",
+   "opis": "5 partii po 3 rolki, plan nagrań",
+   "url": "rolki/"
+  }
  }
 ]
