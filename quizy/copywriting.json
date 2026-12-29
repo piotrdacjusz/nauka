@@ -1048,5 +1048,57 @@
    "ok": 0,
    "why": "Cudzy wynik nie jest obietnicą, a tempo bez rozumienia nic nie dowodzi. Porównanie ze średnią bez zakresu łatwo przekłamać, a zaokrąglanie w górę to zmyślanie."
   }
+ ],
+ "rs-05-ziarno-i-payoff": [
+  {
+   "q": "Rolka zaczyna się od „Zważyłem tę książkę, bo chciałem wiedzieć, ile wieczorów mi zabierze”. Kiedy pada wyjaśnienie?",
+   "a": [
+    "W środku rolki, gdy widz zdążył już zgadywać, a po nim jest jeszcze czynność",
+    "W drugim zdaniu, żeby widz od razu wiedział, czego dotyczy cała rolka",
+    "W ostatnim zdaniu, żeby widz musiał zostać do samego końca filmu"
+   ],
+   "ok": 0,
+   "why": "Kryterium modułu: nie w pierwszych dwóch zdaniach i nie w ostatnim. Za wcześnie zamyka pętlę, a w ostatnim zdaniu nie ma już miejsca na czynność."
+  },
+  {
+   "q": "Które zdanie w środku rolki działa jak ziarno Sugarmana?",
+   "a": [
+    "Liczba słów na stronie zależy od wydania i czcionki.",
+    "Wyszło osiemset gramów.",
+    "I tu zaczęły się kłopoty."
+   ],
+   "ok": 2,
+   "why": "Krótkie zdanie, po którym chce się usłyszeć następne. Dwa pozostałe dokładają informację i domykają myśl, więc ciekawość gaśnie."
+  },
+  {
+   "q": "Jak sprawdzić, czy pierwsze zdanie rolki ma ziarno ciekawości?",
+   "a": [
+    "Policzyć słowa, czy hook ma najwyżej czternaście",
+    "Sprawdzić, czy obraz i napis mówią o tym samym",
+    "Dopisać w głowie „teraz myślisz: …?” i zobaczyć, czy jest pytanie"
+   ],
+   "ok": 2,
+   "why": "Długość i zgodność z obrazem też sprawdzasz, ale ziarna nie mierzą. Jeśli po pierwszym zdaniu widz o nic nie pyta, nie ma powodu zostać."
+  },
+  {
+   "q": "Lekcja 9: nie trzymaj wyniku do końca na siłę. Co to znaczy w rolce?",
+   "a": [
+    "Gdy widz ma już swój typ, dajesz odpowiedź, a po niej jeszcze powrót do obrazu i czynność",
+    "Dokładasz drugie ziarno przed odpowiedzią, żeby widz poczekał jeszcze kilka sekund",
+    "Odpowiedź dajesz w pierwszym zdaniu, a resztę rolki poświęcasz na uzasadnienie"
+   ],
+   "ok": 0,
+   "why": "Ziarno ma rozwijać zainteresowanie, nie odwlekać odpowiedzi. Zdanie dodane tylko po to, żeby czekać, widz wyczuwa jak naciąganie."
+  },
+  {
+   "q": "Lekcja 13: hook, wartość, payoff. Ile rzeczy mieści się w środku rolki?",
+   "a": [
+    "Trzy porady, bo z trzech widz coś na pewno zapamięta",
+    "Jedna rzecz, ta, która spłaca pytanie z hooka",
+    "Jedna porada i dwie anegdoty, żeby było śmieszniej"
+   ],
+   "ok": 1,
+   "why": "W środku jest jedna rzecz. Każda następna odsuwa payoff i rozmywa obietnicę z hooka."
+  }
  ]
 }
