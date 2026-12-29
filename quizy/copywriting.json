@@ -1152,5 +1152,47 @@
    "ok": 1,
    "why": "Drugie zaprasza do zabawy we dwoje. Pierwsze i trzecie to przytyk: adresat ma się poczuć gorzej, więc nikt tego nie wyśle bez kłótni."
   }
+ ],
+ "nagr-01-flipchart-biurko-fotel": [
+  {
+   "q": "Masz w rolce liczbę z badania i trzy zastrzeżenia do niej. Gdzie je dajesz?",
+   "a": [
+    "Wszystkie trzy mówisz w rolce, żeby było uczciwie",
+    "Liczbę mówisz krótko, a zastrzeżenia piszesz w opisie pod filmem",
+    "Rezygnujesz z liczby, bo zastrzeżeń jest za dużo"
+   ],
+   "ok": 1,
+   "why": "W mowie zostaje tyle, ile da się powiedzieć jednym oddechem. Uczciwość zapewnia opis, nie wykład w rolce."
+  },
+  {
+   "q": "Na czym polega trik z rolki „W pełni skupiony”?",
+   "a": [
+    "Obraz przeczy słowom: mówię, że jestem skupiony, a ręka przewija telefon",
+    "Mówię szybko, żeby widz nie zdążył przewinąć",
+    "Pokazuję wynik pomiaru tempa na ekranie"
+   ],
+   "ok": 0,
+   "why": "Rozjazd słów i obrazu robi żart w pierwszych sekundach, a tekst tłumaczy, dlaczego widz zna go z własnego biurka."
+  },
+  {
+   "q": "Hook z poduszką podróżną działa najlepiej, gdy pierwsze zdanie…",
+   "a": [
+    "od razu zdradza, że chodzi o zasypianie",
+    "tłumaczy poduszkę, ale zostawia pytanie, dlaczego jest potrzebna",
+    "przedstawia nadawcę i temat rolki"
+   ],
+   "ok": 1,
+   "why": "Dziwny przedmiot stawia pytanie. Zdanie, które od razu na nie odpowiada, zabiera powód, żeby oglądać dalej."
+  },
+  {
+   "q": "Kadr ma 3 sekundy, a pisanie wzoru na flipcharcie trwa dłużej. Co robisz?",
+   "a": [
+    "Zostawiasz pisanie i przyspieszasz film w montażu",
+    "Wzór stoi już na flipcharcie, a ruchem jest podkreślenie wyniku",
+    "Rezygnujesz z flipchartu i mówisz wzór do kamery"
+   ],
+   "ok": 1,
+   "why": "Hook wizualny to jeden szybki ruch. Przygotowany wcześniej flipchart daje kadr bez czekania."
+  }
  ]
 }
