@@ -9,6 +9,12 @@ self.addEventListener("activate", e => e.waitUntil(caches.keys().then(k => Promi
 self.addEventListener("fetch", e => {
   const u = new URL(e.request.url);
   if (e.request.method !== "GET" || u.origin !== location.origin || !u.pathname.startsWith(new URL(self.registration.scope).pathname)) return;
+  // strony, skrypty i dane: najpierw sieć (nowa wersja wchodzi od razu, bez czyszczenia pamięci), pamięć tylko offline; reszta jak dotąd
+  if (e.request.mode === "navigate" || /\.(html|js|json)$/.test(u.pathname) || u.pathname.endsWith("/")) {
+    e.respondWith(caches.open(WERSJA).then(c => fetch(e.request, { cache: "no-cache" }).then(r => { if (r.ok) c.put(e.request, r.clone()); return r; })
+      .catch(() => c.match(e.request, { ignoreSearch: true }))));
+    return;
+  }
   e.respondWith(caches.open(WERSJA).then(async c => {
     const z = await c.match(e.request, { ignoreSearch: true });
     const siec = fetch(e.request).then(r => { if (r.ok) c.put(e.request, r.clone()); return r; }).catch(() => z);
