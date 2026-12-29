@@ -996,5 +996,57 @@
    "ok": 2,
    "why": "Ucho szybciej niż oko łapie zdanie z broszury. Czas i pamięć to też sprawy, ale nie o nie chodzi w tej radzie."
   }
+ ],
+ "rs-04-konkret-i-dowod": [
+  {
+   "q": "Ogilvy napisał, że w Rolls-Roysie przy 60 milach na godzinę najgłośniej tyka zegar. Który hook rolki robi to samo?",
+   "a": [
+    "„Po kursie przeczytasz dwa razy więcej książek w tym samym czasie.”",
+    "„115 słów na minutę na starcie, 435 bez metronomu, tak napisał Wojciech.”",
+    "„Nasi kursanci czytają po kursie kilka razy szybciej niż przed nim.”"
+   ],
+   "ok": 1,
+   "why": "Tylko druga daje fakt ze źródłem, który widz przelicza sam. Pierwsza ma liczbę, ale to obietnica bez źródła; trzecia to ogólnik."
+  },
+  {
+   "q": "Hopkins wygrał reklamą o butelkach mytych parą, choć wszystkie browary tak robiły. Co z tego bierzesz do rolki SC?",
+   "a": [
+    "Pokazujesz, jak się liczy tempo: słowa, razy 60, przez sekundy",
+    "Mówisz, że ćwiczenia układał zespół z wieloletnim doświadczeniem",
+    "Pokazujesz wynik najlepszego kursanta, bo on najmocniej przekonuje"
+   ],
+   "ok": 0,
+   "why": "Obietnica jest twoja, jeśli pierwszy konkretnie opiszesz proces. Doświadczenie zespołu to zapewnienie, a najlepszy wynik to inny trik i łatwo z niego zrobić obietnicę."
+  },
+  {
+   "q": "Levitt: ludzie nie chcą wiertła, chcą dziury. Co jest „dziurą” w rolce o szybkim czytaniu?",
+   "a": [
+    "Wynik 435 słów na minutę, który kursant zapisał w komentarzu",
+    "Tabliczka w muzeum przeczytana do końca, zanim grupa pójdzie dalej",
+    "Ćwiczenie z metronomem, po którym linijki idą równiej i szybciej"
+   ],
+   "ok": 1,
+   "why": "Tempo i metronom to wiertło. Dziura to scena z życia, dla której ktoś w ogóle chce czytać szybciej."
+  },
+  {
+   "q": "W rolce mówisz „18 książek do marca”, a landing, do którego prowadzi, ma „setki zadowolonych kursantów”. Co robisz?",
+   "a": [
+    "Zostawiasz obie liczby, jeśli są prawdziwe, i pilnujesz, żeby obietnica na stronie była ta sama co w rolce",
+    "Zmieniasz landing, żeby powtarzał dokładnie te same liczby, które padają w rolce",
+    "Wycinasz liczbę z rolki, żeby nie odstawała od tego, co stoi na stronie"
+   ],
+   "ok": 0,
+   "why": "Lekcja 7: widz przychodzi z obietnicą z rolki i szuka jej na stronie. Różne prawdziwe liczby mogą stać obok siebie, byle sobie nie przeczyły i wspierały tę samą obietnicę."
+  },
+  {
+   "q": "Masz w rolce liczbę słów na minutę z komentarza kursanta. Czego jeszcze potrzebuje, żeby była uczciwym dowodem?",
+   "a": [
+    "Powiedzenia, że to jego wynik, i sposobu, jak widz sprawdzi swoje rozumienie",
+    "Porównania ze średnią z badań, żeby od razu było widać, że jest wysoka",
+    "Zaokrąglenia w górę i napisu na ekranie, żeby łatwiej ją zapamiętać"
+   ],
+   "ok": 0,
+   "why": "Cudzy wynik nie jest obietnicą, a tempo bez rozumienia nic nie dowodzi. Porównanie ze średnią bez zakresu łatwo przekłamać, a zaokrąglanie w górę to zmyślanie."
+  }
  ]
 }
