@@ -1100,5 +1100,57 @@
    "ok": 1,
    "why": "W środku jest jedna rzecz. Każda następna odsuwa payoff i rozmywa obietnicę z hooka."
   }
+ ],
+ "rs-06-koniec-ktory-sie-wysyla": [
+  {
+   "q": "Które zakończenie rolki najłatwiej komuś wysłać?",
+   "a": [
+    "Wyślij to komuś, kto lubi czytać, bo może mu się przydać.",
+    "Wyślij to osobie z klubu, która jest w połowie, i zacznijcie jutro.",
+    "Wyślij to komuś z klubu książki, bo warto czytać razem."
+   ],
+   "ok": 1,
+   "why": "Tylko drugie ma adresata z sytuacją i wspólną czynność. Pierwsze pasuje do wszystkich, a trzecie ma adresata, ale „bo warto” nie jest powodem."
+  },
+  {
+   "q": "Po co w ostatnim zdaniu „bo”, „żeby” albo wspólna czynność?",
+   "a": [
+    "Daje widzowi powód, który sam przepisze do wiadomości",
+    "Tłumaczy widzowi, dlaczego tobie zależy, żeby rolka poszła dalej",
+    "Łagodzi tryb rozkazujący, żeby prośba brzmiała uprzejmiej"
+   ],
+   "ok": 0,
+   "why": "Szkoła „reason why” z lekcji 2: prośba z powodem działa jak sprzedawca przy ladzie, a widz ma gotowe zdanie do wysłania. Twój interes widza nie obchodzi."
+  },
+  {
+   "q": "Co Wiktor mówi o wezwaniu do działania w materiale organicznym?",
+   "a": [
+    "Nie daje go wcale, bo „zostaw lajka i obserwuj” odbiera wiarygodność",
+    "Daje jedno na końcu, najlepiej „zapisz” albo „wyślij komuś”",
+    "Daje je w pierwszych sekundach, zanim widz zdąży przewinąć"
+   ],
+   "ok": 0,
+   "why": "To jego doświadczenie, nie wynik badania. Jedno wezwanie na końcu radzi Incarnati; „Wyślij to…” jest wariantem, który tu ćwiczysz, a rozstrzygnie test."
+  },
+  {
+   "q": "Kiedy wybierasz adresata rolki?",
+   "a": [
+    "Na końcu, kiedy dopisujesz ostatnie zdanie",
+    "Po pierwszej wersji, kiedy widzisz, o czym wyszła historia",
+    "Na początku, bo historia ma przypominać tę osobę"
+   ],
+   "ok": 2,
+   "why": "Ostatnie zdanie tylko nazywa kogoś, o kim widz myśli od hooka. Adresat doklejony na końcu nie pasuje do historii."
+  },
+  {
+   "q": "Które zakończenie zostawia adresata w dobrym humorze?",
+   "a": [
+    "Wyślij to koledze, który nigdy nie czyta raportów, niech się wstydzi.",
+    "Wyślij to osobie, z którą oglądasz seriale, i sprawdźcie, kto prosi o pauzę.",
+    "Wyślij to osobie, która prosi o pauzę, żeby wreszcie nauczyła się czytać."
+   ],
+   "ok": 1,
+   "why": "Drugie zaprasza do zabawy we dwoje. Pierwsze i trzecie to przytyk: adresat ma się poczuć gorzej, więc nikt tego nie wyśle bez kłótni."
+  }
  ]
 }
