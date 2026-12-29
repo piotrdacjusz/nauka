@@ -1320,5 +1320,47 @@
    "ok": 1,
    "why": "Prawdziwa liczba z jasnym zakresem jest mocna. Uogólnienie to obietnica, której nie da się dotrzymać."
   }
+ ],
+ "nagr-05-wieza-waga-przepis": [
+  {
+   "q": "Napis mówi „18 książek do marca”, a tekst „od stycznia do połowy marca”. Co z tym robisz?",
+   "a": [
+    "Zostawiasz, różnica dwóch tygodni nic nie zmienia",
+    "Ujednolicasz zakres, bo przelicznik musi się zgadzać",
+    "Usuwasz daty i zostawiasz samą liczbę"
+   ],
+   "ok": 1,
+   "why": "Przelicznik działa, gdy da się go sprawdzić. Dwa różne zakresy czasu podważają rachunek."
+  },
+  {
+   "q": "Gdzie w rolce „Ile waży wieczór?” powinna paść odpowiedź w wieczorach?",
+   "a": [
+    "W pierwszym zdaniu",
+    "W środku, obok wyniku w godzinach",
+    "W ostatnim zdaniu, jako puenta"
+   ],
+   "ok": 1,
+   "why": "Pytanie z napisu trzyma widza do środka. Odpowiedź na końcu przychodzi za późno, bo widz już przewinął."
+  },
+  {
+   "q": "Które zakończenie rolki o przepisie najlepiej opisuje adresata?",
+   "a": [
+    "Wyślij to komuś, kto gotuje",
+    "Wyślij to osobie, z którą ostatnio odkryliście, że mięso miało się marynować od wczoraj",
+    "Wyślij to wszystkim, którzy lubią jeść"
+   ],
+   "ok": 1,
+   "why": "Adresat z waszej wspólnej wpadki to konkretna osoba. „Ktoś, kto gotuje” to prawie każdy."
+  },
+  {
+   "q": "Tempo 250 słów na minutę w rachunku to przykład. Jak to powiedzieć?",
+   "a": [
+    "Nie mówić, widz się domyśli",
+    "Powiedzieć, że to przykład, i każ policzyć z własnym tempem",
+    "Podać średnią dla Polski"
+   ],
+   "ok": 1,
+   "why": "Widz bez zastrzeżenia weźmie liczbę za swoją. Własne tempo robi z rachunku narzędzie, a nie porównanie."
+  }
  ]
 }
