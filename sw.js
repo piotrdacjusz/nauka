@@ -1,5 +1,5 @@
 // Offline: najpierw pamięć podręczna, w tle dociąga nowszą wersję
-const WERSJA = "nauka-32";
+const WERSJA = "nauka-33";
 const PLIKI = ["./", "index.html", "app.js", "ikony.js", "kursy.json", "manifest.webmanifest", "copywriting/cw-16-portfolio.html", "copywriting/cw-15-wlasny-glos.html", "copywriting/cw-14-krotki-film.html", "copywriting/cw-13-rolka.html", "copywriting/cw-12-scenariusz-reklamy-wideo.html", "copywriting/cw-11-karuzela-do-zapisania.html", "copywriting/cw-10-pierwszy-slajd.html", "copywriting/cw-09-wpis-do-konca.html", "copywriting/cw-08-tytul-i-lead.html", "copywriting/cw-07-landing.html", "copywriting/cw-06-hook.html", "copywriting/cw-05-reklama-meta.html", "copywriting/cw-04-ciecie.html", "copywriting/cw-03-jedna-obietnica.html", "copywriting/cw-02-jedna-prosba.html", "copywriting/cw-01-pierwsze-zdanie.html", "quizy/copywriting.json", "postep.js",
   "quizy/gw.json", "quizy/chemia.json", "quizy/matematyka.json", "quizy/rysunek.json", "quizy/bhp.json", "quizy/ti.json", "quizy/owi.json", "quizy/animacje.json",
   "fonty/lato-latin-400-normal.woff2", "fonty/lato-latin-ext-400-normal.woff2", "fonty/lato-latin-900-normal.woff2", "fonty/lato-latin-ext-900-normal.woff2",
