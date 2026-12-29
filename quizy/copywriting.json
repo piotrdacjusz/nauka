@@ -1278,5 +1278,47 @@
    "ok": 1,
    "why": "Dowód w kadrze działa w sekundę. Liczba w tekście przychodzi później i trzeba ją usłyszeć."
   }
+ ],
+ "nagr-04-instrukcja-fotel-minutnik": [
+  {
+   "q": "Kadr pokazuje pralkę z błędem E21. Co powinno zrobić pierwsze zdanie?",
+   "a": [
+    "Powiedzieć, że pralka pokazuje błąd E21",
+    "Dołożyć szczegół, którego nie widać, na przykład ile stron instrukcji już przeczytałeś",
+    "Przedstawić temat rolki"
+   ],
+   "ok": 1,
+   "why": "Obraz już pokazał błąd. Zdanie, które go powtarza, marnuje pierwszą sekundę słuchacza."
+  },
+  {
+   "q": "Jak najprościej pokazać przemianę w rolce z pilotem?",
+   "a": [
+    "Ostatnie ujęcie w tym samym fotelu, z tą samą książką i pilotem, ale z innym gestem",
+    "Powiedzieć na końcu, że teraz czytasz więcej",
+    "Pokazać nową książkę w księgarni"
+   ],
+   "ok": 0,
+   "why": "Pełne koło: to samo miejsce i rekwizyt, zmienia się tylko to, co bohater z nimi robi. Widz widzi różnicę, nie musi jej słuchać."
+  },
+  {
+   "q": "Napis „10 minut, 80 słów” mówi o różnicy w tempie czytania. Co w nim nie gra?",
+   "a": [
+    "Jest za krótki",
+    "Gubi jednostkę: to 80 słów na minutę",
+    "Nie ma w nim nazwy kursu"
+   ],
+   "ok": 1,
+   "why": "Bez jednostki widz zrozumie liczbę źle. Miara z życia działa tylko wtedy, gdy rachunek da się sprawdzić."
+  },
+  {
+   "q": "Masz wynik jednego kursanta: 196, a potem 276 słów na minutę. Jak o nim mówić uczciwie?",
+   "a": [
+    "Jako typowy efekt kursu",
+    "Jako jeden pomiar jednej osoby, od razu przy liczbach",
+    "Bez liczb, bo jeden wynik niczego nie dowodzi"
+   ],
+   "ok": 1,
+   "why": "Prawdziwa liczba z jasnym zakresem jest mocna. Uogólnienie to obietnica, której nie da się dotrzymać."
+  }
  ]
 }
