@@ -1236,5 +1236,47 @@
    "ok": 1,
    "why": "Napis i zdanie mogą grać razem, ale nie muszą się dublować. Napis-pytanie dokłada drugą warstwę hooka."
   }
+ ],
+ "nagr-03-sluchawki-wieza-okno": [
+  {
+   "q": "Napis na ekranie mówi „Czytam z refrenem”, a widać człowieka śpiewającego nad książką. Co poprawiasz?",
+   "a": [
+    "Napis zostaje, bo widz bez dźwięku musi wiedzieć, co się dzieje",
+    "Napis zadaje pytanie o skutek, na które odpowie tekst",
+    "Usuwasz napis, bo obraz wystarczy"
+   ],
+   "ok": 1,
+   "why": "Trzy warstwy hooka mówią o tym samym, ale każda coś dokłada. Napis, który nazywa obraz, nic nie dokłada."
+  },
+  {
+   "q": "Kiedy ręce mają obalić deklarację „zawsze kończę, co zaczynam”?",
+   "a": [
+    "W tej samej sekundzie, w której ją wypowiadasz",
+    "Zaraz po niej, w osobnym ujęciu",
+    "Na końcu rolki, jako puenta"
+   ],
+   "ok": 0,
+   "why": "Rozjazd śmieszy najbardziej, gdy słowa i czyn padają naraz. Po kolei to już dwie osobne informacje."
+  },
+  {
+   "q": "W rolce o oknie hook ma podsunąć fałszywy trop. Gdzie pada prawdziwy powód?",
+   "a": [
+    "W napisie, żeby nikt się nie pomylił",
+    "W środku rolki",
+    "W ostatnim zdaniu, razem z wezwaniem"
+   ],
+   "ok": 1,
+   "why": "Fałszywy trop trzyma widza, dopóki środek go nie odwróci. W napisie zabija trop, w ostatnim zdaniu przychodzi za późno."
+  },
+  {
+   "q": "Widz ma uwierzyć, że wieża przy fotelu to książki zaczęte. Co to pokazuje najszybciej?",
+   "a": [
+    "Liczba książek powiedziana w tekście",
+    "Zakładki tuż za początkiem kilku tomów",
+    "Tytuły książek przeczytane na głos"
+   ],
+   "ok": 1,
+   "why": "Dowód w kadrze działa w sekundę. Liczba w tekście przychodzi później i trzeba ją usłyszeć."
+  }
  ]
 }
