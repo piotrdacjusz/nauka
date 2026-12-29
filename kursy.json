@@ -50,7 +50,8 @@
     "t": "Kolokwium 20.12 — wariant 2",
     "url": "https://piotrdacjusz.github.io/gw-nauka/#r9"
    }
-  ]
+  ],
+  "grupa": "studia"
  },
  {
   "id": "chemia",
@@ -108,7 +109,8 @@
     "t": "Mol, masa molowa, objętość molowa",
     "url": "https://piotrdacjusz.github.io/chemia-nauka/#r9"
    }
-  ]
+  ],
+  "grupa": "studia"
  },
  {
   "id": "matematyka",
@@ -161,7 +163,8 @@
     "t": "Pochodna iloczynu, ilorazu i funkcji złożonej",
     "url": "https://piotrdacjusz.github.io/studia-nauka/matematyka/m9.html"
    }
-  ]
+  ],
+  "grupa": "studia"
  },
  {
   "id": "rysunek",
@@ -224,7 +227,8 @@
     "t": "Wymiarowanie",
     "url": "https://piotrdacjusz.github.io/studia-nauka/rysunek/r11.html"
    }
-  ]
+  ],
+  "grupa": "studia"
  },
  {
   "id": "bhp",
@@ -282,7 +286,8 @@
     "t": "Ergonomia i stanowisko przy komputerze",
     "url": "https://piotrdacjusz.github.io/studia-nauka/bhp/b10.html"
    }
-  ]
+  ],
+  "grupa": "studia"
  },
  {
   "id": "ti",
@@ -340,7 +345,8 @@
     "t": "Sztuczna inteligencja: jak działa i jakie narzędzia",
     "url": "https://piotrdacjusz.github.io/studia-nauka/ti/t10.html"
    }
-  ]
+  ],
+  "grupa": "studia"
  },
  {
   "id": "owi",
@@ -398,7 +404,8 @@
     "t": "Naruszenia: roszczenia, kary, wizerunek",
     "url": "https://piotrdacjusz.github.io/studia-nauka/owi/o10.html"
    }
-  ]
+  ],
+  "grupa": "studia"
  },
  {
   "id": "animacje",
@@ -421,7 +428,8 @@
     "t": "Ocena i narzędzia",
     "url": "https://piotrdacjusz.github.io/animacje-nauka/#l3"
    }
-  ]
+  ],
+  "grupa": "zawodowe"
  },
  {
   "id": "copywriting",
@@ -509,6 +517,7 @@
     "t": "Portfolio",
     "url": "https://piotrdacjusz.github.io/nauka/copywriting/cw-16-portfolio.html"
    }
-  ]
+  ],
+  "grupa": "zawodowe"
  }
 ]

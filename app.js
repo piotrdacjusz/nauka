@@ -68,6 +68,8 @@ const nastepna = k => k.lekcje.find(l => !S.done[`${k.id}/${l.id}`]);
 // --- widoki ---
 function pasek(z, w) { return `<div class="pasek" role="progressbar" aria-valuenow="${z}" aria-valuemax="${w}"><i style="width:${w ? (100 * z / w) : 0}%"></i></div>`; }
 
+// grupy na ekranie głównym (Piotr 29.12: osobno Studia i Zawodowe); kurs bez pola grupa = zawodowe
+const GRUPY = [["zawodowe", "Zawodowe"], ["studia", "Studia"]];
 function ekranStart() {
   const due = doPowtorki(), lekcjeDue = new Set(due.map(x => `${x.k.id}/${x.l.id}`)).size;
   const przyszle = wszystkiePytania((id, st) => st && st.d > dzis()).map(x => x.st.d).sort();
@@ -83,13 +85,15 @@ function ekranStart() {
       <span class="licz">${due.length}</span>
       <span class="opis">${due.length ? `<b>do powtórki dziś</b><small>pytania z ${lekcjeDue} lekcji · ok. ${Math.max(1, Math.round(Math.min(due.length, NA_SESJE) * 0.4))} min</small>` : `<b>dziś czysto</b><small>${nast ? `następna powtórka ${kiedy(dniDo(nast))}` : "oznacz lekcję jako zrobioną, a pytania wrócą jutro"}</small>`}</span>
     </a>
+    ${GRUPY.map(([g, tyt]) => { const kk = KURSY.filter(k => (k.grupa || "zawodowe") === g); return kk.length ? `
+    <h2 class="grupa"><span class="etyk">${tyt}</span></h2>
     <ul class="kursy">
-      ${KURSY.map(k => { const z = ileZrobionych(k), n = k.lekcje.length; return `
+      ${kk.map(k => { const z = ileZrobionych(k), n = k.lekcje.length; return `
       <li><a href="#/k/${k.id}">
         <span class="plama">${ikona(k.ikona)}</span>
         <span class="tr"><b>${esc(k.nazwa)}</b>${pasek(z, n)}<small>${z === n ? "cały kurs przerobiony" : `${z} / ${n} · dalej: ${esc(nastepna(k).t)}`}</small></span>
       </a></li>`; }).join("")}
-    </ul>
+    </ul>` : ""; }).join("")}
     <a class="stopka" href="#/kopia">${ikona("kopia")} kopia postępu</a>
   </main>`;
 }
