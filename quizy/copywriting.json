@@ -1194,5 +1194,47 @@
    "ok": 1,
    "why": "Hook wizualny to jeden szybki ruch. Przygotowany wcześniej flipchart daje kadr bez czekania."
   }
+ ],
+ "nagr-02-drukarka-projektor-stolik": [
+  {
+   "q": "Gdzie pada odpowiedź na pytanie zasiane hookiem w rolce o wydruku?",
+   "a": [
+    "W pierwszym zdaniu, żeby widz wiedział, o czym jest rolka",
+    "W środku rolki, po tym, jak widz sam zada sobie pytanie",
+    "Wcale, żeby zostawić niedosyt"
+   ],
+   "ok": 1,
+   "why": "Ziarno trzyma uwagę, dopóki odpowiedź nie padnie. Za wcześnie zabiera powód oglądania, wcale zostawia widza oszukanego."
+  },
+  {
+   "q": "Które zakończenie rolki o napisach w serialu najlepiej opisuje adresata?",
+   "a": [
+    "Wyślij to komuś, kto lubi seriale",
+    "Wyślij to osobie, z którą oglądasz seriale z napisami, i zróbcie dziś test pauzy",
+    "Wyślij to wszystkim znajomym"
+   ],
+   "ok": 1,
+   "why": "Adresat opisany sytuacją i wspólna czynność. „Komuś, kto lubi seriale” to prawie każdy, więc nikt konkretny."
+  },
+  {
+   "q": "Co jest prawdziwym powodem w CTA rolki o książce pod stołem?",
+   "a": [
+    "Wspólny cel z datą: kto pierwszy skończy rozdział",
+    "Że rolka ma dużo wyświetleń",
+    "Że kurs jest w promocji"
+   ],
+   "ok": 0,
+   "why": "Powód ma dotyczyć odbiorcy i dać się sprawdzić. Wspólny cel z datą daje obu osobom zadanie, a nie tylko lajk."
+  },
+  {
+   "q": "Napis na ekranie powtarza słowo w słowo pierwsze zdanie. Co z tym robisz?",
+   "a": [
+    "Zostawiasz, bo widz bez dźwięku też zrozumie",
+    "Zmieniasz napis tak, żeby stawiał pytanie, którego tekst jeszcze nie zadał",
+    "Usuwasz napis całkiem"
+   ],
+   "ok": 1,
+   "why": "Napis i zdanie mogą grać razem, ale nie muszą się dublować. Napis-pytanie dokłada drugą warstwę hooka."
+  }
  ]
 }
