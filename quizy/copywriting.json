@@ -944,5 +944,57 @@
    "ok": 2,
    "why": "Strony i rozdziały mają różną długość i trudność. Liczysz słowa na porównywalnym tekście i sprawdzasz, ile zrozumiałeś."
   }
+ ],
+ "rs-03-kontrast-i-humor": [
+  {
+   "q": "Na czym polega zestawienie w „Thor: Ragnarok”, z którego bierze się ten trik?",
+   "a": [
+    "Bohater mówi, co zrobi, a w następnym ujęciu widzimy, jak dokładnie to robi",
+    "Bohater mówi, że czegoś nie zrobi, a w następnym ujęciu właśnie to robi",
+    "Bohater mówi jedno, a głos z offu tłumaczy widzowi, co naprawdę myśli"
+   ],
+   "ok": 1,
+   "why": "Deklaracja plus czyn, który jej przeczy, daje śmiech bez słowa komentarza. Ujęcie zgodne z zapowiedzią nie zaskakuje, a głos tłumaczący zabija żart."
+  },
+  {
+   "q": "Głos z offu mówi „wybierz rozwój”. Co ma w tej chwili pokazywać obraz?",
+   "a": [
+    "Piotra, który w tramwaju wpatruje się w reklamę kebaba na szybie",
+    "Piotra, który w tramwaju czyta książkę, a kebab pojawia się w ostatnim ujęciu",
+    "Piotra, który w tramwaju otwiera książkę i kiwa głową do kamery"
+   ],
+   "ok": 0,
+   "why": "Jak w „Trainspotting”: obraz przeczy słowom od razu. Kebab na końcu przychodzi za późno, a obraz zgodny z lektorem niczego nie dodaje."
+  },
+  {
+   "q": "Która wersja pierwszego zdania trzyma zasadę „najpierw sympatia”?",
+   "a": [
+    "„Czytasz jak w podstawówce i nawet o tym nie wiesz.”",
+    "„Większość z nas czyta wolniej, niż mogłaby.”",
+    "„Mam świetną pamięć do książek, dlatego tę kupiłem drugi raz.”"
+   ],
+   "ok": 2,
+   "why": "Trzecie śmieje się z mówiącego. Pierwsze zawstydza widza, drugie to wykład eksperta, który wie lepiej."
+  },
+  {
+   "q": "Po cięciu na drugi egzemplarz tej samej książki chcesz dodać zdanie. Które zostawiasz?",
+   "a": [
+    "„No i właśnie kupiłem książkę, którą już mam na półce.”",
+    "„Nie pamiętałem tytułu ani zakończenia, tylko kolor okładki.”",
+    "„Jak widać, z moją pamięcią nie jest najlepiej.”"
+   ],
+   "ok": 1,
+   "why": "Drugie dokłada to, czego obraz nie pokazał. Pierwsze i trzecie opisują to, co widz właśnie zobaczył, a wytłumaczony żart przestaje bawić."
+  },
+  {
+   "q": "Lekcja 15 radzi czytać tekst na głos następnego dnia. Po co przy rolce mówionej na spacerze?",
+   "a": [
+    "Żeby sprawdzić, czy tekst mieści się w 60 sekundach z zapasem na pauzy",
+    "Żeby nauczyć się go na pamięć i nie zerkać na telefon w trakcie",
+    "Żeby usłyszeć zdania, których nie powiedziałbyś naturalnie, i je wyrzucić"
+   ],
+   "ok": 2,
+   "why": "Ucho szybciej niż oko łapie zdanie z broszury. Czas i pamięć to też sprawy, ale nie o nie chodzi w tej radzie."
+  }
  ]
 }
