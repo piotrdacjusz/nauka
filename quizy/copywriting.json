@@ -840,5 +840,57 @@
    "ok": 1,
    "why": "Pierwsza to wyliczanka „bez…, bez…”, trzecia nazywa stan zamiast przemiany. Tylko druga pokazuje, co dziecko robi inaczej."
   }
+ ],
+ "rs-01-hook-slowny-i-wizualny": [
+  {
+   "q": "Ogilvy dał modelowi Hathaway opaskę na oko. Co jest jej odpowiednikiem w kadrze rolki SC?",
+   "a": [
+    "Szczegół, który nie pasuje do sceny i każe zapytać, skąd się wziął",
+    "Rekwizyt, który pasuje do tematu i od razu mówi, o czym będzie rolka",
+    "Zbliżenie na twarz, które w pierwszej klatce pokazuje mocną emocję"
+   ],
+   "ok": 0,
+   "why": "Opaska działała, bo stawiała pytanie „co mu się stało?”. Pasujący rekwizyt niczego nie pyta, a sama emocja nie daje zagadki."
+  },
+  {
+   "q": "W kadrze Piotr kuca przy pralce, na której mruga E21. Które pierwsze zdanie gra z tym obrazem?",
+   "a": [
+    "Czytanie instrukcji od wstępu to najczęstszy błąd przy awarii.",
+    "Pralka mruga E21, a ja czytam jej instrukcję od wstępu.",
+    "Instrukcję czyta się szybciej, kiedy wiesz, czego szukasz."
+   ],
+   "ok": 1,
+   "why": "Drugie nazywa to, co widać, i od razu rodzi pytanie. Pierwsze i trzecie to sensowne rady, ale z obrazem łączą się dopiero w głowie widza."
+  },
+  {
+   "q": "Napis mówi „Nigdy nie zasypiam”, a w kadrze opada ci głowa. Kiedy taki rozjazd obrazu i słów działa?",
+   "a": [
+    "Gdy sprzeczność wyjaśnia się dopiero w ostatnim zdaniu rolki",
+    "Nigdy: napis i obraz muszą mówić dokładnie to samo, inaczej widz się gubi",
+    "Gdy pierwsze zdanie od razu rozgrywa sprzeczność jako żart o tobie"
+   ],
+   "ok": 2,
+   "why": "Sprzeczność dla żartu jest w porządku, jeśli rolka od razu ją rozgrywa. Oszustwem jest obietnica, której rolka nie spłaci, a trzymanie wyjaśnienia do końca gubi widza po drodze."
+  },
+  {
+   "q": "Który napis najlepiej pasuje do kadru z lornetką wycelowaną w książkę?",
+   "a": [
+    "Lornetka pomaga czytać",
+    "Jedno słowo naraz",
+    "Czytaj z daleka"
+   ],
+   "ok": 1,
+   "why": "„Jedno słowo naraz” dopowiada obraz i zostawia pytanie. Pierwszy obiecuje coś nieprawdziwego, trzeci daje radę, której rolka nie uczy."
+  },
+  {
+   "q": "Hook rolki z numerkiem pyta, czemu numerek z poczty to najlepsza zakładka. Gdzie jest spłata tej obietnicy?",
+   "a": [
+    "W tym, że numerek zasłania przeczytane linijki i nie pozwala do nich wracać",
+    "W tym, że numerek przypomina, ile osób czeka jeszcze w kolejce przed tobą",
+    "W tym, że numerek trzyma miejsce i po podniesieniu wzroku wiesz, gdzie byłeś"
+   ],
+   "ok": 2,
+   "why": "Powroty, gdy coś umknęło, pomagają rozumieć, więc ich blokowanie nie jest celem. Numerek oszczędza tylko szukania miejsca, i to jest payoff."
+  }
  ]
 }
