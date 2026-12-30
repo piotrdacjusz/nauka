@@ -65,6 +65,32 @@ function oznacz(kid, lid, zrobione) {
 const ileZrobionych = k => k.lekcje.filter(l => S.done[`${k.id}/${l.id}`]).length;
 const nastepna = k => k.lekcje.find(l => !S.done[`${k.id}/${l.id}`]);
 
+// --- aktualizacja PWA (Piotr 30.12: „żeby zapisana strona aktualizowała się względem nowych buildów, najchętniej jednym przyciskiem”) ---
+// czyści tylko pamięć podręczną (caches), nigdy localStorage z postępem i wersjami ćwiczeń
+const wersjaLokalna = async () => { try { return (await caches.keys()).find(x => x.startsWith("nauka-")) || null; } catch (e) { return null; } };
+const wersjaSieci = async () => { try { const t = await (await fetch("sw.js", { cache: "no-store" })).text(); return (t.match(/WERSJA = "([^"]+)"/) || [])[1] || null; } catch (e) { return null; } };
+async function aktualizuj() {
+  const b = document.querySelectorAll(".aktual"); b.forEach(x => { x.disabled = true; x.firstChild.textContent = "⟳ Aktualizuję… "; });
+  try {
+    const r = navigator.serviceWorker && await navigator.serviceWorker.getRegistration();
+    if (r) { await r.update().catch(() => {}); const w = r.installing || r.waiting; if (w) w.postMessage("skipWaiting"); }
+    await Promise.all((await caches.keys()).map(k => caches.delete(k)));
+  } catch (e) {}
+  location.reload();
+}
+const przyciskAkt = () => `<button class="aktual" type="button">⟳ Aktualizuj <small class="wer"></small></button>`;
+async function podepnijAkt() {
+  document.querySelectorAll(".aktual").forEach(x => x.onclick = aktualizuj);
+  const l = await wersjaLokalna(); document.querySelectorAll(".aktual .wer").forEach(x => x.textContent = l || "");
+}
+async function sprawdzNowa() {
+  const [l, s] = await Promise.all([wersjaLokalna(), wersjaSieci()]);
+  if (l && s && l !== s && !document.getElementById("nowa")) {
+    const d = document.createElement("button"); d.id = "nowa"; d.type = "button"; d.textContent = "Jest nowa wersja, dotknij, żeby zaktualizować";
+    d.onclick = aktualizuj; document.body.prepend(d);
+  }
+}
+
 // --- widoki ---
 function pasek(z, w) { return `<div class="pasek" role="progressbar" aria-valuenow="${z}" aria-valuemax="${w}"><i style="width:${w ? (100 * z / w) : 0}%"></i></div>`; }
 
@@ -77,6 +103,7 @@ function ekranStart() {
   const wszystkie = KURSY.reduce((a, k) => a + k.lekcje.length, 0), zrob = KURSY.reduce((a, k) => a + ileZrobionych(k), 0);
   app().innerHTML = `
   <header class="glowa">
+    ${przyciskAkt()}
     <h1>Nauka</h1>
     <p>${zrob} z ${wszystkie} lekcji za Tobą</p>
   </header>
@@ -105,6 +132,7 @@ function ekranKurs(kid) {
   app().innerHTML = `
   <header class="glowa mala">
     <a class="wstecz" href="#/" aria-label="Wróć">${ikona("wstecz")}</a>
+    ${przyciskAkt()}
     <h1>${esc(k.nazwa)}</h1>
     <p>${esc(k.podtytul)}</p>
     ${pasek(z, k.lekcje.length)}<p class="ile">${z} z ${k.lekcje.length} lekcji</p>
@@ -239,6 +267,7 @@ function trasa() {
   else if ((m = h.match(/^#\/quiz\/([\w-]+)(?:\/([\w-]+))?$/))) startQuiz("trening", m[1], m[2]);
   else if (h === "#/kopia") ekranKopia();
   else ekranStart();
+  podepnijAkt();
 }
 
 async function start() {
@@ -247,7 +276,9 @@ async function start() {
   addEventListener("hashchange", trasa);
   addEventListener("visibilitychange", () => { if (!document.hidden && !Q) trasa(); });
   trasa();
-  } catch (e) { app().innerHTML = `<main><p>Nie udało się uruchomić aplikacji. Sprawdź połączenie.</p><button class="btn pelny" onclick="location.reload()">Spróbuj ponownie</button></main>`; }
+  } catch (e) { app().innerHTML = `<main><p>Nie udało się uruchomić aplikacji. Sprawdź połączenie.</p><button class="btn pelny" onclick="location.reload()">Spróbuj ponownie</button>${przyciskAkt()}</main>`; podepnijAkt(); }
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+  setTimeout(sprawdzNowa, 1500);
+  if ("serviceWorker" in navigator) navigator.serviceWorker.addEventListener("controllerchange", () => setTimeout(podepnijAkt, 300));
 }
 start();
